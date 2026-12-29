@@ -66,10 +66,10 @@ Header layout (all little-endian):
 - `0x04`: `count × 16-byte` NUL-padded filenames (ASCII/Shift-JIS)
 - `0x04 + 16*count`: `u32 sizes[count]`
 - `0x04 + 20*count`: `u32 rel_offsets[count]` (from `data_base = 4 + 24*count`)
-- `data_base`: concatenated entry payloads (entries ending in `.P`/`.TP0`..`.TP3` are nested archives in the exact same format).
+- `data_base`: concatenated entry payloads aligned to 4 bytes. The sizes exclude padding, which can be nonzero. Entries ending in `.P`/`.TP0`..`.TP3` are nested archives except for 21 raw 16 KiB copies of `JYOU1.TP0` starting with `22 52 74 00`. Three other `JYOU1.TP0` entries are archives.
 
 Special multi-pack files:
-- `D/P/MAP.P` (49,511,172 B): 202 concatenated `.P` stage packs, indexed by a `u32` byte-offset table at `0x800B23F8..0x800B271F` in `SLPS_028.21`. Contains only underwater sprites, backgrounds, `JYOU1.TP0` icons, and binary map tables (`EXIT*`, `SPDT*`, `CHTX*`).
+- `D/P/MAP.P` (49,511,172 B): 202 slots indexed by a `u32` byte-offset table at `0x800B23F8..0x800B271F` in `SLPS_028.21`. There are 188 stage packs (including Options and Omake screens) and 14 placeholders containing nine ASCII zeroes, CR, LF and `1A`. Phase 3 rebuilt the table, all slots and all other packs byte-for-byte (`tools/archives.py`, `tests/test_identity.py`).
 - `D/P/IVE.SCR` (797,456 B): binary underwater stage event scripts (0 Shift-JIS strings), loaded by `0x80067DB0` using `u32` offset table at `0x800B2F78` and `u32` size table at `0x800B32A0`.
 
 ### 3. Standalone TIMs & Audio/Video — verified

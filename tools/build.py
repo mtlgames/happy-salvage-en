@@ -13,6 +13,7 @@ import check_rom
 ROOT = Path(__file__).resolve().parents[1]
 MKPSXISO = ROOT / "tools/mkpsxiso/mkpsxiso-2.30-win64"
 DISCS = {"happy": "rom/Happy Salvage (Japan).cue", "otakara": "rom/Happy Salvage - Otakara Disc (Japan).cue"}
+OTAKARA_DATA = ROOT / "rom/Happy Salvage - Otakara Disc (Japan) (Track 1).bin"
 
 
 def run(exe, *args, cwd=ROOT):
@@ -35,11 +36,38 @@ def unpack(disc):
     (work / "layout.tmp.xml").replace(work / "layout.xml")
 
 
-def build(disc):
+def restore_otakara_pvd(image):
+    """Restore the eight omitted application bytes together with their original EDC/ECC."""
+    sector = 2352
+    with OTAKARA_DATA.open("rb") as src, image.open("r+b") as dst:
+        src.seek(16 * sector)
+        dst.seek(16 * sector)
+        original = src.read(sector)
+        rebuilt = dst.read(sector)
+        if rebuilt == original:
+            return
+        # The Mode 2 Form 1 user data ends at raw offset 2072. Never undo
+        # a change to volume size, root directory location, dates, etc.
+        expected = original[:1058] + bytes(8) + original[1066:2072]
+        if len(rebuilt) != sector or rebuilt[:2072] != expected:
+            raise ValueError("unexpected change to Otakara sector 16, refusing to copy the original PVD")
+        dst.seek(16 * sector)
+        dst.write(original)
+
+
+def repack(disc, destination):
+    """Rebuild the pristine layout, independently of any later translation steps."""
     unpack(disc)
-    out = f"build/{disc}_en"
-    run("mkpsxiso.exe", "-y", "-q", "-o", out + ".bin", "-c", out + ".cue", f"work/{disc}/layout.xml")
-    return out + ".cue"
+    image = destination / f"{disc}_en.bin"
+    cue = image.with_suffix(".cue")
+    run("mkpsxiso.exe", "-y", "-q", "-o", image, "-c", cue, f"work/{disc}/layout.xml")
+    if disc == "otakara":
+        restore_otakara_pvd(image)
+    return cue
+
+
+def build(disc):
+    return repack(disc, ROOT / "build").relative_to(ROOT)
 
 
 if __name__ == "__main__":

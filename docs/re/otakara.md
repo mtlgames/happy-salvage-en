@@ -64,8 +64,8 @@ Disassembled at `0x80021850` (called from `0x80020F50`):
   - Read signed byte `ctrl = s8(*src++)`:
   - If `ctrl < 0`: copy `(-ctrl) & 0xFF` literal bytes from `src` to `dst` (range 1..128 bytes).
   - If `ctrl >= 0`: read `val = *src++` and write `ctrl` copies of `val` to `dst` (range 0..127 bytes).
-- Note: `0x80020BA8` natively handles both `comp_type == 0` and `comp_type == 2`, and our re-packer can re-compress with the exact same RLE (roundtrip-tested in Phase 3/4).
+- The original encoder caps both packet types at 126 bytes. Pick the type from the first pair and extend while adjacent bytes remain equal (repeat) or unequal (literal). Thus `ABBBB` encodes as literal `AB` then three copies of `B`. Phase 3 verified all 88 streams by rebuilding the 116 PAKs and four NFPs byte-for-byte (`tools/archives.py`, `tests/test_identity.py`).
 
 ## Phase 3 Identity Note
 
-From Phase 0: `happy` already rebuilds byte-identical with `mkpsxiso` 2.30. On `otakara`, the unedited rebuild differs from the dump only in sector 16 (Primary Volume Descriptor), 88 bytes starting at sector offset 1058 where the dump has application-use text and `mkpsxiso` writes zeros. Resolve in Phase 3.
+`mkpsxiso` 2.30 zeroes eight application bytes at raw offsets 1058–1065 in sector 16 (Primary Volume Descriptor), changing 80 more EDC/ECC bytes. `tools/build.py` restores the original sector from the verified first track only when its header and user data otherwise match. A change to the volume size or other layout fields will fail the build until the new PVD can be generated with valid EDC/ECC. The identity test compares the single output BIN against track 1 followed by track 2 and checks the CUE audio indexes, including the two-second pregap.
