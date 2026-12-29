@@ -1,0 +1,77 @@
+key	rects	text	style	options
+o_titleff	128,12,416,170	TREASURE DISC	otakara_screens_copy	clear=none
+o_titleff	206,281,284,21	© 2000 Naoto Tenhiro / Media Works Inc. · Stack	otakara_screens_copy	clear=none
+o_titleff	303,423,335,17	© 2000 Studio Comix / MediaWorks	otakara_screens_copy	clear=none
+o_titleff	303,440,335,17	© 2000 TV Asahi / Medix Lab / Yomiuri Agency	otakara_screens_copy	clear=none
+o_title00	52,277,240,31	Game Screens	otakara_screens_serif	clear=none
+o_title00	52,314,240,31	Characters	otakara_screens_serif	clear=none
+o_title00	52,353,240,31	Back to Top	otakara_screens_serif	clear=none
+o_title01	125,150,420,58	Coming This Winter	otakara_screens_soon	clear=none
+o_title01	112,423,420,31	Now running in Dengeki G's Magazine!	otakara_screens_serial	clear=none
+o_title10	150,194,350,37	About the Game	otakara_screens_menu	clear=none
+o_title10	150,231,350,37	Characters	otakara_screens_menu	clear=none
+o_title10	150,268,350,37	Auto Character Tour	otakara_screens_menu	clear=none
+o_title10	150,305,350,37	Bonus 1	otakara_screens_menu	clear=none
+o_title10	150,342,350,37	Bonus 2	otakara_screens_menu	clear=none
+o_title10	150,379,350,37	Back to Top	otakara_screens_menu	clear=none
+o_title11	185,336,255,52	Coming in August	otakara_screens_white	clear=none
+o_title20	140,338,345,40	The Making Of	otakara_screens_white	size=30
+o_title20	140,374,345,40	Game Commercial	otakara_screens_white	size=30
+o_title20	140,409,345,38	Back to Top	otakara_screens_white	size=28
+o_title21	0,16,640,60	There's still plenty of treasure!!	otakara_screens_title	clear=none
+o_title21	0,90,640,155 0,245,365,80 365,245,270,38 0,335,640,125		otakara_screens_list	clear=none
+o_title21	12,101,130,26	Dengeki Bunko	otakara_screens_list	align=l
+o_title21	144,98,258,15	Author: Raita Okura  Art: Kouji Ogata, Kenichi Onuki	otakara_screens_small	align=l size=12
+o_title21	144,113,258,15	Pub. MediaWorks / Dist. Kadokawa Shoten	otakara_screens_small	align=l
+o_title21	14,129,300,23	Happy Salvage 1-2	otakara_screens_list	align=l
+o_title21	405,101,110,25	Video (Retail)	otakara_screens_list	fill=#90a0f8
+o_title21	522,96,100,30	King|Records	otakara_screens_small	line=14 align=l
+o_title21	396,129,236,23	HAPPYSALVAGE 1-4	otakara_screens_list	fill=#90a0f8
+o_title21	60,160,260,15	Dengeki PlayStation Special Edition	otakara_screens_small	clear=none
+o_title21	14,177,162,23	Dengeki Koryaku-Oh	otakara_screens_list	align=r size=16
+o_title21	184,174,160,15	Pub. MediaWorks	otakara_screens_small	align=l
+o_title21	184,188,160,15	Dist. Kadokawa Shoten	otakara_screens_small	align=l
+o_title21	60,201,240,21	Happy Salvage	otakara_screens_list	clear=none
+o_title21	60,221,240,21	Official Fan Book	otakara_screens_list	clear=none
+o_title21	346,171,176,25	Video (Rental)	otakara_screens_list	fill=#90a0f8
+o_title21	529,166,100,30	King|Records	otakara_screens_small	line=14 align=l
+o_title21	344,197,232,23	HAPPYSALVAGE 1-4	otakara_screens_list	fill=#90a0f8
+o_title21	286,225,48,23	DVD	otakara_screens_list	fill=#90a0f8 size=20
+o_title21	340,234,130,16	King Records	otakara_screens_small	align=l
+o_title21	284,255,240,23	HAPPYSALVAGE 1-2	otakara_screens_list	fill=#90a0f8
+o_title21	14,265,100,24	Dengeki Mook	otakara_screens_list	align=l size=15
+o_title21	120,251,160,15	Pub. MediaWorks	otakara_screens_small	align=l
+o_title21	120,266,160,15	Dist. Kadokawa Shoten	otakara_screens_small	align=l
+o_title21	20,286,330,21	TV Drama  HAPPY SALVAGE	otakara_screens_list	clear=none
+o_title21	20,307,330,20	Making-of Book (tentative)	otakara_screens_list	size=16
+o_title21	522,245,108,36	For details|see here	otakara_screens_small	size=16 line=17 fill=#f8f890
+o_title21	0,336,640,21	Happy Salvage  Drama CD	otakara_screens_list	fill=#30f868 size=17
+o_title21	0,356,640,17	Released by Scitron and Art / Sold by SME	otakara_screens_small	fill=#30f868 size=14
+o_title21	0,376,640,21	Happy Salvage  Original Soundtrack (tentative)	otakara_screens_list	fill=#88f868 size=17
+o_title21	0,396,640,17	Released by Scitron and Art / Sold by SME	otakara_screens_small	fill=#88f868 size=14
+o_title21	0,416,640,21	Happy Salvage  Maxi Single (game theme / Yuki Masuda, Chiffon)	otakara_screens_list	fill=#c8f868 size=16
+o_title21	0,437,640,18	Released by Marine Entertainment / Sold by Pioneer LDC	otakara_screens_small	fill=#c8f868 size=14
+o_bhelp	40,52,559,20	A Perpetual Suite illustration is hidden behind the mosaic.	otakara_screens_help	fill=#002858 size=15
+o_bhelp	40,70,559,20	Move the paddle and bounce the ball to clear the mosaic away!	otakara_screens_help	fill=#002858 size=15
+o_bhelp	40,88,559,20	Clear all of it and you'll get to see a lovely picture.	otakara_screens_help	fill=#002858 size=15
+o_bhelp	48,224,551,19	D-Pad: Move the paddle left and right	otakara_screens_help	clear=none
+o_bhelp	48,243,551,21	Circle button: Fire the first ball, or shoot after getting a shot item	otakara_screens_help	clear=none
+o_bhelp	48,264,551,21	L1 or R1 button:	otakara_screens_help	clear=none
+o_bhelp	86,285,513,21	Hold with the D-Pad to move the paddle one step faster	otakara_screens_help	clear=none
+o_bhelp	48,306,551,21	L2 or R2 button:	otakara_screens_help	clear=none
+o_bhelp	86,327,513,21	Hold with the D-Pad to move the paddle two steps faster	otakara_screens_help	clear=none
+o_bhelp	88,361,260,19	Clear an item block	otakara_screens_help	fill=#e83818 size=16
+o_bhelp	88,379,260,22	and an item drops out.	otakara_screens_help	fill=#e83818 size=16
+o_bhelp	130,403,222,21	Gives an extra paddle	otakara_screens_help	fill=#1010c0 size=15
+o_bhelp	130,428,222,21	Lets you fire shots	otakara_screens_help	fill=#1010c0 size=15
+o_bhelp	385,367,213,21	Slows the ball down	otakara_screens_help	fill=#1010c0 size=15
+o_bhelp	385,399,213,21	The ball goes right through	otakara_screens_help	fill=#1010c0 size=15
+o_bhelp	385,432,213,21	Adds more balls	otakara_screens_help	fill=#1010c0 size=15
+o_yg01	345,255,290,36	What is Perpetual Suite?	otakara_screens_heading	clear=none
+o_yg01	8,307,627,135	'Perpetual Suite' features all the main characters of the Perpetual Fantasy series. At a fictional all-grades academy, the cast take on new roles such as "student", "teacher" and "school doctor". Pick one of them and enjoy a fun, funny school life with the others.	otakara_screens_body	clear=none
+o_yg02	345,255,290,36	School Life with the Cast	otakara_screens_heading	clear=none
+o_yg02	8,307,627,135	Your character can walk around the academy, chatting with the others and giving them presents to grow closer to them. Once you are good friends, they may give you presents in return, or even come to ask you to walk home together.	otakara_screens_body	clear=none
+o_yg03	345,255,290,36	Extra Classes (Missions)	otakara_screens_heading	clear=none
+o_yg03	8,307,627,135	The students take extra classes called Missions. In them the Perpetual cast play roles quite unlike their school ones, such as "detective", "lovers" or "aliens", depending on the scenario, and compete on tactical maps to meet each one's clear conditions.	otakara_screens_body	clear=none
+o_yg04	345,255,290,36	Plenty of Events	otakara_screens_heading	clear=none
+o_yg04	8,307,627,135	Besides over 200 Mission events, all sorts of events happen as you play, from seasonal ones like the "Sports Festival" and "New Year's Shrine Visit" to school ones like "Pool Opening" and the "School Festival". About 140 character events, called Private Events, also show ordinary days.	otakara_screens_body	clear=none

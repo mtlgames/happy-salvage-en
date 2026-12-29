@@ -288,5 +288,12 @@ Graphics and movies (drawn text; tables in `gfx/`):
 | 可憐 花穂 衛 咲耶 雛子 鞠絵 | Karen, Kaho, Mamoru, Sakuya, Hinako, Marie | | Sister Princess, spelled on the disc's own nameplates | |
 | 白雪 鈴凛 千影 春歌 四葉 亞里亞 | Shirayuki, Rinrin, Chikage, Haruka, Yotsuba, Aria | | same; ヒナ Hina, 姫 Hime, メカ鈴凛 Mecha Rinrin; Aria's じいや stays Jiiya | |
 | シーラ・シェフィールド | Seela Sheffield | | Yuukyuu; published spelling. Not Happy Salvage's Sheila | Sheila |
+| 悠久の各キャラ | (as drawn in `gfx/otakara_names.tsv`) | | Yuukyuu; Latin names published for Aleph Coulson, Elle Louis, Patty Sole, Melody Sinclair, Laura Newfield, Maria Short, Trisha Foster, Pete Ross, Lisa Meccano, Cheryl Cristia, Eve Gallagher, Christopher Cross | |
+| お宝ディスク | Treasure Disc | | promo disc title | |
+| 悠久幻想曲 / 悠久組曲 | Perpetual Fantasy / Perpetual Suite | | "Perpetual Suite" is on the logo itself; "Fantasy" follows it | |
+| 天広直人 | Naoto Tenhiro | | copyright line | |
+| メディックス・ラボ / 読売エージェンシー | Medix Lab / Yomiuri Agency | | copyright line | |
+| サイトロン・アンド・アート | Scitron and Art | | record label | Sitron |
+| 電撃G'sマガジン / 電撃文庫 / 電撃ムック / 電撃攻略王 | Dengeki G's Magazine / Bunko / Mook / Koryaku-Oh | | ads | |
 - サロン aboard ship: "lounge". サルベージスーツ "salvage suit", サルベージルーム "salvage room", サルベージショップ "salvage shop".
 - Also written innocent on purpose, not to be restored: 12007 (Ruly at 17: 24, 25, 41, 42, 65-67, 72, 79, 134, 153, 165, 188, 189), 16141:28, 29, 39, 16021 (4, 11, 14, 17, 18, 36, 49), 10021:89, 55103:12.

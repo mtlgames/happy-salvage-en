@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate. Phase 5 passed 2026-12-29. The local Happy build contains test markers. Otakara is unchanged.
+- **Phase:** 7. Insert, fit, check. Phase 6 (Translate) passed 2026-12-29. Nothing of phase 6 is in a build yet: the local Happy build still holds test markers and Otakara is unchanged.
 - **Done:**
   - Phase 0: repo wired; emulator, BIOS and disc tools fetched; `emu.py --selfcheck` and cold-boot smoke pass on both discs.
   - Phase 1: full recon of both discs documented in `docs/re/` (`README.md`, `happy-overview.md`, `happy-text.md`, `otakara.md`, `graphics.md`).
@@ -15,10 +15,19 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - `tools/archives.py` passed byte-exact roundtrips on 412 recursive packs, MAP.P and its EXE offset table, all four NFP5.0 archives, 116 PAKs and 427 TIM payloads including 88 RLE streams.
   - Phase 4: `tools/extract.py`, `tools/tbl.py`, `tbl/jp.tbl` and `script/{events,exe}.tsv`. All 15,333 entries (652,521 payload bytes) roundtrip. `tests/test_extract.py` verifies original files, coverage, pointer targets, viewer IDs and all 33 disabled Otakara staff records. All 17 project tests passed. Corrected viewer item indexing and TIM filtering, with 7/7 cold-boot shots in `work/qa/viewer_extract/`.
   - Phase 5: `python -X utf8 tools/check_markers.py` passed with 15,192 marked entries, 15,971 placements and 60 measured groups. The test checks the compiled file index, staged bytes, cold boots, printable ASCII and full-width probes, then runs the pixel lint and boxes.py. All 21 tests and smoke on both discs passed. Shots and logs are in `work/qa/markers/`. Build with `python -X utf8 tools/build.py happy --markers` and use `viewer.py --markers` for staged event bytes. The default build still repacks the originals.
-- **Next (phase 6):**
-  - Read `docs/re/english.md`, `docs/boxes.tsv`, `docs/re/graphics.md`, decisions and glossary before preparing batches. Use the skill's translation and graphics references. Wire the translation, glossary, independent Codex review, story and graphics checks into one phase command before dispatch.
-  - Use `tools/windows.py` for groups and format expansion and `tools/latin.py` for pixel advances. Respect status sprite slices and the 96 px item column. Plan relocation where byte slots are too tight. Keep reference-only fields and the card title separate from rendered batches. Verify a newly written card after giving the BIOS title sufficient space. Recheck viewer-only prompts on actual routes in final QA.
+  - Phase 6: `python -X utf8 tools/check_translation.py` (15 s, all parts in parallel) passes. Script: 15,333 entries in `script/{events,exe}.tsv`, 0 lint problems; Codex reviewed every batch and all 20 story chapters, findings fixed or ruled (`work/review/`, verdicts in `work/qa/story/verdicts/`), `docs/polish.md` fully ticked. Rows left without English on purpose: habitat, party and number records (never drawn, `docs/re/english.md`) and blank padding.
+  - Phase 6 graphics: 9 groups, 311 pictures in `gfx/out/<group>/` from `gfx/<group>.tsv` + `gfx/styles.tsv`. `tools/gfx_draw.py [GROUP]` redraws and hands over to `tools/gfx_<group>.py` where a group has its own script; `tools/gfx.py check GROUP` compares with the originals.
+  - Phase 6 movies: English for the staff roll (`LAST`), the commercial (`HAPPY1`) and the drama promo (`HAPPY2`) in `gfx/movies/*.tsv`, drawn on real frames by `tools/movies.py draw`. `OP`, `HOUKAI` and `Z3202243` need nothing.
+- **Next (phase 7):**
+  - Text: make the default `tools/build.py happy` write the English from `script/*.tsv` through the phase 5 renderer (`tools/english.asm`, `tools/latin.py`, `tools/windows.py`); today only `--markers` does. Relocate where byte slots are too tight.
+  - Graphics: re-import `gfx/out/` with `gfx.Tim.replace` into every path `gfx/images.tsv` lists (HUD plates sit in 3 `.P` archives, buttons in 2 PAKs). Check in game that the options-screen highlights (`m137_*`) line up with the new background.
+  - Movies: re-encode only the blocks the text touches, within the 16 MB carry limit (D10). Caption times in `happy1.tsv` / `happy2.tsv` are good to half a second: find exact cuts first.
+  - Put one command in `docs/status.json` for the phase: `batches.py lint`, control codes, `romdiff.py`, `check_translation.py`.
+  - Verify a newly written memory card after giving the BIOS title sufficient space. Recheck viewer-only prompts on real routes in phase 8.
 - **Open bugs:** none.
 - **Waiting on the user (not blocking):**
   - Keyboard input in the emulator window (`tools/pcsx/`) is not tested: it needs window focus. `--selfcheck` proves pad input only.
   - D8: is the Otakara Disc wanted, including its parts about the two other games? Phase 1 sized it at 0 runtime strings + ~136 TIM graphics + 3 STR movies; continuing with yes.
+  - D9: about 20 staff names in the ending roll have guessed readings; corrections go in `gfx/movies/last.tsv`.
+  - D10: the drama promo `HAPPY2` (65 MB) may not fit the 16 MB carry limit with English burned in. Default: it stays Japanese and its text goes in the README, unless you raise the limit.
+  - D11: Sakuya's Sister Princess cards are softened from romantic to fond.
