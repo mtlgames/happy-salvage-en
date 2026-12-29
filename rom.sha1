@@ -1,2 +1,4 @@
 # SHA-1 of the supported dump, in sha1sum format (`sha1sum -c rom.sha1` works too). One line per file for discs.
-<sha1>  rom/<file>
+f8f26d6fcd1f42f28e700ace1984b14359d1113f  rom/Happy Salvage (Japan).bin
+8bb6e0d4325c8b5be640353c71998c98b56b6c8e  rom/Happy Salvage - Otakara Disc (Japan) (Track 1).bin
+28a06c34d53442f736fed283c086340d7c56321e  rom/Happy Salvage - Otakara Disc (Japan) (Track 2).bin

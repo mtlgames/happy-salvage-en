@@ -1,0 +1,2 @@
+# cold boot to the disc's title screen (three games to pick from)
+1500 -
