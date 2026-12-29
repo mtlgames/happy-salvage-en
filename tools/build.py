@@ -2,7 +2,7 @@
 
     python -X utf8 tools/build.py [happy|otakara ...]      # default: both
 
-Each disc is unpacked once into work/<disc>/tree + layout.xml. No edits are applied yet: the output equals the dump."""
+Each disc is unpacked once. Add --markers for the English engine test on happy."""
 import subprocess
 import sys
 from concurrent.futures import ThreadPoolExecutor
@@ -66,16 +66,23 @@ def repack(disc, destination):
     return cue
 
 
-def build(disc):
+def build(disc, markers=False):
+    if markers and disc == "happy":
+        from markers import stage
+        unpack(disc)
+        image = ROOT / "build/happy_en.bin"
+        cue = image.with_suffix(".cue")
+        run("mkpsxiso.exe", "-y", "-q", "-o", image, "-c", cue, stage())
+        return cue.relative_to(ROOT)
     return repack(disc, ROOT / "build").relative_to(ROOT)
 
 
 if __name__ == "__main__":
-    discs = sys.argv[1:] or list(DISCS)
+    discs = [arg for arg in sys.argv[1:] if arg != "--markers"] or list(DISCS)
     if set(discs) - set(DISCS):
         sys.exit(__doc__)
     check_rom.check()
     (ROOT / "build").mkdir(exist_ok=True)
     with ThreadPoolExecutor(2) as pool:
-        for cue in pool.map(build, discs):
+        for cue in pool.map(lambda disc: build(disc, "--markers" in sys.argv), discs):
             print("built", cue)

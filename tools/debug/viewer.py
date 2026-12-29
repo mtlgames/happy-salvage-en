@@ -20,13 +20,12 @@ sys.path.insert(0, str(ROOT / "tools"))
 from skill import SCRIPTS  # noqa: E402
 from extract import RECORDS, event_index, quoted_lines  # noqa: E402
 
-EXE_PATH = ROOT / "work/happy/tree/SLPS_028.21"
 EVENT_PATH = ROOT / "work/happy/tree/T/EVENT.OUT"
 ITEM_TABLE_RAM, ITEM_COUNT, ITEM_STRIDE, _ = RECORDS["item"]
 
 
-def load_event_index(exe_bytes: bytes) -> dict[str, tuple[int, int]]:
-    out = event_index(exe_bytes, EVENT_PATH.stat().st_size)
+def load_event_index(exe_bytes: bytes, size=None) -> dict[str, tuple[int, int]]:
+    out = event_index(exe_bytes, size or EVENT_PATH.stat().st_size)
     for name, bounds in list(out.items()):
         stem = name[:-4]
         out[str(int(stem)) if stem.isdigit() else stem] = bounds
@@ -70,6 +69,7 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--list-file", help="Pre-built viewer TSV file (id<TAB>ram:..|hex:..)")
     ap.add_argument("--hold", type=int, default=45, help="Frames to wait after rendering each string before shooting")
     ap.add_argument("--sheet", action="store_true", help="Build a zoomed text-box contact sheet after the run")
+    ap.add_argument("--markers", action="store_true", help="Use rebuilt EVENT bytes from build.py --markers")
     args = ap.parse_args(argv)
 
     out_dir = Path(args.out).resolve()
@@ -81,9 +81,10 @@ def main(argv: list[str] | None = None) -> int:
     else:
         if not args.ids:
             sys.exit("Specify --ids or --list-file")
-        exe_bytes = EXE_PATH.read_bytes()
-        ev_bytes = EVENT_PATH.read_bytes()
-        ev_index = load_event_index(exe_bytes)
+        tree = ROOT / "work/happy" / ("markers" if args.markers else "tree")
+        exe_bytes = (tree / "SLPS_028.21").read_bytes()
+        ev_bytes = (tree / "T/EVENT.OUT").read_bytes()
+        ev_index = load_event_index(exe_bytes, len(ev_bytes))
         rows = [resolve_spec(tok.strip(), ev_index, ev_bytes) for tok in args.ids.split(",") if tok.strip()]
         tsv_path = out_dir / "viewer_list.tsv"
         tsv_path.write_text("\n".join(f"{sid}\t{sp}" for sid, sp in rows) + "\n", encoding="utf-8")

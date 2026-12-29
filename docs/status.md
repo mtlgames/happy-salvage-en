@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Engine spike and marker build, not started. Phase 4 (extraction) passed 2026-12-29. Build output is still the unedited discs.
+- **Phase:** 6. Translate. Phase 5 passed 2026-12-29. The local Happy build contains test markers. Otakara is unchanged.
 - **Done:**
   - Phase 0: repo wired; emulator, BIOS and disc tools fetched; `emu.py --selfcheck` and cold-boot smoke pass on both discs.
   - Phase 1: full recon of both discs documented in `docs/re/` (`README.md`, `happy-overview.md`, `happy-text.md`, `otakara.md`, `graphics.md`).
@@ -14,9 +14,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Phase 3: `tests/test_identity.py` rebuilds pristine images in temporary directories and compares all three tracks byte-for-byte, including Otakara's audio pregap. Both builds passed cold-boot smoke. The guarded sector 16 fix in `tools/build.py` requires unchanged volume layout (see `docs/re/otakara.md`).
   - `tools/archives.py` passed byte-exact roundtrips on 412 recursive packs, MAP.P and its EXE offset table, all four NFP5.0 archives, 116 PAKs and 427 TIM payloads including 88 RLE streams.
   - Phase 4: `tools/extract.py`, `tools/tbl.py`, `tbl/jp.tbl` and `script/{events,exe}.tsv`. All 15,333 entries (652,521 payload bytes) roundtrip. `tests/test_extract.py` verifies original files, coverage, pointer targets, viewer IDs and all 33 disabled Otakara staff records. All 17 project tests passed. Corrected viewer item indexing and TIM filtering, with 7/7 cold-boot shots in `work/qa/viewer_extract/`.
-- **Next (phase 5):**
-  - Read `docs/re/happy-text.md` §§2–6 and `docs/re/happy-overview.md`. Prove an English renderer, patch the parser as needed, and build markers from the TSV IDs. Use the corrected item and party boundaries. Preserve `build.repack` for identity tests and keep the original trees pristine.
-  - Check both malformed dialogue tails (16161, 6240), joined messages, number formatting, card title and whitespace slots. The viewer still injects original event bytes. Verify the actual marker build at cold boot, measure every group in its own box with proof shots and run the width gate. Otakara's visible text is graphical (see `docs/re/graphics.md`).
+  - Phase 5: `python -X utf8 tools/check_markers.py` passed with 15,192 marked entries, 15,971 placements and 60 measured groups. The test checks the compiled file index, staged bytes, cold boots, printable ASCII and full-width probes, then runs the pixel lint and boxes.py. All 21 tests and smoke on both discs passed. Shots and logs are in `work/qa/markers/`. Build with `python -X utf8 tools/build.py happy --markers` and use `viewer.py --markers` for staged event bytes. The default build still repacks the originals.
+- **Next (phase 6):**
+  - Read `docs/re/english.md`, `docs/boxes.tsv`, `docs/re/graphics.md`, decisions and glossary before preparing batches. Use the skill's translation and graphics references. Wire the translation, glossary, independent Codex review, story and graphics checks into one phase command before dispatch.
+  - Use `tools/windows.py` for groups and format expansion and `tools/latin.py` for pixel advances. Respect status sprite slices and the 96 px item column. Plan relocation where byte slots are too tight. Keep reference-only fields and the card title separate from rendered batches. Verify a newly written card after giving the BIOS title sufficient space. Recheck viewer-only prompts on actual routes in final QA.
 - **Open bugs:** none.
 - **Waiting on the user (not blocking):**
   - Keyboard input in the emulator window (`tools/pcsx/`) is not tested: it needs window focus. `--selfcheck` proves pad input only.

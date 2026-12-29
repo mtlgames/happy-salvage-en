@@ -1,0 +1,125 @@
+"""Pixel budgets for the game renderer. IDs are stable even if EVENT sectors move."""
+import re
+
+import extract
+import latin
+import markers
+
+
+# Substitution widths in 12-pixel units. Include the accumulated strip for
+# sprintf(buf, "%s...", buf) and pad out counts to their full printed size.
+ARGS = {
+    0x1574: (8, 2), 0x159c: (8, 2), 0x18c8: (3, 11), 0x18d8: (7, 2),
+    0x18fc: (3,), 0x1914: (7,), 0x1958: (7,), 0x1964: (3,),
+    0x1a2c: (7,), 0x1b8c: (7,), 0x1d94: (8, 2), 0x1da4: (7,), 0x1e2c: (7,),
+    0x1f34: (2,), 0x2038: (7,), 0x2610: (4, 7, 3, 2, 2),
+    0x72cc: (6,), 0x7374: (3,), 0x801c: (8,), 0x8030: (8,), 0x8038: (10, 3),
+    0x80ac: (6,), 0x80bc: (7,), 0x80c4: (13, 6), 0x80cc: (12,),
+    0x810c: (6,), 0x8120: (6,), 0x813c: (6,), 0x8158: (6,), 0x8174: (6,),
+    0x8190: (6,), 0x81ac: (6,), 0x81c8: (4,), 0x81dc: (4,), 0x81f0: (11, 6),
+    0x81f8: (18, 6), 0x8218: (6,), 0x824c: (6,), 0x825c: (6,),
+    0x827c: (10, 6), 0x828c: (10, 6), 0x82a4: (7,), 0x82b8: (15, 2), 0x82dc: (1,),
+}
+
+FIELDS = {
+    "inventory": (0x1574, 0x1584), "sale": (0x159c, 0x1d94),
+    "ports": (0x1754,), "title": (0x17c4,), "menu": (0x1804,),
+    "treasure_toc": (0x183c,), "marine_toc": (0x188c,),
+    "heading": (0x18c8, 0x18fc, 0x1964), "details": (0x18d8, 0x1914, 0x1958),
+    "confirm": (0x19d8, 0x26d4, 0x26ec), "slot": (0x2610, 0x2640),
+    "cash": (0x1a2c,), "shop_menu": (0x1ab4, 0x1ac4, 0x1ad8),
+    "price": (0x1b8c,), "buy": (0x1ba0, 0x1bac), "offer": (0x1e88, 0x1e98),
+    "answer": (0x1ea8, 0x1eb0), "quantity": (0x1f34,),
+    "surface": (0x7230, 0x723c), "earned": (0x72cc,), "crew": (0x72ec,),
+    "notice": (0x720c, 0x7248, 0x7354, 0x7374, 0x7398, 0x73c4, 0x73e8, 0x7410, 0x7434,
+               0x801c, 0x8030, 0x8038),
+    "level": (0x80ac,), "funds": (0x80bc, 0x80cc), "totals": (0x80c4,),
+    "promotion": (0x80d4, 0x80f0, 0x810c),
+    "stats": (0x8120, 0x813c, 0x8158, 0x8174, 0x8190, 0x81ac),
+    "partner": (0x81c8, 0x81dc), "technique": (0x81f0, 0x81f8),
+    "damage": (0x8208, 0x8218), "summary": (0x8220,), "count": (0x824c, 0x825c),
+    "score": (0x8264, 0x827c, 0x828c), "request": (0x8294, 0x82a4, 0x82b8),
+    "report": (0x82c4,), "page": (0x82dc,),
+}
+GROUP = {addr: group for group, values in FIELDS.items() for addr in values}
+
+
+def groups(e):
+    if e.box == "item":
+        return ("inventory_name", "sale_name", "stock_name", "purchase_name", "book_name", "notice_name",
+                "request_name")
+    if e.box == "rank":
+        return ("rank", "slot_rank")
+    if e.box == "heroine":
+        return ("partner_name", "summary_name")
+    if e.box == "dialogue":
+        return ("dialogue",)
+    if e.slot:
+        addr = (extract.BASE + e.offset) & 65535
+        if addr in GROUP:
+            return (GROUP[addr],)
+        if e.box in ("title", "save", "dive"):
+            return ("message",)
+        if e.box == "shop":
+            return ("shop",)
+    return (e.box,)
+
+
+def limits():
+    rows = (extract.ROOT / "docs/boxes.tsv").read_text(encoding="utf8").splitlines()
+    result = {}
+    for row in rows:
+        if row and not row.startswith("#"):
+            group, mode, width, _, lines, note = row.split("\t")
+            if mode != "px" or not note or group in result:
+                raise ValueError(row)
+            result[group] = int(width), int(lines)
+    return result
+
+
+def expand(e, text):
+    if not e.slot:
+        return text
+    fmt = re.findall(r"%[sd]", e.raw.decode("cp932"))
+    if fmt != re.findall(r"%[sd]", text):
+        raise ValueError(f"{e.id} format mismatch")
+    args = ARGS.get((extract.BASE + e.offset) & 65535, ())
+    if len(fmt) != len(args):
+        raise ValueError(f"{e.id}: missing placeholder widths")
+    return text.rstrip("\n") % tuple("88"*n for n in args)
+
+
+def export(dest):
+    budgets = limits()
+    rows, errors, seen = [], [], set()
+    source = markers.WORK / "tree"
+    orig = [(source / name).read_bytes() for name in (extract.EXE, extract.EVENT)]
+    built = [(markers.STAGE / name).read_bytes() for name in (extract.EXE, extract.EVENT)]
+    events = {e.id: e.raw for e in extract.event_entries(*built)}
+    for i, e in enumerate(markers.entries(*orig)):
+        raw = built[0][e.offset:e.offset+e.slot].split(b"\0")[0] if e.slot else events[e.id]
+        if markers.special(e):
+            if raw != e.raw:
+                raise ValueError(f"{e.id} changed a reserved field")
+            continue
+        marker = markers.marker(e, markers.token(i))
+        if raw != latin.encode(marker, not e.slot):
+            raise ValueError(f"marker missing in {e.id}")
+        text = expand(e, marker)
+        jp = e.raw.decode("cp932").replace("@", "\n")
+        for j, group in enumerate(groups(e)):
+            seen.add(group)
+            px, count = budgets[group]
+            lines = text.split("\n")
+            widest = max(map(latin.width, lines))
+            if widest > px or len(lines) > count:
+                errors.append(f"{e.id} {group}: {widest}x{len(lines)} > {px}x{count}")
+            key = e.id if not j else f"{e.id}#{j+1}"
+            rows.append("\t".join((key, group, jp.replace("\n", r"\n"),
+                                   text.replace("\x7f", "   ").replace("\x1f", "\u2002").replace("\n", r"\n"))))
+    if errors:
+        raise ValueError("\n".join(errors[:20]))
+    if seen != set(budgets):
+        raise ValueError(f"unused groups: {set(budgets)-seen}")
+    dest.write_text("\n".join(rows)+"\n", encoding="utf8")
+    print(f"Checked {len(rows)} placements in {len(seen)} groups")

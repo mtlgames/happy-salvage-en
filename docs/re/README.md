@@ -22,5 +22,6 @@ Addresses are for the dumps in `rom.sha1` (`SLPS-02821` = `happy`, `SLPS-02822` 
 |---|---|---|
 | [happy-overview.md](happy-overview.md) | Disc 1 (`SLPS-02821`) EXE header, RAM map, free-space candidates, archives, movies, debug-tool hooks | verified (free RAM guessed, prove in phase 5) |
 | [happy-text.md](happy-text.md) | Disc 1 encoding, `KANJI.OUT` font, renderer, control codes, `EVENT.OUT` format & index, EXE string ranges | verified |
+| [english.md](english.md) | English renderer, compiled file locations, marker tests, screen widths and exceptions | verified on the marker build |
 | [otakara.md](otakara.md) | Disc 2 (`SLPS-02822`) EXE header, `NFP5.0`/`PAK` archives, PackBits RLE, dead text engine, D8 scope sizing | verified |
 | [graphics.md](graphics.md) | Complete graphics-text survey for both discs (UI TIMs, maps, blueprints, CGs, Otakara menus & profiles, STRs) | verified |

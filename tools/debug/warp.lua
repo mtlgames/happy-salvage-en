@@ -135,15 +135,35 @@ end
 
 local warped = SCENE == nil or SCENE == ""
 local spec = not warped and SCENES[SCENE] or nil
+if spec and EVENT_ID then spec.event = EVENT_ID end
+if spec and STEPS then spec.steps = STEPS end
 if not warped and not spec then error("warp.lua: no scene " .. tostring(SCENE)) end
 
 -- Register exec hook at script load (required by PCSX-Redux)
 local ev_hooked = false
 if DEBUGGER and spec and spec.kind == "event" then
+  if COMMAND_LINE then
+    L.on_exec(0x80030aa0, function()
+      if peek32(EV_ID) == spec.event then
+        poke32(0x800DCE0C, COMMAND_LINE - 1)
+        L.log("WARP command " .. COMMAND_LINE)
+      end
+    end)
+  end
   L.on_exec(0x800309AC, function()
     local r = PCSX.getRegisters()
     if not ev_hooked and r.GPR.n.a0 == 10 then
       if spec.setup then spec.setup() end
+      if RICH then
+        unlock_all_items()
+        poke32(0x800DCDC8, 9999999)
+        poke(0x800DFD3B, 9)
+        poke32(0x800DFD6C, 310) -- dives, also the divisor in the rank-9 evaluation
+        poke(0x800F3B00, 1)
+        poke(0x800F3AA4, 1)
+        poke(0x800F4238, 99)
+        for i = 0, 5 do poke32(0x800DFD98 + 4*i, 1) end
+      end
       r.GPR.n.a0 = spec.event
       ev_hooked = true
       L.log(string.format("WARP_HOOK %s event=%d frame=%d", SCENE, spec.event, L.frame))

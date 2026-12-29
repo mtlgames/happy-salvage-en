@@ -5,7 +5,8 @@
 --
 -- LIST_FILE format (tab-separated, one string per line, '#' comments):
 --   id<TAB>ram:80011710          (reads live NUL-terminated bytes from PS1 RAM at 0x80011710)
---   id<TAB>hex:817582A0...       (injects exact bytes into 0x800DD018; 0x0A converted to 0x40 if needed)
+--   id<TAB>hex:817582A0...       (injects exact bytes into 0x800DD018)
+-- Optional third column: x,y,columns,rows,type from a window call to 0x80021c18.
 --
 -- Usage:
 --   python -X utf8 tools/debug/viewer.py --rom build/happy_en.cue --out work/qa/viewer_test --ids 10:0,10:1,exe:80011710,item:1
@@ -46,7 +47,7 @@ do
   for line in f:lines() do
     line = line:gsub("\r$", "")
     if line ~= "" and not line:match("^#") then
-      local id, spec = line:match("^([^\t]+)\t(.+)$")
+      local id, spec, box = line:match("^([^\t]+)\t([^\t]+)\t?(.*)$")
       if id and spec then
         local kind, val = spec:match("^(%w+):(.+)$")
         if kind == "ram" then
@@ -57,6 +58,12 @@ do
           items[#items + 1] = { id = id, kind = "hex", bytes = bytes }
         else
           error("viewer.lua: bad spec " .. spec)
+        end
+        if box ~= "" then
+          local dims = {}
+          for v in box:gmatch("%d+") do dims[#dims+1] = tonumber(v) end
+          assert(#dims == 5)
+          items[#items].box = dims
         end
       end
     end
@@ -73,6 +80,24 @@ local shot_id = nil
 local advance_at = nil
 local waiting_shot = false
 local done_all = false
+
+if items[1].box then
+  -- Start at DISP_DRAW in 0010.TXT so no portrait reserves the first 64 px.
+  L.on_exec(0x80030aa0, function()
+    if peek32(0x800de7d8) == 10 then poke32(0x800dce0c, 43) end
+  end)
+end
+
+L.on_exec(0x80021c18, function()
+  local it = items[idx]
+  local r = PCSX.getRegisters().GPR.n
+  if not waiting_shot or not it or not it.box or r.a0 ~= 0 then return end
+  local b = it.box
+  r.a1, r.a2, r.a3 = b[1], b[2], b[3]
+  poke32(r.sp+16, b[4])
+  poke8(0x800b963a, b[5])
+  L.log("WINDOW " .. it.id .. " " .. table.concat(b, ","))
+end)
 
 local function write_item(it)
   local n = 0
