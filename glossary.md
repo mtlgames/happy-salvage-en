@@ -225,7 +225,7 @@ Prose rulings (not checked by the tool):
 - ウフフッ "Hehe"; グッンナイ (Rosidy) "Nighty-night"; （プルルルル…） "(Rrrring...)"; （プツッ） "(Click)".
 - 方角 and 方角へ in the Mahalo riddle are both "Direction".
 - 先生 alone, for Rosidy: "Sensei".
-- Ruly is 10. Any line that is suggestive about her in the Japanese is written innocent (5980:14, 30, 36, 38, 45; 9012:4). Reviewers: do not restore it. Marina (17) and Ranai (16): romance stays chaste and vague (5890:12, 52).
+- Ruly is 10. Any line that is suggestive about her in the Japanese is written innocent (5980:14, 30, 36, 38, 45; 9012:4), and her デート is a day out to play, his promise a big brother's (5900:11; 5960:6; 5970:9; 5980; 7003; 7111:15-28). 37:90 and 37:113 stay as they are: a small child's "when I grow up", which Marina's own childhood promise answers. Reviewers: do not restore it. Marina (17) and Ranai (16): romance stays chaste and vague (5890:12, 52).
 
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
@@ -296,7 +296,7 @@ Graphics and movies (drawn text; tables in `gfx/`):
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
 | 乗員・待機（ボタン） | Crew, Standby | | crew screen; 定員3名 出航 "Crew of 3   Set Sail" | |
-| 振動 / 声音量 | Vibration / Voice Vol. | | options | |
+| 振動 / 声音量 | Vibration / Voice Volume | | options | |
 | サルベージ結果 | Salvage Results | | ダメージ数 Damage, 回避率 Evasion, ボンベ残り Tanks Left, 評価 Rating | |
 | おまけメニュー | Bonus Menu | | CG選択画面 CG Gallery, サウンド選択 Sound Select, ヴォイス選択 Voice Select, 環境音 Ambience | |
 | アクアマリンの記憶 | Memories of Aquamarine | | opening song; ending song 未来～Be Happy～ "Future ~Be Happy~" | |

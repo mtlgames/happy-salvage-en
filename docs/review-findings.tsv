@@ -57,7 +57,7 @@ r08	3750:16	Important	cba429c8f7	kept	docs/style-reference.md: stretched みゅ�
 r08	3750:18	Important	b2c6205c26	kept	docs/style-reference.md: stretched みゅう～ is written "myuuu"
 r08	3750:23	Important	342d339f8b	fixed	as suggested
 r08	3750:41	Important	dfdc4509a7	kept	docs/style-reference.md: stretched みゅう～ is written "myuuu"
-r08	3750:77	Important	846ec5581d	kept	docs/style-reference.md: stretched みゅう～ is written "myuuu"
+r08	3750:77	Important	846ec5581d	fixed	now the "Myuuu" of docs/style-reference.md
 r08	3770:8	Important	eea405fb20	fixed	as suggested
 r09	3770:22	Important	b9f97e4806	fixed	own wording
 r09	3804:0	Important	dcdc2d6b47	fixed	as suggested
@@ -124,6 +124,10 @@ r14	6704:4	Important	0c2c7b77d1	fixed	as suggested
 r14	6710:0	Important	053d970e9a	fixed	as suggested
 r14	6747:3	Important	b100d8a305	fixed	as suggested
 r14	6782:1	Important	f6c8305987	fixed	as suggested
+r15	6920:7	Important	6ca519ece3	fixed	as suggested
+r15	6920:15	Important	28d7b92394	fixed	as suggested
+r15	7003:24	Important	38a7c4aabd	fixed	as suggested
+r15	7100:26	Important	5bc3552d39	fixed	as suggested
 r16	7101:24	Important	3efd386ba9	fixed	as suggested
 r16	7101:33	Important	83ade72ce5	fixed	as suggested
 r16	7111:27	Important	2e8aa0ff86	kept	docs/style-reference.md: stretched みゅう～ is written "myuuu"
@@ -247,6 +251,11 @@ r32	16010:1	Important	cdd2e58b10	fixed	as suggested
 r32	16051:4	Important	541ffa9c2c	fixed	as suggested
 r32	16052:13	Important	59ad2828df	fixed	as suggested
 r32	16161:3	Important	5f7a0236e9	fixed	as suggested
+r33	50020:5	Important	cbc971c3be	fixed	as suggested
+r33	50020:30	Important	cf43f1cb81	fixed	as suggested
+r33	50020:35	Important	49f84e107b	fixed	as suggested
+r33	50020:41	Important	5c57d40a1e	fixed	as suggested
+r33	50027:0	Important	b76496fa44	fixed	as suggested
 r34	50090:6	Important	0c8878abf6	fixed	as suggested
 r34	50090:7	Important	3be5bb58ac	fixed	as suggested
 r34	55303:17	Important	12a5a170f9	fixed	as suggested

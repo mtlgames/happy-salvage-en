@@ -81,7 +81,7 @@ exe:80011EE4	shop		アルマ：「ワタルオーナー、いくつにする？�
 exe:80011F10	shop		トーマス：「いくつにするんだ？」	Thomas: "How many'll it be?"	SLPS_028.21	0	002710	32	36
 exe:80011F34	shop		　%s個　	{12}x%s	SLPS_028.21	0	002734	8	12
 exe:80011F40	shop		ミューラー：「ありがとうございます！{lf}　　　　　　　きっとシーラ様もお気に召され{lf}　　　　　　　ることでしょう！」	Müller: "Thank you very much!{lf}I am certain Sheila-sama{lf}will be delighted with it!"	SLPS_028.21	0	002740	112	116
-exe:80011FB4	shop		トーマス：「おしっ、毎度あり～！」	Thomas: "All right, thanks!"	SLPS_028.21	0	0027B4	34	36
+exe:80011FB4	shop		トーマス：「おしっ、毎度あり～！」	Thomas: "Right! Thanks a bunch!"	SLPS_028.21	0	0027B4	34	36
 exe:80011FD8	shop		ミューラー：「そうですか…　残念ですが{lf}　　　　　　　仕方ありませんな」	Müller: "I see... A pity,{lf}but it cannot be helped."	SLPS_028.21	0	0027D8	71	72
 exe:80012020	shop		アルマ：「わかった…」	Alma: "Understood..."	SLPS_028.21	0	002820	22	24
 exe:80012038	shop		アルマ：「今回の売上げは…{lf}　　　　　%sＦ＄です」	Alma: "Sales this time...{lf}%sF$."	SLPS_028.21	0	002838	49	52

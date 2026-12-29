@@ -15,9 +15,9 @@ happy_menus_green	font=MPLUSRounded1c-ExtraBold.ttf size=13 fill=#ffffff-#ceefde
 happy_menus_bonus	font=MPLUSRounded1c-ExtraBold.ttf size=15 fill=#efdeef shadow=1,1,#000008 clear=#424a6b
 happy_menus_btn	font=PT_Sans-Narrow-Web-Bold.ttf size=12 fill=#ffffff-#b5cece stroke=1,#42526b clear=alpha
 happy_menus_snd	font=PT_Sans-Narrow-Web-Bold.ttf size=13 fill=#ffffff-#9c94c6 stroke=1,#292952 clear=alpha
-happy_menus_opt	font=PT_Sans-Narrow-Web-Bold.ttf size=11 fill=#081852 stroke=1,#ffffff clear=alpha
-happy_menus_optrow	font=PT_Sans-Narrow-Web-Bold.ttf size=11 fill=#081852 clear=#42a594
-happy_menus_optbg	font=PT_Sans-Narrow-Web-Bold.ttf size=11 fill=#081852 clear=inpaint:#081852,110 grow=1
+happy_menus_opt	font=PT_Sans-Narrow-Web-Bold.ttf size=11 aa=0 fill=#081852 stroke=1,#ffffff clear=alpha
+happy_menus_optrow	font=PT_Sans-Narrow-Web-Bold.ttf size=11 aa=0 fill=#081852 clear=#42a594
+happy_menus_optbg	font=PT_Sans-Narrow-Web-Bold.ttf size=11 aa=0 fill=#081852 clear=inpaint:#081852,110 grow=1
 happy_menus_head	font=LuckiestGuy-Regular.ttf size=16 clear=alpha
 happy_menus_logo	font=LuckiestGuy-Regular.ttf size=40 stroke=1,#000810 clear=alpha
 happy_menus_rname	font=PT_Sans-Narrow-Web-Bold.ttf size=11 stroke=1,#ded6d6;1,#636363 clear=alpha
@@ -46,7 +46,7 @@ otakara_screens_title	font=MPLUSRounded1c-ExtraBold.ttf size=36 fill=#1830b0 str
 otakara_screens_list	font=MPLUSRounded1c-Bold.ttf size=18 fill=#f86868
 otakara_screens_small	font=PT_Sans-Narrow-Web-Bold.ttf size=13 fill=#ffffff
 otakara_screens_help	font=PT_Serif-Web-Bold.ttf size=14 align=l fill=#101010 stroke=2,#ffffff
-movie_sub	font=MPLUSRounded1c-Bold.ttf size=15 line=17 valign=b fill=#ffffff stroke=2,#101010
+movie_sub	font=MPLUSRounded1c-Bold.ttf size=15 line=17 valign=b fill=#ffffff stroke=2,#101010 glow=4,#000000
 movie_small	font=PT_Sans-Narrow-Web-Bold.ttf size=12 line=12 fill=#ffffff
 movie_red	font=PT_Serif-Web-Bold.ttf size=40 fill=#101010 clear=col:9
 movie_role	font=PT_Serif-Web-Bold.ttf size=24 fill=#ffffff clear=row

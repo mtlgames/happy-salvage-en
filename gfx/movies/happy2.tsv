@@ -32,17 +32,17 @@ c19	1100	1114	14,30,292,164	movie_red	size=40		なんと	What's More...
 c20	1136	1165	14,30,292,164	movie_red	size=34		映像特典付	With Bonus|Footage!
 s01	1248	1317	10,180,300,40	movie_sub		Miki	これがミキのメガネ。いい子に見えますか？	Here are Miki's glasses!|Do I look like a good girl?
 s01b	1333	1347	10,180,300,40	movie_sub		off camera ?	すごいね	You sure do!
-s02	1348	1378	10,180,300,40	movie_sub		Miki	超優等生に見えますか？	Do I look like|a top student?
+s02	1348	1378	10,180,300,40	movie_sub		Miki	超正統派に見えますか？（?）	Do I look|prim and proper?
 s03	1385	1465	10,180,300,40	movie_sub		Miki	よかった。がんばるね	Oh, good!|I'll do my best!
 c21	1507	1585	76,164,130,38	movie_cam	clear=inpaint:#c040b0,100;#401838,70 grow=3		里美カメラ	Satomi Cam
 s04	1475	1499	10,8,300,36	movie_sub	valign=t	Satomi	今、私、里美が撮ってる	I'm Satomi, and I'm filming!
 s05	1500	1530	10,8,300,36	movie_sub	valign=t	Satomi	マリナちゃん、大好き	Marina-chan, I love you!
 s06	1620	1650	10,180,300,40	movie_sub		Satomi	かわいいですね	Isn't she cute?
-s07	1680	1709	10,180,300,40	movie_sub		Satomi	お、ドアップ	Ooh, extreme close-up!
-s08	1710	1740	10,180,300,40	movie_sub		Marina	びっくりした	You scared me!
+s07	1680	1707	10,180,300,40	movie_sub		Satomi	お、ドアップ	Ooh, extreme close-up!
+s08	1708	1740	10,180,300,40	movie_sub		Marina / Satomi ?	わっ！（?）　びっくりした	- Whoa!|- You scared me!
 s09	1755	1784	10,180,300,40	movie_sub		Satomi	ドアップです	It's an extreme close-up!
-s10	1785	1814	10,180,300,40	movie_sub		Satomi ?	おはよう	Good morning!
-s11	1815	1845	10,180,300,40	movie_sub		Satomi	里美でした	Satomi here, signing off!
+s10	1785	1822	10,180,300,40	movie_sub		Satomi / Marina ?	おはよう　おはよう	- Morning!|- Good morning!
+s11	1823	1849	10,180,300,40	movie_sub		Satomi	里美でした	Satomi, signing off!
 c22	2317	2355	14,30,292,164	movie_red	size=34		この続きはビデオ＆DVDで…！！	See the Rest on|Video & DVD...!!
 c23	2497	2625	36,113,58,16	movie_small	fill=#ffffff clear=inpaint:#ffffff,24;#a08890,40 size=11 stroke=1,#806070		TVドラマ	TV Drama
 c23	2497	2625	34,182,124,22	movie_small	fill=#c03060 size=15 stroke=1,#ffffff clear=inpaint:#c03060,90;#ffffff,24		発売＆レンタル	Sale & Rental
@@ -52,7 +52,7 @@ c23	2497	2625	186,192,90,15	movie_small	fill=#404040 size=12 stroke=1,#ffffff cl
 c24	2677	2695	14,30,292,164	movie_red	size=40 fill=#e0e8ff-#6080d0 stroke=1,#404060		乞う、御期待	Stay Tuned!
 c25	2737	2767	50,180,220,24	movie_small	clear=#0a0a0a size=11		©2000 スタジオコミックス・メディアワークス　©2000 テレビ朝日／読売エージェンシー	(C)2000 Studio Comix / MediaWorks|(C)2000 TV Asahi / Yomiuri Agency
 s00	755	795	10,180,300,40	movie_sub		off camera ?	あ、ワタルちゃんだ（?）	Oh, it's Wataru-chan!
-s12	1850	1880	10,180,300,40	movie_sub		Ami ?	あ、でも水だと重い、重い	Oh, but it's heavy|in the water! So heavy!
-s13	1905	1935	10,180,300,40	movie_sub		Ami ?	水じゃなかったら重たくないもんね	Out of the water,|it's not heavy at all!
-s14	1950	1980	10,180,300,40	movie_sub		Ami ?	あ、あるんですけどね、ほんと（?）	Well, it does weigh|something, really!
+s12	1850	1880	10,180,300,40	movie_sub		Ami ?	あ、でも水だと重い、重い	Oh, it's so heavy|in the water!
+s13	1905	1935	10,180,300,40	movie_sub		Ami ?	水じゃなかったら重たくないもんね	It's light|out of the water.
+s14	1950	1980	10,180,300,40	movie_sub		Ami ?	あ、あるんですけどね、ほんと（?）	Well, it does weigh|something!
 s15	2380	2460	10,180,300,40	movie_sub		All	恋と冒険で、ビーハッピー！	With love and adventure,|be happy!

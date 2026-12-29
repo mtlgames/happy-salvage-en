@@ -17,3 +17,7 @@ One line each: the reference file it belongs in, then the fact.
 - `references/graphics.md` Edit and re-import. The Edit and Write tools drop a trailing tab, which shifts TSV columns. Keep a non-empty column last in the replaced text.
 - `references/translation.md` Review. `batches.py fix` also changes lines with the same Japanese that still copy the old English, without listing them. When a fix is right for one copy only, diff the script afterwards.
 - `references/translation.md` Review. A phase check that only lints passes with review findings still open: compare every Critical and Important finding with today's English (`tools/check_reviews.py` here).
+- `references/translation.md` Review. Reviewers don't all use bullets: a findings parser that reads only `- ` lines skipped two whole reports. Fail on any line under Critical or Important that has no id.
+- `references/translation.md` Review. `qa_gate.py` compares a story verdict's time with the chapter's, so copying an old report into a new verdict passes. Write the sha1 of the reviewed text into each report and compare that (`tools/story_review.py`).
+- `references/translation.md` Review. Story chapters need the event's branch commands between the lines: without them a reviewer reads exclusive outcomes as one talk. The first run with them listed 34 Important findings in chapters that had all passed.
+- `references/graphics.md` Edit and re-import. A font squeezed below its natural width falls apart once antialiasing is off. Use a smaller size at full width, or widen the box.

@@ -255,6 +255,23 @@ def story(synopsis):
     return out
 
 
+BRANCH = re.compile(rb"(?m)^[ \t]*(EVENT_START[^\r\n]*|IF(?:NOT)?(?:_FLAG)?\b[^\r\n]*|ENDIF|EXIT|SELECT_WINDOW|\w+:)")
+
+
+def branches(entries):
+    """{entry key: "-- IF ($SELECT == 1) THEN" lines}: the event commands between a line and the one before it."""
+    data, out, last = (ROOT / "work/happy/tree/T/EVENT.OUT").read_bytes(), {}, ("", 0)
+    for e in entries:
+        source = e["_row"].get("source") or ""
+        if not source.endswith(".TXT"):  # menus and tables
+            continue
+        at = int(e["_row"]["offset"], 16)
+        start = last[1] if last[0] == source and last[1] <= at else max(data.rfind(b"EVENT_START", 0, at), 0)
+        out[entry_key(e)] = "".join(f"-- {m[1].decode('cp932').strip()}\n" for m in BRANCH.finditer(data, start, at))
+        last = source, at
+    return out
+
+
 def encodable(char):
     return " " <= char <= "~" or char == "ü"
 # ---- end of ADAPTER ----
@@ -586,13 +603,15 @@ def pairs(names, out, lang2=None):
 
 
 def chapters(synopsis, out):
-    """One file per chapter for the story pass, `>> id | speaker | JP` / EN in story order (story() maps them)."""
+    """One file per chapter for the story pass, `>> id | speaker | JP` / EN in story order (story() maps them), with
+    the event's branches between them as `-- ` lines."""
     out.mkdir(parents=True, exist_ok=True)
     placed, written = set(), set()
     for n, (name, entries) in enumerate(story(synopsis), 1):
         slug = re.sub(r"[^a-z0-9]+", "_", name.lower()).strip("_") or "chapter"
         path = out / f"{n:02d}_{slug}.txt"
-        rows = [f">> {entry_key(e)} | {e.get('speaker', '')} | {e['jp']}\n   {e.get('en', '')}\n" for e in entries if e.get("jp")]
+        paths = branches(entries)
+        rows = [f"{paths.get(entry_key(e), '')}>> {entry_key(e)} |{e.get('speaker', '')} | {e['jp']}\n   {e.get('en', '')}\n" for e in entries if e.get("jp")]
         path.write_text("".join(rows) + f"## END - {len(rows)} entries\n", encoding="utf-8", newline="\n")
         placed |= {entry_key(e) for e in entries}
         written.add(path.name)

@@ -17,16 +17,20 @@ ID = re.compile(r"(?:\d+|exe|item):[0-9A-F]+")
 
 
 def findings(report):
-    """[(id, severity)] of one report's Critical and Important bullets."""
-    out, severity = [], None
+    """[(id, severity)] of one report's Critical and Important findings, one per line, with or without a bullet."""
+    out, severity, seen = [], None, set()
     for line in report.split("===FIXES===")[0].splitlines():
+        line = line.strip().removeprefix("- ")
         if line.startswith("#"):
             severity = next((s for s in ("Critical", "Important") if s in line), None)
-        elif severity and line.startswith("- "):
+            seen.add(severity)
+        elif severity and line and (ID.search(line) or not re.match(r"none\b", line, re.I)):
             ids = ID.findall(line.split(" - ")[0])
-            if not ids and "none" not in line.lower():
+            if not ids:
                 raise ValueError(f"no id in: {line[:80]}")
             out += [(i, severity) for i in ids]
+    if not {"Critical", "Important"} <= seen:
+        raise ValueError("no Critical or no Important section")
     return out
 
 

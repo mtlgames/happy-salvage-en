@@ -15,7 +15,7 @@ m132_sp13	5,3,114,14	Crew of 5   Set Sail		happy_menus_blue
 m137_sp00	0,0,40,16	Vibration		happy_menus_opt
 m137_sp01	0,0,52,16	Sound		happy_menus_opt
 m137_sp02	0,0,52,16	Voice		happy_menus_opt
-m137_sp03	0,0,44,16	Voice Vol.		happy_menus_opt
+m137_sp03	0,0,44,16	Voice Volume	box=-1,0,46,16 size=9	happy_menus_opt
 m137_sp08	0,0,56,16	Mono		happy_menus_opt
 m137_sp09	0,0,28,16	On		happy_menus_opt
 m137_sp10	0,0,28,16	Off		happy_menus_opt
@@ -25,7 +25,7 @@ m137_sp19	4,2,60,13	Sound	box=7,1,52,15	happy_menus_optrow
 m137_sp19	72,2,58,13	Mono	box=72,1,56,15	happy_menus_optrow
 m137_sp19	142,2,58,13	Stereo	box=144,1,52,15	happy_menus_optrow
 m137_sp20	4,1,58,15	Voice	box=7,1,52,15	happy_menus_optrow
-m137_sp21	4,1,56,15	Voice Vol.	box=8,1,44,15	happy_menus_optrow
+m137_sp21	4,1,64,15	Voice Volume	box=8,1,56,15	happy_menus_optrow
 m137_sp22	keep	Latin already (BGM, OFF)		happy_menus_optrow
 m137_sp23	keep	Latin already (SE, OFF)		happy_menus_optrow
 m137_sp24	0,0,92,26	Options	size=20 fill=#c6d6ff-#94adef stroke=2,#4a4a9c;1,#001039	happy_menus_head
@@ -37,11 +37,11 @@ m137_bg00	202,70,52,16	Stereo		happy_menus_optbg
 m137_bg00	65,88,52,16	Voice		happy_menus_optbg
 m137_bg00	147,88,28,16	On		happy_menus_optbg
 m137_bg00	214,88,28,16	Off		happy_menus_optbg
-m137_bg00	66,106,44,16	Voice Vol.		happy_menus_optbg
+m137_bg00	66,106,56,16	Voice Volume		happy_menus_optbg
 m137_bg00	112,18,92,32	Options	box=112,22,92,27 clear=none size=20 fill=#c6d6ff-#94adef stroke=2,#4a4a9c;1,#001039	happy_menus_head
 m137_bg01	keep	no text of its own (panel edge and pink background)		happy_menus_optbg
 m175_sp00	0,0,108,25	CG Gallery	fill=#d61818 stroke=2,#efef6b;1,#639429	happy_menus_head
-m176_sp00	30,0,18,16	Prev		happy_menus_btn
+m176_sp00	30,0,18,16	Back		happy_menus_btn
 m176_sp01	0,0,22,16	Next		happy_menus_btn
 m176_sp02	0,0,32,16	Select		happy_menus_btn
 m176_sp03	0,0,32,16	Back		happy_menus_btn

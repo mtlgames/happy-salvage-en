@@ -9,6 +9,7 @@ from concurrent.futures import ThreadPoolExecutor
 import gfx
 
 JOBS = [["tools/batches.py", "check"], ["tools/batches.py", "lint"], ["tools/check_reviews.py"], ["tools/movies.py", "check"],
+        ["tools/story_review.py", "check"],
         ["tools/skill.py", "qa_gate.py", "check", "work/qa/story/manifest.tsv", "work/qa/story/verdicts",
          "--polish", "docs/polish.md"],
         *(["tools/gfx.py", "check", g] for g in sorted({r["group"] for r in gfx.rows(gfx.GFX / "images.tsv")}))]

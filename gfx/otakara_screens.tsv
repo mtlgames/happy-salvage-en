@@ -22,15 +22,15 @@ o_title21	0,16,640,63	There's still plenty of treasure!!	otakara_screens_title	c
 o_title21	0,90,640,155 0,245,365,80 365,245,270,38 0,335,640,125		otakara_screens_list	clear=none
 o_title21	12,101,130,26	Dengeki Bunko	otakara_screens_list	align=l
 o_title21	144,98,258,15	Author: Raita Okura  Art: Kouji Ogata, Kenichi Onuki	otakara_screens_small	align=l size=12
-o_title21	144,113,258,15	Pub. MediaWorks / Dist. Kadokawa Shoten	otakara_screens_small	align=l
+o_title21	144,113,258,15	Publisher: MediaWorks / Distributor: Kadokawa Shoten	otakara_screens_small	align=l
 o_title21	14,129,300,23	Happy Salvage 1-2	otakara_screens_list	align=l
 o_title21	405,101,110,25	Video (Retail)	otakara_screens_list	fill=#90a0f8
 o_title21	522,96,100,30	King|Records	otakara_screens_small	line=14 align=l
 o_title21	396,129,236,23	HAPPYSALVAGE 1-4	otakara_screens_list	fill=#90a0f8
 o_title21	60,160,260,15	Dengeki PlayStation Special Edition	otakara_screens_small	clear=none
 o_title21	14,177,162,23	Dengeki Koryaku-Oh	otakara_screens_list	align=r size=16
-o_title21	184,174,160,15	Pub. MediaWorks	otakara_screens_small	align=l
-o_title21	184,188,160,15	Dist. Kadokawa Shoten	otakara_screens_small	align=l
+o_title21	184,174,160,15	Publisher: MediaWorks	otakara_screens_small	align=l
+o_title21	184,188,160,15	Distributor: Kadokawa Shoten	otakara_screens_small	align=l
 o_title21	60,201,240,21	Happy Salvage	otakara_screens_list	clear=none
 o_title21	60,221,240,21	Official Fan Book	otakara_screens_list	clear=none
 o_title21	346,171,176,25	Video (Rental)	otakara_screens_list	fill=#90a0f8
@@ -40,8 +40,8 @@ o_title21	286,225,48,23	DVD	otakara_screens_list	fill=#90a0f8 size=20
 o_title21	340,234,130,16	King Records	otakara_screens_small	align=l
 o_title21	284,255,240,23	HAPPYSALVAGE 1-2	otakara_screens_list	fill=#90a0f8
 o_title21	14,265,100,24	Dengeki Mook	otakara_screens_list	align=l size=15
-o_title21	120,251,160,15	Pub. MediaWorks	otakara_screens_small	align=l
-o_title21	120,266,160,15	Dist. Kadokawa Shoten	otakara_screens_small	align=l
+o_title21	120,251,160,15	Publisher: MediaWorks	otakara_screens_small	align=l
+o_title21	120,266,160,15	Distributor: Kadokawa Shoten	otakara_screens_small	align=l
 o_title21	20,286,330,21	TV Drama  HAPPY SALVAGE	otakara_screens_list	clear=none
 o_title21	20,307,330,20	Making-of Book (tentative)	otakara_screens_list	size=16
 o_title21	522,245,108,36	For details|see here	otakara_screens_small	size=16 line=17 fill=#f8f890

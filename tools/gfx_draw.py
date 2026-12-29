@@ -102,6 +102,8 @@ def text_mask(text, box, o, where):
             raise ValueError(f"{where}: {text!r} is {widest:.0f} px wide, the box has {room}")
     if scale != 1:
         masks = [m.resize((max(1, int(m.width * scale)), m.height), Image.LANCZOS) for m in masks]
+        if o.get("aa") == "0":
+            masks = [m.point(lambda v: 255 * (v > 127)) for m in masks]
     pitch = int(o.get("line", max(m.height for m in masks)))
     total = Image.new("L", (max(m.width for m in masks), pitch * (len(masks) - 1) + max(m.height for m in masks)))
     for n, m in enumerate(masks):
