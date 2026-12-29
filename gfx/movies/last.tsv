@@ -1,0 +1,38 @@
+key	frame	rect	jp	en
+c00	817	158,30,156,180	*企画・総監督|大倉らいた	*Concept & Chief Director|Raita Okura
+c01	885	158,30,156,180	*キャラクター原案|緒方剛志||*キャラクター原画|大貫健一	*Original Character Design|Kouji Ogata||*Character Art|Kenichi Onuki
+c02	952	6,30,156,180	*シナリオ|大倉らいた|東義人||*スクリプト作成|東義人|辻聖	*Scenario|Raita Okura|Yoshito Azuma||*Scripting|Yoshito Azuma|Satoshi Tsuji
+c03	1020	6,30,156,180	*音楽|濱田智之||*音響効果|藤木学	*Music|Tomoyuki Hamada||*Sound Effects|Manabu Fujiki
+c04	1087	158,30,156,180	*開発ディレクター|嶋田裕一郎|尾崎耕平||*プログラム|株式会社翔泳社|清水政登|石川貴久	*Development Directors|Yuichiro Shimada|Kohei Ozaki||*Programming|Shoeisha Co., Ltd.|Masato Shimizu|Takahisa Ishikawa
+c05	1154	10,46,300,20	*CG作成・データ変換	*CG Production & Data Conversion
+c05	1154	10,70,146,116	株式会社翔泳社||成川稔|高松麻弥子|有高実|善方尚人	Shoeisha Co., Ltd.||Minoru Narikawa|Mayako Takamatsu|Minoru Aritaka|Naoto Zenpo
+c05	1154	162,70,150,116	櫻井恒|萩谷泰成||スタジオゼルフレックス|山口和宣|市川宏|木村由宏	Hisashi Sakurai|Yasunari Hagiya||Studio Zelflex|Kazunori Yamaguchi|Hiroshi Ichikawa|Yoshihiro Kimura
+c06	1222	6,16,156,208	*オープニング・ソング|「Aquamarineの記憶」||*唄|増田ゆき|*作詞作曲|濱田智之|*編曲|幡手康隆|*コーラス|浅田優美|*ギター|幡手康隆	*Opening Song|"Memories of Aquamarine"||*Vocals|Yuki Masuda|*Lyrics & Music|Tomoyuki Hamada|*Arrangement|Yasutaka Hatade|*Chorus|Yumi Asada|*Guitar|Yasutaka Hatade
+c07	1290	6,16,156,208	*エンディング・ソング|「未来 ～Be Happy～」||*唄|シフォン|*原詩|大倉らいた|*作詞作曲|濱田智之|*編曲|武井浩之|*ギター|幡手康隆	*Ending Song|"Future ~Be Happy~"||*Vocals|Chiffon|*Original Poem|Raita Okura|*Lyrics & Music|Tomoyuki Hamada|*Arrangement|Hiroyuki Takei|*Guitar|Yasutaka Hatade
+c08	1357	158,6,156,234	*キャスト|*七海ワタル|佐藤勇|*七海マリナ|増田ゆき|*ミランダ|氷上恭子|*ラナイ|大谷育江|*ロシディ|金月真美	*Cast||*Wataru Nanami|Isamu Sato|*Marina Nanami|Yuki Masuda|*Miranda|Kyoko Hikami|*Ranai|Ikue Otani|*Rosidy|Mami Kingetsu
+c09	1424	158,6,156,234	*ルーリー|阪口あや|*エリッサ|横手久美子|*パナシェ|高森奈緒|*アルマ|黒崎彩子|*マーシュ|小島幸子	*Ruly|Aya Sakaguchi|*Elissa|Kumiko Yokote|*Panache|Nao Takamori|*Alma|Ayako Kurosaki|*Marsh|Sachiko Kojima
+c10	1492	6,16,156,208	*キャスティング協力|江崎プロダクション|長谷川たか子|宮本朋律||*録音スタジオ・スタッフ|T's Music|富永幸治||サクシード|光石誠	*Casting Support|Ezaki Production|Takako Hasegawa|Tomonori Miyamoto||*Recording Studio Staff|T's Music|Koji Tominaga||Succeed|Makoto Mitsuishi
+c11	1560	6,30,156,180	*オープニング|*イベントアニメーション||*絵コンテ|阿部邦博||*作画監督|大貫健一	*Opening &|*Event Animation||*Storyboards|Kunihiro Abe||*Animation Director|Kenichi Onuki
+c12	1627	158,30,156,180	*原画|阿部邦博|杉本功||*デジタル編集＆変換|中原順志||*音響効果|神保大介（楽音舎）	*Key Animation|Kunihiro Abe|Isao Sugimoto||*Digital Editing & Conversion|Junji Nakahara||*Sound Effects|Daisuke Jinbo (Rakuonsha)
+c13	1694	158,30,156,180	*イベントビジュアルシーン||*作画監督|大貫健一||*原画|大友紀弥|大貫健一|KAME|田沼雄一郎	*Event Visual Scenes||*Animation Director|Kenichi Onuki||*Key Animation|Noriya Otomo|Kenichi Onuki|KAME|Yuichiro Tanuma
+c14	1762	6,30,156,180	西村博之|萩谷泰成|福田道生|柳田義明|山形厚史||*（アイウエオ順）	Hiroyuki Nishimura|Yasunari Hagiya|Michio Fukuda|Yoshiaki Yanagida|Atsushi Yamagata||*(in Japanese alphabetical order)
+c15	1830	10,30,146,180	*動画|岡本弘樹|山田雄一郎|蔭山武彦|鈴木豪|覚張真弓|青木一恵|須永玲子|阿部隆之	*In-Between Animation|Hiroki Okamoto|Yuichiro Yamada|Takehiko Kageyama|Go Suzuki|Mayumi Kakubari|Kazue Aoki|Reiko Sunaga|Takayuki Abe
+c15	1830	162,30,150,180	神山昌子|小池千寿子|岡本明恵|佐橋朋恵||*動画チェック|荻野信子|河野隆子	Masako Kamiyama|Chizuko Koike|Akie Okamoto|Tomoe Sahashi||*In-Between Check|Nobuko Ogino|Takako Kono
+c16	1897	10,30,146,180	*ペイント|井澤剛|鈴木美和子|石川恭介|古賀一臣|橋本桂一|丸茂恵美|丸山美江子|石田美由紀|金井秀樹	*Paint|Tsuyoshi Izawa|Miwako Suzuki|Kyosuke Ishikawa|Kazuomi Koga|Keiichi Hashimoto|Emi Marumo|Mieko Maruyama|Miyuki Ishida|Hideki Kanai
+c16	1897	162,30,150,180	木村正恵|小野島寛||*デジタルペイント|*色彩設定|渡邊正樹|*色指定|東原麻里|安藤智美	Masae Kimura|Hiroshi Onojima||*Digital Paint|*Color Design|Masaki Watanabe|*Color Key|Mari Higashihara|Tomomi Ando
+c17	1964	158,30,156,180	*特殊効果|小野島寛||*美術監督|中村千恵子||*背景|花田千恵子	*Special Effects|Hiroshi Onojima||*Art Director|Chieko Nakamura||*Backgrounds|Chieko Hanada
+c18	2032	6,30,156,180	*制作担当|青柳宏宣||*制作デスク|加藤淳||*プロデューサー|松倉友二	*Production Manager|Hironobu Aoyagi||*Production Desk|Jun Kato||*Producer|Yuji Matsukura
+c19	2100	6,30,156,180	*CG＆アニメーション制作|J.C.STAFF||*制作プロデュース|株式会社フィールドワイ|鈴木誠二	*CG & Animation Production|J.C.STAFF||*Production Supervision|Field-Y Inc.|Seiji Suzuki
+c20	2167	158,30,156,180	*背景・アイテム制作|株式会社アストロビジョン||*デザイン|脇威志|島内哲朗|*CGスキャン|西川知宏|*制作|啓乕宏之	*Background & Item Production|Astro Vision Co., Ltd.||*Design|Takeshi Waki|Tetsuro Shimauchi|*CG Scanning|Tomohiro Nishikawa|*Production|Hiroyuki Keitora
+c21	2234	10,30,146,180	*サルベージマップデザイン|山田謙二|*ハルクインマップデザイン|山吹梅太郎||*マップグラフィック|野口肇|チボ|マスター7|柿沼利道	*Salvage Map Design|Kenji Yamada|*Halquin Map Design|Umetaro Yamabuki||*Map Graphics|Hajime Noguchi|Chibo|Master 7|Toshimichi Kakinuma
+c21	2234	162,30,150,180	*プチキャラクターグラフィック|KOOLKIZZ|岡林俊之|二宮崇|有馬千佳|松崎亮博	*Mini Character Graphics|KOOLKIZZ|Toshiyuki Okabayashi|Takashi Ninomiya|Chika Arima|Akihiro Matsuzaki
+c22	2302	6,30,156,180	*タイトルロゴデザイン|神宮司訓之||*七海商会ロゴデザイン|神宮司訓之||*キャプテンモンド紋章デザイン|後藤なお	*Title Logo Design|Noriyuki Jinguji||*Nanami Trading Co. Logo Design|Noriyuki Jinguji||*Captain Mondo Crest Design|Nao Goto
+c23	2370	6,30,156,180	*ジオラマ作成|加藤進太郎||*ビジュアルサポート|大熊博隆|青島あつこ|大内啓輔	*Diorama|Shintaro Kato||*Visual Support|Hirotaka Okuma|Atsuko Aoshima|Keisuke Ouchi
+c24	2437	158,16,156,208	*広報|濱田直樹|鈴木則道|角田史|重谷敬代||*営業|灰鰤寺之殿|鬼瓦虫蔵|源こぶ平|伊藤弘美	*Publicity|Naoki Hamada|Norimichi Suzuki|Fumi Tsunoda|Takayo Shigetani||*Sales|Haiburiji no Tono|Mushizo Onigawara|Kobuhei Minamoto|Hiromi Ito
+c25	2504	158,10,156,220	*制作協力|電撃G'sマガジン|電撃PlayStation|電撃PlayStation D|電撃王|電撃攻略王|電撃hp|電撃大王|電撃Animation magazine|電撃文庫編集部|電撃コミックガオ！|電撃Hobby MAGAZINE	*Production Cooperation|Dengeki G's Magazine|Dengeki PlayStation|Dengeki PlayStation D|Dengeki Oh|Dengeki Koryaku-Oh|Dengeki hp|Dengeki Daioh|Dengeki Animation Magazine|Dengeki Bunko Editors|Dengeki Comic Gao!|Dengeki Hobby Magazine
+c26	2572	158,30,156,180	T's Music|株式会社フィールドワイ|J.C.STAFF|株式会社デジタルデザインラボラトリー|有限会社STF Project|株式会社翔泳社	T's Music||Field-Y Inc.||J.C.STAFF||Digital Design Laboratory Inc.||STF Project Ltd.||Shoeisha Co., Ltd.
+c27	2640	6,30,156,180	*プロダクション協力||江崎プロダクション|大沢事務所|賢プロダクション	*Agencies||Ezaki Production|Osawa Office|Ken Production
+c28	2707	6,16,156,208	*スペシャルサンクス||吉田隆|原太郎|加藤智|北山のり子|重谷敬代|竹本孝次|工藤稜|駒形和重|タムタム|鈴木ウイリー	*Special Thanks||Takashi Yoshida|Taro Hara|Satoshi Kato|Noriko Kitayama|Takayo Shigetani|Koji Takemoto|Ryo Kudo|Kazushige Komagata|Tamtam|Willie Suzuki
+c29	2774	158,16,156,208	*アシスタントプロデューサー|小澤文彦||*プロデューサー|安蒜利明||*統括プロデューサー|井上泰一	*Assistant Producer|Fumihiko Ozawa||*Producer|Toshiaki Anbiru||*Executive Producer|Taiichi Inoue
+c30	2842	158,30,156,180	*製作|佐藤辰男	*Presented by|Tatsuo Sato
+c31	2910	10,60,300,110	*制作著作||スタジオコミックス|株式会社メディアワークス	*Produced and Copyrighted by||Studio Comix|MediaWorks Inc.

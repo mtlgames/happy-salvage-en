@@ -46,10 +46,10 @@ Per **D5**: translate all graphics text; the original Japanese title logo stays 
 - `T/B/444.TIM` (`GAME OVER`), `T/B/803.TIM` (English handwritten note), `T/B/999.TIM` (world map with English island names `Halquin`, `Parkland`, `Mallaha`, `Lackport`, `Grandburg`, `Micellia`, `Jaspar`), and all remaining 210 `T/B/*.TIM` scenes.
 - `D/KYOU/TANBG.P/NEWBG.TIM` (`MAP VIEW`, `ITEMS`, `CREATURE`, `LV1..5`), `UMIJYOU.TP3/PRETO.TIM` (`Knife..Other`), `LVUP.TIM` (`LEVEL UP`), `BIVE_ON/OFF.TIM`, `FONT671.TIM` (`A-Z 0-9 ?`), `D/NEW/JYOU0.P` (16 item icon strips), `D/P/MAP.P` (sprites/BGs/map data only).
 
-### Disc 1 FMVs (check audio/credits in Phase 6)
-- `OP.STR` (104.5 s, 320×240): opening movie (vocal theme song — check if lyrics/credits appear).
-- `HOUKAI.STR` (26.9 s, 320×240): collapse cutscene (check for voice/text).
-- `LAST.STR` (205.0 s, 320×240): ending movie + likely staff credits (per D3, credits are in English; check if burned into video frames and note `patchaudit.py` carry-limit rule before re-encoding STR).
+### Disc 1 FMVs (15 fps; checked in Phase 6, English in `gfx/movies/`, drawn by `tools/movies.py`)
+- `OP.STR` (104.5 s, 320×240): only text is the title logo, kept as on the title screen. Theme song, no lyrics on screen.
+- `HOUKAI.STR` (26.9 s, 320×240): no text, no speech.
+- `LAST.STR` (205.0 s, 320×240, 3,075 frames): staff roll burned into the picture, 32 cards on black + `END`. Card *n* fades in at frame 795 + 67.5*n* and stands still for about 44 frames. English: `gfx/movies/last.tsv`. Re-encoding: only the text column changes; mind the `patchaudit.py` carry limit (16 MB).
 
 ---
 
@@ -94,7 +94,7 @@ Per **D5**: translate all graphics text; the original Japanese title logo stays 
   - 32 unique stat profile cards (`YP0101`..`YP3201`, 240×214 4bpp — 種族/性別/誕生日/血液型/年齢/身長/体重/3サイズ on flat dark box).
 
 ### 4. Disc 2 FMVs & Voice Clips
-- `VOICE/HAPPY1.STR` (30.2 s, 320×224): game commercial.
-- `VOICE/HAPPY2.STR` (184.5 s, 320×224): live-action/game making-of movie.
-- `VOICE/Z3202243.STR` (4.0 s, 320×224): short clip.
-- `VOICE/XA0003.STR` (323.8 s audio-only, 140 XA clips): character voice samples played from `XATEST`.
+- `VOICE/HAPPY1.STR` (30.2 s, 320×224): game commercial, Japanese narration + a song caption and an end card. English: `gfx/movies/happy1.tsv` (`s*` rows are subtitles, `c*` rows captions; `frame`..`end` is approximate to half a second).
+- `VOICE/HAPPY2.STR` (184.5 s, 320×224): promo for the live-action TV drama, name plates, red title cards, some speech. English: `gfx/movies/happy2.tsv`; `(?)` in `jp` = hard to hear. Narration that only reads a card aloud has no subtitle.
+- `VOICE/Z3202243.STR` (4.0 s, 320×224): no text, no speech.
+- `VOICE/XA0003.STR` (323.8 s audio-only, 140 XA clips): character voice samples played from `XATEST`; sound only, the button names are translated, the clips stay as they are.

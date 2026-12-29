@@ -1,0 +1,15 @@
+key	rects	text	style	options
+o_vt01a	0,0,156,54	PC Startup Sound 1	otakara_buttons_glow	box=0,0,312,54
+o_vt01b	0,0,156,54	PC Startup Sound 1	otakara_buttons_glow	box=-156,0,312,54
+o_vt02a	0,0,156,54	PC Startup Sound 2	otakara_buttons_glow	box=0,0,312,54
+o_vt02b	0,0,156,54	PC Startup Sound 2	otakara_buttons_glow	box=-156,0,312,54
+o_vt03a	0,0,156,54	PC Warning Voice	otakara_buttons_glow	box=0,0,312,54
+o_vt03b	0,0,156,54	PC Warning Voice	otakara_buttons_glow	box=-156,0,312,54
+o_vt04a	0,0,156,54	Alarm Voice	otakara_buttons_glow	box=0,0,312,54
+o_vt04b	0,0,156,54	Alarm Voice	otakara_buttons_glow	box=-156,0,312,54
+o_vt05a	0,0,156,54	Phone Message	otakara_buttons_glow	box=0,0,312,54
+o_vt05b	0,0,156,54	Phone Message	otakara_buttons_glow	box=-156,0,312,54
+o_vt06a	0,0,156,54	Battle Cry	otakara_buttons_glow	box=0,-3,312,54
+o_vt06b	0,0,156,54	Battle Cry	otakara_buttons_glow	box=-156,-3,312,54
+o_vt07a	0,0,156,54	Back	otakara_buttons_glow	box=0,0,312,54
+o_vt07b	0,0,156,54	Back	otakara_buttons_glow	box=-156,0,312,54

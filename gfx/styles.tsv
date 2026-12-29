@@ -1,0 +1,55 @@
+name	options
+happy_screens_copy	font=MPLUSRounded1c-Medium.ttf size=12 fill=#101068 clear=inpaint:#101070,130 grow=1
+happy_screens_head	font=PT_Serif-Web-Bold.ttf size=14 fill=#000000 clear=inpaint:#000000,100 grow=1
+happy_screens_key	font=PT_Sans-Narrow-Web-Bold.ttf size=14 fill=#f7f7ef shadow=1,1,#101010 clear=inpaint:#f0f0e8,56;#101010,70
+happy_screens_spec	font=PT_Sans-Narrow-Web-Bold.ttf size=11 line=10 valign=t align=l fill=#dedede clear=inpaint:#e0e0e0,140 grow=1
+happy_screens_sand	font=PatrickHand-Regular.ttf size=22 line=22 rotate=-20 fill=#a86028 shadow=1,1,#d89850 clear=inpaint:#a86028,80
+happy_hud_save	font=hud fill=#ffffff clear=alpha
+happy_hud_badge	font=hud fill=#ffffff clear=inpaint:#ffffff,60 grow=0
+happy_hud_hint	font=hud fill=#ef9cbd stroke=1,#080808 clear=alpha
+happy_hud_banner	font=hud size=2 fill=#ff0000 clear=alpha
+happy_hud_plate	font=hud fill=#e7efff-#8c949c stroke=1,#080808 clear=alpha
+happy_menus_wood	font=MPLUSRounded1c-ExtraBold.ttf size=12 fill=#ffffff-#efe7ce stroke=1,#4a3110 clear=tile:m129_sp01:5,40
+happy_menus_blue	font=MPLUSRounded1c-ExtraBold.ttf size=12 fill=#ffffff-#ced6de stroke=1,#10294a clear=tile:m131_sp11:5,40
+happy_menus_green	font=MPLUSRounded1c-ExtraBold.ttf size=13 fill=#ffffff-#ceefde shadow=1,1,#000800 clear=#103910
+happy_menus_bonus	font=MPLUSRounded1c-ExtraBold.ttf size=15 fill=#efdeef shadow=1,1,#000008 clear=#424a6b
+happy_menus_btn	font=PT_Sans-Narrow-Web-Bold.ttf size=12 fill=#ffffff-#b5cece stroke=1,#42526b clear=alpha
+happy_menus_snd	font=PT_Sans-Narrow-Web-Bold.ttf size=13 fill=#ffffff-#9c94c6 stroke=1,#292952 clear=alpha
+happy_menus_opt	font=PT_Sans-Narrow-Web-Bold.ttf size=11 fill=#081852 stroke=1,#ffffff clear=alpha
+happy_menus_optrow	font=PT_Sans-Narrow-Web-Bold.ttf size=11 fill=#081852 clear=#42a594
+happy_menus_optbg	font=PT_Sans-Narrow-Web-Bold.ttf size=11 fill=#081852 clear=inpaint:#081852,110 grow=1
+happy_menus_head	font=LuckiestGuy-Regular.ttf size=16 clear=alpha
+happy_menus_logo	font=LuckiestGuy-Regular.ttf size=40 stroke=1,#000810 clear=alpha
+happy_menus_rname	font=PT_Sans-Narrow-Web-Bold.ttf size=11 stroke=1,#ded6d6;1,#636363 clear=alpha
+happy_menus_rlabel	font=PT_Sans-Narrow-Web-Bold.ttf size=11 fill=#bd3131 stroke=1,#d6dede clear=alpha
+sign	font=game size=1 fill=#ffffff shadow=1,1,#000000 clear=#522900
+sign_small	font=Silkscreen-Regular.ttf size=8 aa=0 line=7 fill=#ffffff shadow=1,1,#000000 clear=#522900
+otakara_sister_p	font=MPLUSRounded1c-Bold.ttf size=13 line=14 wrap=1 align=l valign=t fill=#ffffff stroke=1,#312100 shadow=2,2,#100800 clear=alpha
+otakara_sister_m	font=MPLUSRounded1c-Bold.ttf size=13 line=14 wrap=1 align=l valign=t fill=#ffffff stroke=1,#002100 shadow=2,2,#000800 clear=alpha
+otakara_sister_o	font=MPLUSRounded1c-Bold.ttf size=13 line=14 wrap=1 align=l valign=t fill=#ffffff stroke=1,#290029 shadow=2,2,#100018 clear=alpha
+otakara_names_sn_b	font=PT_Serif-Web-Bold.ttf size=40 fill=#ffffd6 stroke=3,#005aff
+otakara_names_sn_m	font=PT_Serif-Web-Bold.ttf size=40 fill=#ffe7ff stroke=3,#ad008c
+otakara_names_first	font=PT_Serif-Web-Bold.ttf size=26 fill=#deffe7 stroke=3,#006b21 box=4,0,176,32
+otakara_names_last	font=PT_Serif-Web-Bold.ttf size=26 fill=#deffe7 stroke=3,#006b21 box=36,31,176,32
+otakara_names_single	font=PT_Serif-Web-Bold.ttf size=26 fill=#deffe7 stroke=3,#006b21 box=8,29,200,32
+otakara_buttons_glow	font=MPLUSRounded1c-ExtraBold.ttf size=25 fill=#ffffff stroke=2,#7373ff;1,#c6c6ff clear=bluewhite
+otakara_yuukyuu_card	font=MPLUSRounded1c-Bold.ttf size=16 line=24 align=l valign=t box=9,7,227,200 fill=#ffffff stroke=1,#63104a;1,#420831;1,#080008 shadow=1,2,#080008
+otakara_screens_copy	font=PT_Sans-Narrow-Web-Bold.ttf size=15 fill=#000000 align=l
+otakara_screens_serif	font=PT_Serif-Web-Bold.ttf size=24 fill=#181830 glow=8,#ffa8ec shadow=2,2,#ffc8f4
+otakara_screens_soon	font=MPLUSRounded1c-ExtraBold.ttf size=38 fill=#ffffff stroke=2,#88d860 glow=14,#98f058
+otakara_screens_serial	font=MPLUSRounded1c-Bold.ttf size=21 fill=#f08030 stroke=2,#ffffff
+otakara_screens_menu	font=MPLUSRounded1c-ExtraBold.ttf size=27 fill=#68b0ff-#0818c8 stroke=2,#ffffff;1,#3858a8
+otakara_screens_white	font=MPLUSRounded1c-ExtraBold.ttf size=30 fill=#ffffff stroke=3,#0050c8;1,#60a0f8
+otakara_screens_heading	font=MPLUSRounded1c-ExtraBold.ttf size=21 fill=#ffffff stroke=3,#ff3880;1,#ffc0d8
+otakara_screens_body	font=MPLUSRounded1c-Bold.ttf size=19 line=27 wrap=1 align=l valign=t fill=#101010 stroke=1,#ffffff
+otakara_screens_title	font=MPLUSRounded1c-ExtraBold.ttf size=36 fill=#1830b0 stroke=3,#ffffff glow=10,#c8c8a0
+otakara_screens_list	font=MPLUSRounded1c-Bold.ttf size=18 fill=#f86868
+otakara_screens_small	font=PT_Sans-Narrow-Web-Bold.ttf size=13 fill=#ffffff
+otakara_screens_help	font=PT_Serif-Web-Bold.ttf size=14 align=l fill=#101010 stroke=2,#ffffff
+movie_sub	font=MPLUSRounded1c-Bold.ttf size=15 line=17 valign=b fill=#ffffff stroke=2,#101010
+movie_small	font=PT_Sans-Narrow-Web-Bold.ttf size=12 line=12 fill=#ffffff
+movie_red	font=PT_Serif-Web-Bold.ttf size=40 fill=#101010 clear=col:9
+movie_role	font=PT_Serif-Web-Bold.ttf size=24 fill=#ffffff clear=row
+movie_actor	font=PT_Serif-Web-Bold.ttf size=26 fill=#c82040 clear=row
+movie_blue	font=PT_Serif-Web-Bold.ttf size=36 fill=#a0a8f0-#4850a8 stroke=1,#202040 clear=inpaint:#7078c8,60
+movie_cam	font=MPLUSRounded1c-Bold.ttf size=16 fill=#d050c0 stroke=1,#201020 clear=inpaint:#c040b0,70;#201020,50

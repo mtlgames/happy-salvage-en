@@ -1,0 +1,21 @@
+key	rects	text	style	options
+title	54,210,222,18	2000 Studio Comix / MediaWorks	happy_screens_copy	align=l
+toc	132,31,54,17	Contents	happy_screens_head	align=c
+toc	128,196,38,16	Select	happy_screens_key	align=l
+toc	217,196,34,16	Back	happy_screens_key	align=l
+ship308	195,26,114,122		happy_screens_spec	align=l
+ship308	198,27,40,122	Name:|Purpose:||Range:|Speed:|Length:|Beam:|Weight:|Engine:|||Crew:	happy_screens_spec	clear=none box=198,29,40,122
+ship308	240,27,68,122	Diving pod|Seabed survey|and rescue|500 m depth|20 knots|4.03 m|3.15 m|5.05 t|R-E Custom Mk2|10,000 hp|diesel|2 (max)	happy_screens_spec	clear=none box=240,29,68,122
+ship309	195,26,114,122		happy_screens_spec	align=l
+ship309	198,34,40,112	Name:|Purpose:||Speed:|Length:|Beam:|Weight:|Cargo:|Engine:||Crew:	happy_screens_spec	clear=none
+ship309	240,34,68,112	New mid-size ship|Mid-range voyages,|cargo, seabed survey|30 knots|10.25 m|6.72 m|10.55 t|7.86 t|R-SS diesel|30,000 hp|5	happy_screens_spec	clear=none
+ship310	195,26,114,122		happy_screens_spec	align=l
+ship310	198,29,40,119	Name:|Purpose:|||Speed:|Length:|Beam:|Weight:|Cargo:|Engine:||Crew:	happy_screens_spec	clear=none
+ship310	240,29,68,119	New large ship|Ocean voyages,|cargo, mooring,|seabed survey|40 knots|32.03 m|10.41 m|23.00 t|15.48 t|R-SP turbine|100,000 hp|9	happy_screens_spec	clear=none
+sand39	140,64,128,60 191,124,25,12 216,124,52,24		happy_screens_sand	align=c
+sand39	246,104,22,16		happy_screens_sand	clear=inpaint:#d0a878,60 grow=1
+sand39	146,64,122,60 140,64,128,60 191,124,25,12 216,124,52,24	I love you,|Wataru-chan	happy_screens_sand	clear=none box=146,68,122,76
+sand239	140,64,128,60 191,124,25,12 216,124,52,24		happy_screens_sand	align=c
+sand239	246,104,22,16		happy_screens_sand	clear=inpaint:#d0a878,60 grow=1
+sand239	194,134,12,8		happy_screens_sand	align=c
+sand239	146,64,122,60 140,64,128,60 191,124,25,12 216,124,52,24	I love you,|Wataru-chan	happy_screens_sand	clear=none box=146,68,122,76

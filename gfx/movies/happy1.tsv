@@ -1,0 +1,9 @@
+key	frame	end	rect	style	options	jp	en
+s1	127	220	10,184,300,36	movie_sub		南の島で、あなたは何を見つけますか？	On a southern island,|what will you find?
+c1	172	180	30,194,180,18	movie_small	fill=#303030 clear=inpaint:#303030,70 align=l	♪アクアマリンの記憶／増田ゆき	"Memories of Aquamarine" / Yuki Masuda
+s2	264	308	10,184,300,36	movie_sub		よみがえる財宝、魅力いっぱいの女の子たち	Treasure raised from the deep!|Girls full of charm!
+s3	309	339	10,184,300,36	movie_sub		見つけよう、僕らの宝物	Let's find a treasure|all our own!
+c2	352	402	40,20,240,16	movie_small	fill=#101850 clear=inpaint:#101850,90 size=13	海洋冒険シミュレーション・アドベンチャー	Ocean Adventure Simulation
+c2	352	402	100,160,120,22	movie_small	fill=#101010 clear=inpaint:#101010,90 size=18	絶賛発売中	On Sale Now
+c2	352	402	70,182,180,15	movie_small	fill=#101010 clear=inpaint:#101010,90 size=12	標準価格：5,800円（税別）	Suggested Price: 5,800 Yen + Tax
+c2	352	402	70,199,180,13	movie_small	clear=inpaint:#ffffff,90 size=10	©2000 スタジオコミックス・メディアワークス	(C)2000 Studio Comix / MediaWorks

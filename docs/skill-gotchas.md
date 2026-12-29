@@ -10,3 +10,8 @@ One line each: the reference file it belongs in, then the fact.
 - `references/platform-ps1.md` Disc rebuild. Happy Salvage uses an EXE sector table even for named file reads. A correct ISO directory and font bytes still gave a black screen until all later sector pointers and the end sentinel were rebased.
 - `references/platform-ps1.md` Text. A blank-filled SJIS name buffer can expose a stray 0x40 newline after an odd-length English name. Write the NUL explicitly. Check for overlapping sprintf arguments before putting marker IDs before %s.
 - `references/emulator-qa.md` Debug tool. A high-rank status warp also needs nonzero dives. The game divides by that counter. A forced rank of nine on a fresh save triggered a MIPS break.
+- `references/translation.md` Review. Codex suggestions restore romantic or suggestive readings of minor characters. Put the ruling in the glossary and still read every fix before applying it.
+- `references/translation.md` Review. Short replies (そうですね, はい, そうなの?) get one stock English across batches and stop fitting the line before them ("It really is...", "Yes, sir" to a woman). List every such reply with the previous line once, after all batches are merged.
+- `references/translation.md` Review. Extract story-pass fixes only after the whole pass has finished; a report still being written has no `===FIXES===` block and is skipped without a word.
+- `references/translation.md` Voiced FMV. An `initial_prompt` with names helps faster-whisper on clear speech, but on faint speech it returns the prompt itself; listen again without it in windows of 8 to 10 s.
+- `references/graphics.md` Edit and re-import. The Edit and Write tools drop a trailing tab, which shifts TSV columns. Keep a non-empty column last in the replaced text.

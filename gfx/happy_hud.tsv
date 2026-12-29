@@ -1,0 +1,22 @@
+key	rects	text	style	options
+cursor2	0,38,46,17	Rank /	happy_hud_save	align=l
+cursor2	0,58,56,16	Funds /	happy_hud_save	align=l
+irai2	2,1,36,13		happy_hud_badge	align=c
+irai2	3,2,34,11	Request	happy_hud_badge	clear=#9c4208
+kirikae	0,0,92,11	SELECT: Switch	happy_hud_hint	align=c
+sumoguri	5,3,88,19	FREE DIVING	happy_hud_banner	align=c
+st_00	0,0,28,13	Rank	happy_hud_plate	box=-1,0,30,13
+st_01	0,0,40,14	Funds	happy_hud_plate	box=-1,0,42,14
+st_02	0,0,52,15	Air Tanks	happy_hud_plate	box=-1,0,54,15
+st_03	0,0,48,13	Seven Tools	happy_hud_plate	box=-1,0,50,13
+st_04	0,0,72,13	Salvaged	happy_hud_plate	box=-1,0,74,13
+st_044	0,0,72,12	Items Held	happy_hud_plate	box=-1,0,74,12
+st_13	0,0,56,13	Antiques	happy_hud_plate	box=-1,0,58,13
+st_14	0,0,24,14	Culture	happy_hud_plate	box=-1,0,26,14
+st_15	0,0,24,13	Science	happy_hud_plate	box=-1,0,26,13
+st_16	0,0,24,14	Tech	happy_hud_plate	box=-1,0,26,14
+st_17	0,0,24,13	Local	happy_hud_plate	box=-1,0,26,13
+st_18	0,0,24,13	Riches	happy_hud_plate	box=-1,0,26,13
+st_19	0,0,24,14	Trade	happy_hud_plate	box=-1,0,26,14
+st_20	0,0,24,14	Sundry	happy_hud_plate	box=-1,0,26,14
+st_21	0,0,48,13	Junk	happy_hud_plate	box=-1,0,50,13

@@ -1,0 +1,76 @@
+key	rects	text	style	options
+m118_sp22	5,5,71,15	Halquin Island	sign	
+m118_sp23	5,5,71,15	Parkit Island	sign	
+m118_sp24	5,5,103,15	Great Island	sign	
+m118_sp25	5,5,71,15	Last Paradise	sign	
+m118_sp26	5,5,71,15	Parkland	sign	
+m118_sp27	5,5,115,15	Halquin Point	sign	
+m118_sp28	5,5,115,15	Parkit Point	sign	
+m118_sp29	5,5,91,15	Kelp Point	sign	
+m118_sp30	5,5,91,15	Dolphin Hideaway	sign	
+m118_sp31	5,5,71,15	Pied Islands	sign	
+m118_sp32	5,5,71,15	Bait Bay	sign	
+m118_sp33	5,5,91,15	Old Sea|Battlefield	sign_small	
+m118_sp34	5,5,71,15	Giant Clam|Forest	sign_small	
+m118_sp35	5,5,91,15	St. Franklin	sign	
+m118_sp36	5,5,71,15	Manta Valley	sign	
+m118_sp37	5,5,91,15	Undersea City|Espan	sign_small	
+m118_sp38	5,5,71,15	Undersea Cave	sign	space=2
+m118_sp39	5,5,71,15	Isle of|Eternity	sign_small	
+m118_sp40	5,5,71,15	Sea of Fog	sign	
+m118_sp41	5,5,71,15	Sea's Eye	sign	
+m118_sp42	5,5,91,15	Second Sea's Eye	sign	
+m118_sp43	5,5,71,15	Undersea|Volcano	sign_small	
+m118_sp44	5,5,91,15	Third Sea's Eye	sign	
+m118_sp45	5,5,71,15	Great|Whirlpool	sign_small	
+m118_sp46	5,5,91,15	Undersea Pyramid	sign	
+m118_sp48	5,5,71,15	Mahalo Village	sign	space=2
+m119_sp00	5,5,91,15	Wataru's House	sign	
+m119_sp01	5,5,91,15	Holy Church|Hospital	sign_small	
+m119_sp02	5,5,91,15	Lord's Manor	sign	
+m119_sp03	5,5,91,15	Vacant House	sign	
+m119_sp04	5,5,91,31	Thomas's|Grocery Store	sign	
+m119_sp05	5,5,91,31	Rottweiler's|Dockyard	sign	
+m119_sp06	5,5,91,31	Opaline Cove	sign	
+m120_sp00	5,5,91,15	Stadium Park	sign	
+m120_sp01	5,5,91,15	Parkit University	sign	
+m120_sp02	5,5,91,31	Jean's|Grocery Store	sign	
+m120_sp03	5,5,71,15	Lackport	sign	
+m121_sp00	5,5,91,15	Great South Seas|Museum	sign_small	
+m121_sp01	5,5,71,15	Cathedral|Hospital	sign_small	
+m121_sp02	5,5,71,15	Harbor	sign	
+m122_sp00	5,5,71,15	Bell Tower	sign	
+m122_sp01	5,5,71,15	Courtyard	sign	
+m122_sp02	5,5,71,15	Library	sign	
+m122_sp03	5,5,71,15	Research Wing	sign	space=2
+m122_sp04	5,5,71,15	Main Gate	sign	
+m123_sp00	5,5,71,15	Chief's House	sign	
+m123_sp01	5,5,71,15	Plaza	sign	
+m123_sp02	5,5,71,15	Guest Room	sign	
+m123_sp03	5,5,71,15	Beach	sign	
+m124_sp00	5,5,91,15	Sunset Hill	sign	
+m124_sp01	5,5,99,31	Island|Marketplace	sign	
+m124_sp02	5,5,91,15	Paradise Park	sign	
+m124_sp03	5,5,115,15	Seaside Amusements	sign	
+m124_sp04	5,5,91,15	Leisure Port	sign	
+m124_sp05	5,5,71,15	Pink Palace	sign	
+m124_sp06	5,5,99,15	Surf Dining	sign	
+m124_sp07	5,5,103,15	Private Beach	sign	
+m124_sp08	5,5,91,15	Ocean Pool	sign	
+m125_sp00	5,5,71,15	Deck	sign	
+m125_sp01	5,5,71,15	Lounge	sign	
+m125_sp02	5,5,71,15	Bridge	sign	
+m125_sp03	5,5,71,15	Aft Deck	sign	
+m125_sp04	5,5,71,15	Wataru's Room	sign	space=2
+m126_sp00	5,5,71,15	Marina's Room	sign	
+m126_sp01	5,5,71,15	Ranai's Room	sign	
+m126_sp02	5,5,91,15	Rosidy's Room	sign	
+m126_sp03	5,5,71,15	Guest	sign	
+m126_sp04	5,5,91,15	Ruly's Room	sign	
+m126_sp05	5,5,91,15	Elissa's Room	sign	
+m126_sp06	5,5,91,15	Miranda's Room	sign	
+m127_sp00	5,5,71,15	Shower Room	sign	
+m127_sp01	5,5,71,15	Dining Hall	sign	
+m127_sp02	5,5,91,15	Salvage Room	sign	
+m128_sp00	5,5,71,15	Island|Entrance	sign_small	
+m128_sp02	5,5,71,15	Elder's House	sign	

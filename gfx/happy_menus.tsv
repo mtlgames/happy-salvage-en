@@ -1,0 +1,90 @@
+key	rects	text	options	style
+m129_sp01	5,3,114,14	Wataru		happy_menus_wood
+m129_sp02	5,3,114,14	Marina		happy_menus_wood
+m129_sp03	5,3,114,14	Ruly		happy_menus_wood
+m129_sp04	5,3,114,14	Miranda		happy_menus_wood
+m129_sp05	5,3,114,14	Elissa		happy_menus_wood
+m129_sp06	5,3,114,14	Ranai		happy_menus_wood
+m129_sp07	5,3,114,14	Rosidy		happy_menus_wood
+m131_sp07	5,3,114,14	Panache		happy_menus_wood
+m131_sp09	5,3,114,14	Alma		happy_menus_wood
+m131_sp11	5,3,114,14	Crew		happy_menus_blue
+m131_sp12	5,3,114,14	Standby		happy_menus_blue
+m131_sp13	5,3,114,14	Crew of 3   Set Sail		happy_menus_blue
+m132_sp13	5,3,114,14	Crew of 5   Set Sail		happy_menus_blue
+m137_sp00	0,0,40,16	Vibration		happy_menus_opt
+m137_sp01	0,0,52,16	Sound		happy_menus_opt
+m137_sp02	0,0,52,16	Voice		happy_menus_opt
+m137_sp03	0,0,44,16	Voice Vol.		happy_menus_opt
+m137_sp08	0,0,56,16	Mono		happy_menus_opt
+m137_sp09	0,0,28,16	On		happy_menus_opt
+m137_sp10	0,0,28,16	Off		happy_menus_opt
+m137_sp17	0,0,52,16	Stereo		happy_menus_opt
+m137_sp18	4,1,56,15	Vibration	box=10,1,40,15	happy_menus_optrow
+m137_sp19	4,2,60,13	Sound	box=7,1,52,15	happy_menus_optrow
+m137_sp19	72,2,58,13	Mono	box=72,1,56,15	happy_menus_optrow
+m137_sp19	142,2,58,13	Stereo	box=144,1,52,15	happy_menus_optrow
+m137_sp20	4,1,58,15	Voice	box=7,1,52,15	happy_menus_optrow
+m137_sp21	4,1,56,15	Voice Vol.	box=8,1,44,15	happy_menus_optrow
+m137_sp22	keep	Latin already (BGM, OFF)		happy_menus_optrow
+m137_sp23	keep	Latin already (SE, OFF)		happy_menus_optrow
+m137_sp24	0,0,92,26	Options	size=20 fill=#c6d6ff-#94adef stroke=2,#4a4a9c;1,#001039	happy_menus_head
+m137_bg00	112,18,92,32		clear=col:105	happy_menus_optbg
+m137_bg00	66,51,40,16	Vibration		happy_menus_optbg
+m137_bg00	64,70,52,16	Sound		happy_menus_optbg
+m137_bg00	134,70,56,16	Mono		happy_menus_optbg
+m137_bg00	202,70,52,16	Stereo		happy_menus_optbg
+m137_bg00	65,88,52,16	Voice		happy_menus_optbg
+m137_bg00	147,88,28,16	On		happy_menus_optbg
+m137_bg00	214,88,28,16	Off		happy_menus_optbg
+m137_bg00	66,106,44,16	Voice Vol.		happy_menus_optbg
+m137_bg00	112,18,92,32	Options	box=112,22,92,27 clear=none size=20 fill=#c6d6ff-#94adef stroke=2,#4a4a9c;1,#001039	happy_menus_head
+m137_bg01	keep	no text of its own (panel edge and pink background)		happy_menus_optbg
+m175_sp00	0,0,108,25	CG Gallery	fill=#d61818 stroke=2,#efef6b;1,#639429	happy_menus_head
+m176_sp00	30,0,18,16	Prev		happy_menus_btn
+m176_sp01	0,0,22,16	Next		happy_menus_btn
+m176_sp02	0,0,32,16	Select		happy_menus_btn
+m176_sp03	0,0,32,16	Back		happy_menus_btn
+m186_sp00	0,0,96,23	Sound Select	size=15 fill=#5a738c stroke=2,#e7e7b5 shadow=1,1,#a5ad9c	happy_menus_head
+m186_sp09	0,0,32,16	Play		happy_menus_snd
+m186_sp10	0,0,32,16	Back		happy_menus_snd
+m186_sp11	0,0,32,16	Stop		happy_menus_snd
+m186_sp12	2,2,132,14	Ambience	box=9,2,120,14 align=l size=11 fill=#ffffff clear=#101031	happy_menus_green
+m187_sp01	5,3,114,14	Alma's Outfit	size=11 fill=#d6d6ce-#b5ada5	happy_menus_wood
+m189_sp00	0,0,100,23	Voice Select	size=15 fill=#adadef stroke=2,#e7ef9c shadow=1,1,#bdb56b	happy_menus_head
+m189_sp01	2,2,82,16	Marina		happy_menus_green
+m189_sp02	2,2,82,16	Ruly		happy_menus_green
+m189_sp03	2,2,82,16	Miranda		happy_menus_green
+m189_sp04	2,2,82,16	Elissa		happy_menus_green
+m189_sp05	2,2,82,16	Rosidy		happy_menus_green
+m189_sp06	2,2,82,16	Ranai		happy_menus_green
+m189_sp07	2,2,82,16	Panache		happy_menus_green
+m189_sp08	2,2,82,16	Alma		happy_menus_green
+m190_sp00	0,0,136,23	Bonus Menu	size=18 fill=#ce5252 stroke=2,#efefa5 shadow=1,1,#dece8c	happy_menus_head
+m190_sp01	2,2,104,18	Sound		happy_menus_bonus
+m190_sp03	2,2,104,18	Voice		happy_menus_bonus
+m191_sp00	2,2,130,20	Marina	fill=#c67321 shadow=1,1,#635a18 clear=#cec694	happy_menus_bonus
+m191_sp06	0,0,128,48	Marina	fill=#42adce	happy_menus_logo
+m192_sp06	0,0,160,50	Elissa	fill=#8cffce	happy_menus_logo
+m193_sp06	0,0,176,52	Rosidy	fill=#b59cff	happy_menus_logo
+m194_sp06	0,0,180,56	Miranda	fill=#0039c6	happy_menus_logo
+m195_sp06	0,0,136,50	Ranai	fill=#f7946b	happy_menus_logo
+m196_sp06	0,0,176,52	Panache	fill=#ffffff	happy_menus_logo
+m197_sp06	0,0,140,54	Alma	fill=#0029f7	happy_menus_logo
+m198_sp06	0,0,172,51	Ruly	fill=#f7ad00	happy_menus_logo
+m201_sp01	0,0,132,22	Salvage Results	size=17 fill=#ce1818 stroke=2,#ffffff;1,#63737b	happy_menus_head
+m201_sp03	0,0,56,13	Damage		happy_menus_rlabel
+m201_sp04	0,0,36,15	Evasion	font=MPLUSRounded1c-Bold.ttf size=10	happy_menus_rlabel
+m201_sp05	0,0,60,14	Tanks Left		happy_menus_rlabel
+m201_sp06	0,0,16,14			happy_menus_rlabel
+m201_sp07	0,0,12,13			happy_menus_rlabel
+m201_sp09	0,0,12,11			happy_menus_rlabel
+m201_sp10	0,0,36,14	Wataru	fill=#312194	happy_menus_rname
+m201_sp11	0,0,36,15	Marina	fill=#c631c6	happy_menus_rname
+m201_sp12	0,0,44,15	Miranda	fill=#393939	happy_menus_rname
+m201_sp13	0,0,36,15	Ranai	fill=#bd3131	happy_menus_rname
+m201_sp14	0,0,44,15	Rosidy	fill=#9c18c6	happy_menus_rname
+m201_sp15	0,0,44,15	Ruly	fill=#c66b18	happy_menus_rname
+m201_sp16	0,0,28,13	Rating		happy_menus_rlabel
+m201_sp18	0,0,44,15	Elissa	fill=#18ad4a	happy_menus_rname
+m134_sp14	0,75,256,56	Pyramid	font=MPLUSRounded1c-ExtraBold.ttf size=48 fill=#000000 stroke=0,#000000 clear=#ffffff	happy_menus_logo

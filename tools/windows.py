@@ -1,5 +1,6 @@
 """Pixel budgets for the game renderer. IDs are stable even if EVENT sectors move."""
 import re
+from itertools import product
 
 import extract
 import latin
@@ -86,7 +87,89 @@ def expand(e, text):
     args = ARGS.get((extract.BASE + e.offset) & 65535, ())
     if len(fmt) != len(args):
         raise ValueError(f"{e.id}: missing placeholder widths")
-    return text.rstrip("\n") % tuple("88"*n for n in args)
+    text = text.rstrip("\n")
+    return text % tuple("88"*n for n in args) if args else text  # "200% Output" is no format
+
+
+LIMITS = limits()
+FIXED = {"item": 96, "rank": 48, "heroine": 48}  # name cells the game follows with a count or price
+
+
+def budget(e):
+    """Narrowest width and fewest rows over every window that shows the entry."""
+    sizes = [LIMITS[g] for g in groups(e)]
+    return min(px for px, _ in sizes), min(rows for _, rows in sizes)
+
+
+def plain(text):
+    """script/*.tsv notation to the characters latin.py measures and encodes."""
+    text = text.replace("{br}", "\n").replace("{lf}", "\n").replace("{12}", "\x7f").replace("{6}", "\x1f")
+    return re.sub(r"\{(\d+)\}", lambda m: blank(int(m[1])), text)
+
+
+def blank(px):
+    """The fewest blank codes that advance px pixels."""
+    out = ""
+    while px:
+        n = max(b for b in latin.BLANKS if b <= px)
+        out += chr(n)
+        px -= n
+    return out
+
+
+def wrap(text, px):
+    out = []
+    for paragraph in text.split("\n"):
+        line = ""
+        for word in paragraph.split(" "):
+            if line and latin.width(line + " " + word) > px:
+                out.append(line)
+                line = word
+            else:
+                line = line + " " + word if line else word
+        out.append(line)
+    return "\n".join(out)
+
+
+def pad(text, px, room):
+    """Fill a name cell to exactly px. A name too long for a trailing blank code gets wider word spaces."""
+    spare = px - latin.width(text)
+    if spare <= 0:
+        return text
+    if len(text + blank(spare)) <= room or " " not in text:
+        return text + blank(spare)
+    words = text.split(" ")
+    gaps = min((g for g in product(range(4, 27), repeat=len(words) - 1) if sum(g) == spare + 4*len(g)),
+               key=lambda g: (sum(len(blank(n)) for n in g), max(g) - min(g)))
+    return words[0] + "".join(blank(n) + word for n, word in zip(gaps, words[1:]))
+
+
+def layout(e, en):
+    """The English exactly as the build stores it: event text wrapped, name cells padded."""
+    text = plain(en)
+    if not e.slot:
+        return wrap(text, budget(e)[0])
+    return pad(text, FIXED[e.box], e.slot - 1) if e.box in FIXED else text
+
+
+def problems(e, en):
+    """Why the English does not fit its windows or its storage."""
+    text = layout(e, en)
+    out = []
+    try:
+        shown = expand(e, text).split("\n")
+    except ValueError as error:
+        return [str(error)]
+    px, rows = budget(e)
+    if (widest := max(map(latin.width, shown))) > px:
+        out.append(f"{widest} px in a {px} px window")
+    if len(shown) > rows:
+        out.append(f"wraps to {len(shown)} lines, the window has {rows}: cut about "
+                   f"{sum(map(len, shown[rows:]))} letters")
+    size = len(latin.encode(text, not e.slot))
+    if size > (e.slot - 1 if e.slot else 254):
+        out.append(f"{size} bytes, room for {e.slot - 1 if e.slot else 254}")
+    return out
 
 
 def export(dest):

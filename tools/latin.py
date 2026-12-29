@@ -99,8 +99,9 @@ z 00001f010204081f
 """
 
 # Safe inside every quoted field, including SELECT_WINDOW and the two books.
-ESCAPE = str.maketrans({'"': '\x1c', ';': '\x1d', '@': '\x1e'})
+ESCAPE = str.maketrans({'"': '\x1c', ';': '\x1d', '@': '\x1e', 'ü': '\x1b'})
 BITMAP = {c: bytes.fromhex(rows) for c, rows in (line.split() for line in ART.splitlines() if line)}
+BITMAP["ü"] = bytes.fromhex("0a0011111111130d")  # Müller, the only accented name
 BITMAP["\x60"] = bytes([2, 1])
 BITMAP[" "] = b""
 WIDTH = {c: max(rows, default=0).bit_length() + 1 for c, rows in BITMAP.items()}
@@ -108,6 +109,8 @@ WIDTH[" "] = 4
 WIDTH["1"] = 6
 WIDTH["\x7f"] = 12  # full cell spacer for icons and sliced status fields
 WIDTH["\x1f"] = 6   # half cell spacer after a narrow unit
+BLANKS = [n for n in range(1, 27) if n not in (9, 10, 13)]  # code n draws nothing and advances n pixels
+WIDTH.update((chr(n), n) for n in BLANKS)
 
 
 def encode(text, event=False):
@@ -122,17 +125,21 @@ def width(line):
 
 
 def font(data):
-    assert len(data) == 73062 and set(WIDTH) == set(map(chr, range(31, 128)))
+    assert len(data) == 73062 and set(WIDTH) == {*map(chr, [*BLANKS, *range(31, 128)]), "ü"}
     out = bytearray(data.ljust(0x11e00, b"\0"))
     records = [bytes(22) + b"\x04\0"] * 128
     records[127] = bytes(22) + b"\x0c\0"
     records[31] = bytes(22) + b"\x06\0"
+    for n in BLANKS:
+        records[n] = bytes(22) + bytes((n, 0))
     for c, rows in BITMAP.items():
         bits = max(rows, default=0).bit_length()
         assert len(rows) <= 10 and bits < WIDTH[c] <= 8
         bitmap = b"\0\0" + b"".join(struct.pack(">H", row << (16-bits)) for row in rows)
         record = bitmap.ljust(22, b"\0") + bytes((WIDTH[c], 0))
-        records[ord(c)] = records[ord(c.translate(ESCAPE))] = record
+        records[ord(c.translate(ESCAPE))] = record
+        if c.isascii():
+            records[ord(c)] = record
     out.extend(b"".join(records))
     assert len(out) <= 0x19000
     return out
