@@ -8,6 +8,9 @@ Two discs: `happy` (the game, SLPS-02821) and `otakara` (Otakara Disc, SLPS-0282
 - Build:    `python -X utf8 tools/build.py [happy|otakara]`  -> build/happy_en.cue, build/otakara_en.cue + .bin (checks the dumps against `rom.sha1` first)
 - Check:    `python -X utf8 tools/check.py`  (every test; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 tools/smoke.py [happy|otakara]`  (cold boot of the built discs to the title screen)
+- States:   `python -X utf8 tools/skill.py scene_states.py regen tools/debug/scenes.tsv --rom build/happy_en.cue --warp tools/debug/warp.lua --out work/states/happy --jobs 4 --debugger --var GOD=1` (`scenes_otakara.tsv` + `warp_otakara.lua` for `otakara`)
+- Viewer:   `python -X utf8 tools/debug/viewer.py --rom build/happy_en.cue --out work/qa/viewer --ids 10:0,exe:80011710,item:1 --sheet`
+- Saves:    `python -X utf8 tools/debug/save.py edit work/saves/base.mcd DST.mcd --money 9999999 --all-items 99 --all-encyclopedia`
 - Release:  `python -X utf8 tools/release.py --version X.Y` (written in phase 9; patch + verify; never publish without the user)
 - Clean:    `python -X utf8 tools/skill.py clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 - Clone setup: `git config core.hooksPath tools/hooks`

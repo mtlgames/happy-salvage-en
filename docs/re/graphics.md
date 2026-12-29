@@ -38,6 +38,8 @@ Per **D5**: translate all graphics text; the original Japanese title logo stays 
 | 24 | `D/KYOU/{KYOU0,KYOU1,SAKI0}.P` → `UMIJYOU.TP3/ST_19.TIM` | **3** | 24×14 4bpp | `交易` | Category label (`Trade`) |
 | 25 | `D/KYOU/{KYOU0,KYOU1,SAKI0}.P` → `UMIJYOU.TP3/ST_20.TIM` | **3** | 24×14 4bpp | `雑貨` | Category label (`Sundries`) |
 | 26 | `D/KYOU/{KYOU0,KYOU1,SAKI0}.P` → `UMIJYOU.TP3/ST_21.TIM` | **3** | 48×13 4bpp | `ガラクタ` | Category label (`Junk`) |
+| 27 | `D/P/MAP.P` (map `6100`, Options screen) | 1 | nested TIM(s) | `オプション`, `振動 ON OFF`, `サウンド モノラル ステレオ`, `ヴォイス`, `BGM`, `SE` | Caught in Phase 2 debug-tool proof shot (`options.png`); unpack map `6100` in Phase 6 |
+| 28 | `D/P/MAP.P` (map `6500`, Omake menu) | 1 | nested TIM(s) | `おまけメニュー`, `サウンド` (+ unlockable bonus buttons) | Caught in Phase 2 debug-tool proof shot (`omake.png`); unpack map `6500` in Phase 6 |
 
 ### Verified English / No-Text Graphics on `happy`
 - `T/G/7LOGO.TIM`, `MW.TIM`, `SC.TIM`, `SOUND.TIM`, `FRAME.TIM`, `CURSOR.TIM`, `T/I/BOOK3.TIM`

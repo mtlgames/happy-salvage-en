@@ -1,0 +1,40 @@
+# Happy Salvage (Disc 1, SLPS-02821) debug-tool scenes
+# Format: scene<TAB>addr=val<TAB>frames
+# Regenerate all states + verify edited saves:
+#   python -X utf8 tools/skill.py scene_states.py regen tools/debug/scenes.tsv --rom build/happy_en.cue --warp tools/debug/warp.lua --out work/states/happy --jobs 3 --debugger --var GOD=1 --sav-cases "work/saves/test_*.mcd" --sav-route "1400 -;6 circle;600 -;6 circle;1300 -;6 start;500 -;6 start;90 -;6 down;45 -;6 circle;250 -;6 circle;300 -;6 circle;150 -;6 circle;450 -" --sav-flag 800BF013=0F
+
+# Title, menus, options & bonus
+title_screen	800BF012=05	2900
+title_menu	800BEFD4=01	3000
+load_menu	800BF012=06	3300
+options	800DFB5E=D4	3400
+omake	800DFB5E=64	3400
+
+# In-game menu, encyclopedia (with unlocked entries opened) & 3-slot save screen
+ingame_menu	800BF012=ED	3100
+encyclopedia_toc	800BEFDA=01	3300
+encyclopedia_entry	800BEFDA=03	3600
+creature_entry	800BEFDA=04	3600
+save_screen	800BF012=EE	3800
+
+# All 3 shops
+shop_thomas	800BF012=D0	3200
+shop_muller	800BF118=02	3200
+shop_alma	800BF118=05	3200
+
+# Adventure dialogue, choices, world map hub, blueprints, CGs, endings & Game Over
+prologue	800DE7D8=0A	3200
+choice_prompt	800DE7D8=E3	3200
+town_hub	800DFFF0=01	3500
+blueprint_pod	800DE7D8=70	3200
+blueprint_med	800DE7D8=3C	3200
+blueprint_large	800DE7D8=E8	3900
+cg_sand_closeup	800DE7D8=BC	4600
+ending_marina	800DE7D8=20	3200
+epilogue_happy	800DE7D8=84	3200
+gameover	800DE7D8=33	3200
+
+# Underwater salvage, tool ring & status screen
+salvage_dive	800DFB5E=6E	4200
+salvage_tool_ring	800F2D15=01	4400
+salvage_status	800F4228=01	4400

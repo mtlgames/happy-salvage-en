@@ -1,0 +1,17 @@
+# Happy Salvage - Otakara Disc (Disc 2, SLPS-02822) debug-tool scenes
+# Format: scene<TAB>task_fn=bg_code<TAB>frames
+# Regenerate all Otakara Disc states:
+#   python -X utf8 tools/skill.py scene_states.py regen tools/debug/scenes_otakara.tsv --rom build/otakara_en.cue --warp tools/debug/warp_otakara.lua --out work/states/otakara --jobs 4 --debugger
+
+main_menu	8002633C=01	1600
+sp_menu	80026E6C=10	2000
+sp_gallery	0=12	2200
+sp_chrsel	80028404=01	2400
+sp_profile	8002B600=01	2800
+yk_menu	80026E6C=20	2100
+yk_intro	0=22	2300
+yk_profile	8002B600=01	2900
+yk_auto	0=25	2500
+yk_voice	80037F7C=01	2800
+yk_breakout_help	8002FA28=23	2800
+hs_menu	80026E6C=30	2100

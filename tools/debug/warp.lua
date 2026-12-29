@@ -1,0 +1,234 @@
+-- Debug warp for Happy Salvage (Disc 1, SLPS-02821).
+-- From a cold boot, clears boot MC prompts and OP movie, reaches the safe Title Screen (Mode 5),
+-- then warps into any scene, menu, shop, encyclopedia entry, salvage dive, or ending.
+--
+--   emu.py build/happy_en.cue --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='prologue'" --frames 3600 --debugger --sheet
+--   options: --var GOD=1 (pin salvage oxygen=1000), --var FAST=1 (max money, tools, encyclopedia)
+--   scene_states.py regen passes SCENE_FLAG / SCENE_VAL (RAM byte proving the scene is reached).
+
+local function peek(a) return PCSX.getMemPtr()[a % 0x200000] end
+local function poke(a, v) PCSX.getMemPtr()[a % 0x200000] = v % 256 end
+local function peek16(a)
+  local m = PCSX.getMemPtr(); local o = a % 0x200000
+  return m[o] + m[o + 1] * 256
+end
+local function peek32(a)
+  local m = PCSX.getMemPtr(); local o = a % 0x200000
+  return m[o] + m[o + 1] * 256 + m[o + 2] * 65536 + m[o + 3] * 16777216
+end
+local function poke16(a, v)
+  local m = PCSX.getMemPtr(); local o = a % 0x200000
+  m[o] = v % 256
+  m[o + 1] = math.floor(v / 256) % 256
+end
+local function poke32(a, v)
+  local m = PCSX.getMemPtr(); local o = a % 0x200000
+  m[o] = v % 256
+  m[o + 1] = math.floor(v / 256) % 256
+  m[o + 2] = math.floor(v / 65536) % 256
+  m[o + 3] = math.floor(v / 16777216) % 256
+end
+
+local function unlock_all_items()
+  -- Inventory 0 (player held, 0x800DCBC8: byte +2 = encyclopedia discovered, +3 = qty)
+  -- Inventory 3 (0x800DC9C8: byte +3 = qty)
+  for i = 1, 126 do
+    poke(0x800DCBC8 + i * 4 + 2, 1)
+    poke(0x800DCBC8 + i * 4 + 3, 5)
+    poke(0x800DC9C8 + i * 4 + 3, 1)
+  end
+  -- Creature encyclopedia unlock bitfield (word 50 of 0x800ED3B8 = 0x800ED480) & gallery bits (0x800DEDF8)
+  poke32(0x800ED480, 0xFFFFFFFF)
+  for i = 0, 31 do poke(0x800DEDF8 + i, 0xFF) end
+  -- All 9 salvage tool upgrades (0x800F2CF0)
+  for i = 0, 18 do poke(0x800F2CF0 + i, 5) end
+  -- Air tank count/level
+  poke16(0x800DCDF4, 3)
+end
+
+-- PROJECT 1: Safe screen = Title Screen (Mode 5 at 0x800BF012)
+local MODE_ADDR = 0x800BF012
+local TITLE_SUB = 0x800BEFD4
+local EV_STATUS = 0x800DE7D0
+local EV_ID     = 0x800DE7D8
+
+-- PROJECT 2: Scenes table
+-- Each entry:
+--   kind: "title" | "title_menu" | "load_menu" | "event"
+--   event: numeric EVENT.OUT / special event ID passed to 0x800309AC
+--   status3: true for special non-file events (shops 10001..10004, save 10023) so Mode 4000 dispatches them
+--   setup: optional function() called inside 0x800309AC hook right after New Game init (0x80026480)
+--   steps: optional list of {wait_frames, button} executed after warp completes
+local SCENES = {
+  -- Title & boot menus
+  title_screen = { kind = "title" },
+  title_menu   = { kind = "title_menu" },
+  load_menu    = { kind = "load_menu" },
+  options      = { kind = "event", event = 8 },
+  omake        = { kind = "event", event = 9, setup = unlock_all_items },
+
+  -- In-game menu, encyclopedia (both books with entries opened!), save screen
+  ingame_menu        = { kind = "event", event = 10020 },
+  encyclopedia_toc   = { kind = "event", event = 10020, setup = unlock_all_items,
+                         steps = { {90, "circle"} } },
+  encyclopedia_entry = { kind = "event", event = 10020, setup = unlock_all_items,
+                         steps = { {90, "circle"}, {140, "circle"} } },
+  creature_entry     = { kind = "event", event = 10020, setup = unlock_all_items,
+                         steps = { {90, "down"}, {35, "circle"}, {140, "circle"} } },
+  save_screen        = { kind = "event", event = 10020,
+                         steps = { {90, "down"}, {35, "down"}, {35, "circle"}, {150, "circle"} } },
+
+  -- All 3 shops (Mode 2000)
+  shop_thomas = { kind = "event", event = 10001, status3 = true,
+                  setup = function() poke32(0x800DCDC8, 500000); unlock_all_items() end },
+  shop_muller = { kind = "event", event = 10002, status3 = true,
+                  setup = function() poke32(0x800DCDC8, 500000); unlock_all_items() end },
+  shop_alma   = { kind = "event", event = 10003, status3 = true,
+                  setup = function() poke32(0x800DCDC8, 500000); unlock_all_items() end },
+
+  -- Adventure dialogue, choices, narration, blueprints, CGs, endings, Game Over
+  prologue        = { kind = "event", event = 10 },
+  choice_prompt   = { kind = "event", event = 15331 },
+  town_hub        = { kind = "event", event = 12000 },
+  blueprint_pod   = { kind = "event", event = 880 },
+  blueprint_med   = { kind = "event", event = 1340 },
+  blueprint_large = { kind = "event", event = 4072,
+                      steps = { {120, "circle"}, {35, "circle"}, {35, "circle"}, {35, "circle"}, {35, "circle"},
+                                {35, "circle"}, {35, "circle"}, {35, "circle"}, {35, "circle"}, {35, "circle"},
+                                {35, "circle"}, {35, "circle"}, {35, "circle"}, {35, "circle"}, {35, "circle"},
+                                {35, "circle"}, {35, "circle"}, {35, "circle"}, {35, "circle"}, {35, "circle"} } },
+  cg_sand_closeup = { kind = "event", event = 7100,
+                      steps = { {100, "circle"}, {30, "circle"}, {30, "circle"}, {30, "circle"}, {30, "circle"},
+                                {30, "circle"}, {30, "circle"}, {30, "circle"}, {30, "circle"}, {30, "circle"},
+                                {30, "circle"}, {30, "circle"}, {30, "circle"}, {30, "circle"}, {30, "circle"},
+                                {30, "circle"}, {30, "circle"}, {30, "circle"}, {30, "circle"}, {30, "circle"},
+                                {30, "circle"}, {30, "circle"}, {30, "circle"}, {30, "circle"}, {30, "circle"},
+                                {30, "circle"}, {30, "circle"}, {30, "circle"}, {30, "circle"}, {30, "circle"},
+                                {30, "circle"}, {30, "circle"}, {30, "circle"}, {30, "circle"}, {30, "circle"},
+                                {30, "circle"}, {30, "circle"}, {30, "circle"}, {30, "circle"}, {30, "circle"},
+                                {30, "circle"}, {30, "circle"}, {30, "circle"}, {30, "circle"}, {30, "circle"},
+                                {30, "circle"}, {30, "circle"}, {30, "circle"}, {30, "circle"}, {30, "circle"} } },
+  ending_marina   = { kind = "event", event = 7200 },
+  epilogue_happy  = { kind = "event", event = 7300 },
+  gameover        = { kind = "event", event = 10035 },
+
+  -- Underwater salvage, tool ring, and status screen (wait_stage=110 waits until seabed is reached)
+  salvage_dive      = { kind = "event", event = 14120,
+                        setup = function() poke32(0x800DCDC8, 50000); unlock_all_items() end },
+  salvage_tool_ring = { kind = "event", event = 14120, wait_stage = 110,
+                        setup = function() poke32(0x800DCDC8, 50000); unlock_all_items() end,
+                        steps = { {220, "triangle"} } },
+  salvage_status    = { kind = "event", event = 14120, wait_stage = 110,
+                        setup = function() poke32(0x800DCDC8, 50000); unlock_all_items() end,
+                        steps = { {220, "select"} } },
+}
+
+-- PROJECT 4: Opt-in cheats, applied every frame
+local function cheats()
+  if GOD then
+    poke16(0x800F150E, 1000) -- pin salvage oxygen to 1000
+  end
+  if FAST then
+    poke32(0x800DCDC8, 9999999)
+  end
+end
+
+local warped = SCENE == nil or SCENE == ""
+local spec = not warped and SCENES[SCENE] or nil
+if not warped and not spec then error("warp.lua: no scene " .. tostring(SCENE)) end
+
+-- Register exec hook at script load (required by PCSX-Redux)
+local ev_hooked = false
+if DEBUGGER and spec and spec.kind == "event" then
+  L.on_exec(0x800309AC, function()
+    local r = PCSX.getRegisters()
+    if not ev_hooked and r.GPR.n.a0 == 10 then
+      if spec.setup then spec.setup() end
+      r.GPR.n.a0 = spec.event
+      ev_hooked = true
+      L.log(string.format("WARP_HOOK %s event=%d frame=%d", SCENE, spec.event, L.frame))
+    end
+  end)
+end
+
+local last_ok = nil
+local wait_until = 0
+local title_step = 0
+local post_idx = 1
+local post_ready_frame = nil
+local status3_done = false
+
+L.on_frame(function(n)
+  cheats()
+  local mode = peek16(MODE_ADDR)
+  local sub = peek(TITLE_SUB)
+
+  if not warped then
+    if n >= wait_until then
+      if mode == 2 then
+        -- Boot memory card check prompts
+        L.press("circle", 6); wait_until = n + 45
+      elseif mode == 3 then
+        -- Opening movie
+        L.press("start", 6); wait_until = n + 45
+      elseif mode == 5 then
+        if spec.kind == "title" then
+          warped = true
+          L.log("WARP " .. SCENE .. " frame " .. n)
+        elseif spec.kind == "title_menu" then
+          if sub == 0 then
+            L.press("start", 6); wait_until = n + 45
+          else
+            warped = true
+            L.log("WARP " .. SCENE .. " frame " .. n)
+          end
+        elseif spec.kind == "load_menu" then
+          if sub == 0 then
+            L.press("start", 6); wait_until = n + 45
+          elseif title_step == 0 then
+            L.press("down", 6); title_step = 1; wait_until = n + 35
+          else
+            L.press("circle", 6); wait_until = n + 60
+          end
+        elseif spec.kind == "event" then
+          if sub == 0 then
+            L.press("start", 6); wait_until = n + 45
+          else
+            L.press("circle", 6); wait_until = n + 60
+          end
+        end
+      elseif spec.kind == "load_menu" and mode == 6 then
+        warped = true
+        L.log("WARP " .. SCENE .. " frame " .. n)
+      elseif spec.kind == "event" and ev_hooked then
+        if spec.status3 and not status3_done and mode == 4000 then
+          poke(EV_STATUS, 3)
+          status3_done = true
+          L.log("SET_STATUS3 " .. SCENE .. " frame " .. n)
+        end
+        warped = true
+        post_ready_frame = n
+        L.log("WARP " .. SCENE .. " frame " .. n)
+      end
+    end
+  elseif spec and spec.steps and post_idx <= #spec.steps then
+    if spec.wait_stage and peek16(0x800DFB5E) ~= spec.wait_stage then
+      post_ready_frame = n
+    else
+      local st = spec.steps[post_idx]
+      if n >= (post_ready_frame or n) + st[1] then
+        L.press(st[2], 6)
+        post_ready_frame = n
+        post_idx = post_idx + 1
+      end
+    end
+  end
+
+  if SCENE_FLAG then
+    local ok = warped and peek(SCENE_FLAG) == SCENE_VAL
+    if ok ~= last_ok then
+      L.log((ok and "SCENE_OK " or "SCENE_FAIL ") .. (SCENE or "-") .. " frame " .. n)
+      last_ok = ok
+    end
+  end
+end)
