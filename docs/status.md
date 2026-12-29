@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 4. Extract, not started. Phase 3 (identity build) passed 2026-12-29. Build output is still the unedited discs.
+- **Phase:** 5. Engine spike and marker build, not started. Phase 4 (extraction) passed 2026-12-29. Build output is still the unedited discs.
 - **Done:**
   - Phase 0: repo wired; emulator, BIOS and disc tools fetched; `emu.py --selfcheck` and cold-boot smoke pass on both discs.
   - Phase 1: full recon of both discs documented in `docs/re/` (`README.md`, `happy-overview.md`, `happy-text.md`, `otakara.md`, `graphics.md`).
@@ -13,9 +13,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - `otakara` (`tools/debug/warp_otakara.lua`, `tools/debug/scenes_otakara.tsv`): 12/12 scenes proven in `work/states/otakara/` (main menu, Sister Princess menu/gallery/char select/profile, Yuukyuu Kumikyoku menu/intro/profile/auto/voice player/Breakout rules, Happy Salvage menu).
   - Phase 3: `tests/test_identity.py` rebuilds pristine images in temporary directories and compares all three tracks byte-for-byte, including Otakara's audio pregap. Both builds passed cold-boot smoke. The guarded sector 16 fix in `tools/build.py` requires unchanged volume layout (see `docs/re/otakara.md`).
   - `tools/archives.py` passed byte-exact roundtrips on 412 recursive packs, MAP.P and its EXE offset table, all four NFP5.0 archives, 116 PAKs and 427 TIM payloads including 88 RLE streams.
-- **Next (phase 4):**
-  - Extract the game text into `script/` with the table codec in `tools/` and tables in `tbl/`. Start with `docs/re/happy-text.md` for EVENT.OUT, encyclopedia, EXE strings and control codes. Otakara's visible text is graphical (see `docs/re/graphics.md`).
-  - Test byte-exact decode/encode and full coverage of the original text ranges. Keep `build.repack` available for the pristine identity test when adding translation steps.
+  - Phase 4: `tools/extract.py`, `tools/tbl.py`, `tbl/jp.tbl` and `script/{events,exe}.tsv`. All 15,333 entries (652,521 payload bytes) roundtrip. `tests/test_extract.py` verifies original files, coverage, pointer targets, viewer IDs and all 33 disabled Otakara staff records. All 17 project tests passed. Corrected viewer item indexing and TIM filtering, with 7/7 cold-boot shots in `work/qa/viewer_extract/`.
+- **Next (phase 5):**
+  - Read `docs/re/happy-text.md` §§2–6 and `docs/re/happy-overview.md`. Prove an English renderer, patch the parser as needed, and build markers from the TSV IDs. Use the corrected item and party boundaries. Preserve `build.repack` for identity tests and keep the original trees pristine.
+  - Check both malformed dialogue tails (16161, 6240), joined messages, number formatting, card title and whitespace slots. The viewer still injects original event bytes. Verify the actual marker build at cold boot, measure every group in its own box with proof shots and run the width gate. Otakara's visible text is graphical (see `docs/re/graphics.md`).
 - **Open bugs:** none.
 - **Waiting on the user (not blocking):**
   - Keyboard input in the emulator window (`tools/pcsx/`) is not tested: it needs window focus. `--selfcheck` proves pad input only.

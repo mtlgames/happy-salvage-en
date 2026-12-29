@@ -11,8 +11,6 @@ Examples:
 from __future__ import annotations
 
 import argparse
-import re
-import struct
 import subprocess
 import sys
 from pathlib import Path
@@ -20,46 +18,24 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "tools"))
 from skill import SCRIPTS  # noqa: E402
+from extract import RECORDS, event_index, quoted_lines  # noqa: E402
 
 EXE_PATH = ROOT / "work/happy/tree/SLPS_028.21"
 EVENT_PATH = ROOT / "work/happy/tree/T/EVENT.OUT"
-INDEX_RAM = 0x800B0120
-ITEM_TABLE_RAM = 0x800AE590
-ITEM_STRIDE = 0x2C
-EVENT_COUNT = 1115
-
-QUOTE_RE = re.compile(rb'"([^"\r\n;]+)"')
+ITEM_TABLE_RAM, ITEM_COUNT, ITEM_STRIDE, _ = RECORDS["item"]
 
 
 def load_event_index(exe_bytes: bytes) -> dict[str, tuple[int, int]]:
-    base = struct.unpack_from("<I", exe_bytes, 0x18)[0] - 0x800
-    tbl = INDEX_RAM - base
-    raw_entries = []
-    for i in range(EVENT_COUNT):
-        nptr, sec, _ = struct.unpack_from("<IHH", exe_bytes, tbl + i * 8)
-        noff = nptr - base
-        name = exe_bytes[noff : exe_bytes.find(b"\x00", noff)].decode("ascii", errors="replace")
-        raw_entries.append((name, sec))
-    ev_size_secs = EVENT_PATH.stat().st_size // 2048
-    out = {}
-    for i, (name, sec) in enumerate(raw_entries):
-        end_sec = raw_entries[i + 1][1] if i + 1 < len(raw_entries) else ev_size_secs
-        out[name] = (sec, end_sec)
-        if name.endswith(".TXT") and name[:-4].isdigit():
-            out[str(int(name[:-4]))] = (sec, end_sec)
+    out = event_index(exe_bytes, EVENT_PATH.stat().st_size)
+    for name, bounds in list(out.items()):
+        stem = name[:-4]
+        out[str(int(stem)) if stem.isdigit() else stem] = bounds
     return out
 
 
 def extract_event_quotes(ev_bytes: bytes, sec: int, end_sec: int) -> list[bytes]:
     chunk = ev_bytes[sec * 2048 : end_sec * 2048].rstrip(b"\x00")
-    quotes = []
-    for line in chunk.splitlines():
-        s = line.strip()
-        if not s or s.startswith(b"//") or s.startswith(b"CG_DRAW"):
-            continue
-        for m in QUOTE_RE.finditer(s):
-            quotes.append(m.group(1))
-    return quotes
+    return [m[1] for _, _, _, matches in quoted_lines(chunk) for m in matches]
 
 
 def resolve_spec(spec: str, ev_index: dict[str, tuple[int, int]], ev_bytes: bytes) -> tuple[str, str]:
@@ -69,7 +45,7 @@ def resolve_spec(spec: str, ev_index: dict[str, tuple[int, int]], ev_bytes: byte
         return spec, f"ram:{addr:08X}"
     if spec.startswith("item:"):
         idx = int(spec[5:], 0)
-        if not 0 <= idx < 128:
+        if not 0 <= idx < ITEM_COUNT:
             raise ValueError(f"item index out of range: {idx}")
         addr = ITEM_TABLE_RAM + idx * ITEM_STRIDE
         return spec, f"ram:{addr:08X}"

@@ -10,7 +10,7 @@ The Otakara Disc (`SLPS-02822`) is a MediaWorks promotional bonus disc developed
 3. **Happy Salvage** — making-of movie (`VOICE/HAPPY2.STR`, 184.5 s), TV commercial (`VOICE/HAPPY1.STR`, 30.2 s), and merchandise info screen (`TITLE21.TIM`).
 
 **Text sizing for D8:**
-- **Runtime text strings: ZERO.** `SLPS_028.22` contains 31 Shift-JIS staff-roll/easter-egg strings (`0x80010444..0x800108E7`), but disassembly of `0x80025040..0x8002504C` proves they sit behind an unconditional `move $s0, $zero; beqz $s0, 0x80025334` (`if (0)`) AND call `0x80027FB4`, which is an empty stub (`return 1;`). `FONT.DAT` inside `SYS.NFP` has 0 references in `SLPS_028.22`.
+- **Runtime text strings: ZERO.** `SLPS_028.22` contains 33 fixed 36-byte staff-roll/easter-egg records including two blank rows (`0x80010444..0x800108E7`). Phase 4 roundtrips all 33 outside the translation script. Disassembly of `0x80025040..0x8002504C` shows an unconditional `move $s0, $zero; beqz $s0, 0x80025334` (`if (0)`) skipping this code. Its print routine `0x80027FB4` is an empty stub (`return 1;`). `FONT.DAT` inside `SYS.NFP` has 0 references in `SLPS_028.22`.
 - **All visible Japanese text is drawn as `.TIM` graphics (~136 unique TIMs total):**
   - 13 full-screen 640×480 8bpp menu/info TIMs in `BGT.NFP`.
   - 14 small 156×54 4bpp voice-button TIMs in `SYS.NFP/XATEST00.PAK` & `XATEST01.PAK`.
