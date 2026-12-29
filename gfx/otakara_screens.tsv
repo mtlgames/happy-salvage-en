@@ -4,8 +4,8 @@ o_titleff	206,281,284,21	© 2000 Naoto Tenhiro / Media Works Inc. · Stack	otaka
 o_titleff	303,423,335,17	© 2000 Studio Comix / MediaWorks	otakara_screens_copy	clear=none
 o_titleff	303,440,335,17	© 2000 TV Asahi / Medix Lab / Yomiuri Agency	otakara_screens_copy	clear=none
 o_title00	52,277,240,31	Game Screens	otakara_screens_serif	clear=none
-o_title00	52,314,240,31	Characters	otakara_screens_serif	clear=none
-o_title00	52,353,240,31	Back to Top	otakara_screens_serif	clear=none
+o_title00	52,314,240,32	Characters	otakara_screens_serif	clear=none
+o_title00	52,353,240,32	Back to Top	otakara_screens_serif	clear=none
 o_title01	125,150,420,58	Coming This Winter	otakara_screens_soon	clear=none
 o_title01	112,423,420,31	Now running in Dengeki G's Magazine!	otakara_screens_serial	clear=none
 o_title10	150,194,350,37	About the Game	otakara_screens_menu	clear=none
@@ -18,7 +18,7 @@ o_title11	185,336,255,52	Coming in August	otakara_screens_white	clear=none
 o_title20	140,338,345,40	The Making Of	otakara_screens_white	size=30
 o_title20	140,374,345,40	Game Commercial	otakara_screens_white	size=30
 o_title20	140,409,345,38	Back to Top	otakara_screens_white	size=28
-o_title21	0,16,640,60	There's still plenty of treasure!!	otakara_screens_title	clear=none
+o_title21	0,16,640,63	There's still plenty of treasure!!	otakara_screens_title	clear=none
 o_title21	0,90,640,155 0,245,365,80 365,245,270,38 0,335,640,125		otakara_screens_list	clear=none
 o_title21	12,101,130,26	Dengeki Bunko	otakara_screens_list	align=l
 o_title21	144,98,258,15	Author: Raita Okura  Art: Kouji Ogata, Kenichi Onuki	otakara_screens_small	align=l size=12

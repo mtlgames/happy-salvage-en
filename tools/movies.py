@@ -6,7 +6,8 @@ own movie frame (footage: never committed), so phase 7 can put the rects back in
 
 Columns: key, frame (one that shows the text), rect x,y,w,h, jp, en; optional style + options as in gfx_draw.py.
 Rows without a style are credits: "*" starts a role line, an empty line is a gap, all centred on black.
-Style movie_sub is a subtitle of speech, drawn over the picture; its `end` column is the last frame."""
+Style movie_sub is a subtitle of speech, drawn over the picture; its `end` column is the last frame and `speaker` says
+who talks ("?" = not certain). A picture shows every row that is on screen in its frame."""
 import re
 import subprocess
 import sys
@@ -63,11 +64,36 @@ def credit(image, row):
     return image
 
 
+def shared(rows):
+    """(key, row of another key also on screen in that key's preview frame)."""
+    first = {}
+    for r in rows:
+        first.setdefault(r["key"], int(r["frame"]))
+    return [(key, r) for key, n in first.items() for r in rows
+            if r["key"] != key and r.get("end") and int(r["frame"]) <= n <= int(r["end"])]
+
+
+def clashes(rows):
+    """Rows of two keys on screen together whose rects overlap."""
+    box = {id(r): tuple(map(int, r["rect"].split(","))) for r in rows}
+    out = []
+    for i, a in enumerate(rows):
+        for b in rows[i + 1:]:
+            (ax, ay, aw, ah), (bx, by, bw, bh) = box[id(a)], box[id(b)]
+            if (a["key"] != b["key"] and a.get("end") and b.get("end")
+                    and int(a["frame"]) <= int(b["end"]) and int(b["frame"]) <= int(a["end"])
+                    and ax < bx + bw and bx < ax + aw and ay < by + bh and by < ay + ah):
+                out.append(f"{a['key']} and {b['key']} overlap on screen")
+    return out
+
+
 def draw(movie):
     styles = {r["name"]: r["options"] for r in gfx.rows(gfx.GFX / "styles.tsv")}
     cards = {}
     for row in gfx.rows(SOURCE / f"{movie}.tsv"):
         cards.setdefault(row["key"], []).append(row)
+    for key, other in shared([r for rows in cards.values() for r in rows]):
+        cards[key].append(other)
     base = frames(movie, [int(rows[0]["frame"]) for rows in cards.values()])
     out = OUT / movie
     out.mkdir(parents=True, exist_ok=True)
@@ -105,6 +131,9 @@ def check():
         for row in rows:
             if not row["en"] or JAPANESE.search(row["en"]):
                 bad.append(f"{movie} {row['key']}: no English: {row['jp']}")
+            if row.get("style") == "movie_sub" and not row.get("speaker"):
+                bad.append(f"{movie} {row['key']}: no speaker (write \"?\" when unsure)")
+        bad += [f"{movie} {c}" for c in clashes(rows)]
         want, have = {r["key"] for r in rows}, {p.stem for p in (OUT / movie).glob("*.png")}
         bad += [f"{movie} {k}: not drawn" for k in sorted(want - have)] + [f"{movie} {k}: no such row" for k in sorted(have - want)]
     print("\n".join(bad) or "movies OK")

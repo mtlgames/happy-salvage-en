@@ -59,6 +59,8 @@ NEWLINE = "{br}"
 PADS = {f"{{{n}}}" for n in range(1, 200)}  # {n}: n blank pixels
 WIDTH_UNIT = "chars"
 LISTS = set()
+# D12: full names that wait for a wider window or a longer slot; each row holds the exact shortfall phase 7 removes
+WIDE = dict(r.split("\t") for r in (ROOT / "docs/wide.tsv").read_text(encoding="utf-8").splitlines() if r[:1] != "#")
 COLUMNS = {"id": "id", "jp": "jp", "en": "en", "speaker": "speaker", "box": "box", "slot": "slot", "source": "source",
            "line": "line", "offset": "offset"}
 ENTRIES = "entries"
@@ -186,7 +188,11 @@ def width_problems(entry, en):
         return out  # reported by problems(): nothing to measure
     if entry["box"] == "card_title":
         return out
-    return out + windows.problems(shaped(entry), en)
+    over = "; ".join(windows.problems(shaped(entry), en))
+    flag = WIDE.get(entry["id"])
+    if flag and over != flag:
+        return out + [f"docs/wide.tsv says {flag!r}, now {over or 'it fits: drop the row'}"]
+    return out + ([over] if over and not flag else [])
 
 
 def notes(source):

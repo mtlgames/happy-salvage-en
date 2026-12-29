@@ -15,3 +15,5 @@ One line each: the reference file it belongs in, then the fact.
 - `references/translation.md` Review. Extract story-pass fixes only after the whole pass has finished; a report still being written has no `===FIXES===` block and is skipped without a word.
 - `references/translation.md` Voiced FMV. An `initial_prompt` with names helps faster-whisper on clear speech, but on faint speech it returns the prompt itself; listen again without it in windows of 8 to 10 s.
 - `references/graphics.md` Edit and re-import. The Edit and Write tools drop a trailing tab, which shifts TSV columns. Keep a non-empty column last in the replaced text.
+- `references/translation.md` Review. `batches.py fix` also changes lines with the same Japanese that still copy the old English, without listing them. When a fix is right for one copy only, diff the script afterwards.
+- `references/translation.md` Review. A phase check that only lints passes with review findings still open: compare every Critical and Important finding with today's English (`tools/check_reviews.py` here).

@@ -1,4 +1,4 @@
-"""Phase 6 check: script batches, every graphics group, movie text and the story pass, all at once. Exit 1 if any fails.
+"""Phase 6 check: script batches, their review findings, every graphics group, movie text and the story pass, all at once. Exit 1 if any fails.
 
     python -X utf8 tools/check_translation.py
 """
@@ -8,7 +8,7 @@ from concurrent.futures import ThreadPoolExecutor
 
 import gfx
 
-JOBS = [["tools/batches.py", "check"], ["tools/batches.py", "lint"], ["tools/movies.py", "check"],
+JOBS = [["tools/batches.py", "check"], ["tools/batches.py", "lint"], ["tools/check_reviews.py"], ["tools/movies.py", "check"],
         ["tools/skill.py", "qa_gate.py", "check", "work/qa/story/manifest.tsv", "work/qa/story/verdicts",
          "--polish", "docs/polish.md"],
         *(["tools/gfx.py", "check", g] for g in sorted({r["group"] for r in gfx.rows(gfx.GFX / "images.tsv")}))]

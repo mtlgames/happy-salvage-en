@@ -14,9 +14,9 @@ exe:8001160C	category		文化	Culture	SLPS_028.21	0	001E0C	4	8
 exe:80011614	category		アンティーク	Antiques	SLPS_028.21	0	001E14	12	16
 exe:80011624	category		財宝	Riches	SLPS_028.21	0	001E24	4	8
 exe:8001162C	category		海藻	Seaweed	SLPS_028.21	0	001E2C	4	8
-exe:80011634	category		可愛い生き物	Cute Life	SLPS_028.21	0	001E34	12	16
-exe:80011644	category		宝物に関係する{lf}　　　　生き物	Treasure-{lf}Linked Life	SLPS_028.21	0	001E44	29	32
-exe:80011664	category		危険な生き物	Dangerous Life	SLPS_028.21	0	001E64	12	16
+exe:80011634	category		可愛い生き物	Cute Animals	SLPS_028.21	0	001E34	12	16
+exe:80011644	category		宝物に関係する{lf}　　　　生き物	Treasure-{lf}Linked Animals	SLPS_028.21	0	001E44	29	32
+exe:80011664	category		危険な生き物	Dangerous{lf}Animals	SLPS_028.21	0	001E64	12	16
 exe:80011674	rank		英雄　　	Hero	SLPS_028.21	0	001E74	8	12
 exe:80011680	rank		スゴ腕　	Master	SLPS_028.21	0	001E80	8	12
 exe:8001168C	rank		くろうと	Expert	SLPS_028.21	0	001E8C	8	12
@@ -33,7 +33,7 @@ exe:80011788	title		メモリーカードから{lf}システムデータをロ�
 exe:800117C4	title		　はじめから{lf}　続きから{lf}　オプション{lf}　おまけ	{12}New Game{lf}{12}Continue{lf}{12}Options{lf}{12}Extras	SLPS_028.21	0	001FC4	45	48
 exe:80011804	book		　博物誌{lf}　海洋図鑑{lf}　セーブ{lf}　ロード	{12}Treasures{lf}{12}Sea Life{lf}{12}Save{lf}{12}Load	SLPS_028.21	0	002004	37	40
 exe:8001183C	book		　財宝{lf}　アンティーク{lf}　文化{lf}　研究{lf}　技術{lf}　現地もの{lf}　交易{lf}　雑貨{lf}　ガラクタ	{12}Riches{lf}{12}Antiques{lf}{12}Culture{lf}{12}Science{lf}{12}Tech{lf}{12}Local Goods{lf}{12}Trade{lf}{12}Sundry{lf}{12}Junk	SLPS_028.21	0	00203C	78	80
-exe:8001188C	book		　危険な生き物{lf}　宝物に関係する生き物{lf}　可愛い生き物{lf}　海藻	{12}Dangerous Life{lf}{12}Treasure-Linked Life{lf}{12}Cute Life{lf}{12}Seaweed	SLPS_028.21	0	00208C	59	60
+exe:8001188C	book		　危険な生き物{lf}　宝物に関係する生き物{lf}　可愛い生き物{lf}　海藻	{12}Dangerous Animals{lf}{12}Treasure-Linked Animals{lf}{12}Cute Animals{lf}{12}Seaweed	SLPS_028.21	0	00208C	59	60
 exe:800118C8	book		Ｎｏ．%s　%s	No. %s{6}%s	SLPS_028.21	0	0020C8	12	16
 exe:800118D8	book		分類：{lf}　%s{lf}貴重品レベル：{lf}　%s	Type:{lf}%s{lf}Rarity:{lf}%s	SLPS_028.21	0	0020D8	31	32
 exe:800118F8	book		  		SLPS_028.21	0	0020F8	2	4
@@ -48,7 +48,7 @@ exe:800119D8	save		　はい{lf}　いいえ	{12}Yes{lf}{12}No	SLPS_028.21	0	002
 exe:80011A18	shop		トーマス：{lf}　{lf}　	Thomas:{lf}{12}{lf}{12}	SLPS_028.21	0	002218	16	20
 exe:80011A2C	shop		所持金%sＦ＄	Funds{6}%sF$	SLPS_028.21	0	00222C	12	16
 exe:80011A3C	shop		ミューラー：「いかがなさいますか？」	Müller: "How may I help you?"	SLPS_028.21	0	00223C	36	40
-exe:80011A64	shop		アルマ：「アルマ、がんばって全部売る…」	Alma: "Alma will sell everything..."	SLPS_028.21	0	002264	40	44
+exe:80011A64	shop		アルマ：「アルマ、がんばって全部売る…」	Alma: "Alma will try to sell it all..."	SLPS_028.21	0	002264	40	44
 exe:80011A90	shop		トーマス：「で、どうするんだい？」	Thomas: "So, what'll it be?"	SLPS_028.21	0	002290	34	36
 exe:80011AB4	shop		　売る{lf}　帰る	{12}Sell{lf}{12}Exit	SLPS_028.21	0	0022B4	13	16
 exe:80011AC4	shop		　仕入れ{lf}　やめる	{12}Stock{lf}{12}Quit	SLPS_028.21	0	0022C4	17	20
@@ -137,7 +137,7 @@ exe:800172CC	dive		今回取得した経験値{lf}　　　%sｐ	Experience gain
 exe:800172EC	dive		乗船するメンバーを{lf}選んでください	Please choose who{lf}comes aboard.	SLPS_028.21	0	007AEC	33	36
 exe:80017310	dive		さて、誰を誘おうかな？	Who should I invite?	SLPS_028.21	0	007B10	22	24
 exe:80017328	dive		どの服を着てもらおうかな？	Which outfit should it be?	SLPS_028.21	0	007B28	26	28
-exe:80017344	dive		お店の看板は…	Our shop is...	SLPS_028.21	0	007B44	14	16
+exe:80017344	dive		お店の看板は…	Shop sign...	SLPS_028.21	0	007B44	14	16
 exe:80017354	dive		うっ、体がしびれて動けない！！	Ugh, I'm numb! I can't move!!	SLPS_028.21	0	007B54	30	32
 exe:80017374	dive		ＣＰレベルが%sに上がりました！！	CP level rose to %s!!	SLPS_028.21	0	007B74	32	36
 exe:80017398	dive		ワタルの称号がランクアップしました！！！	Wataru's rank has gone up!!!	SLPS_028.21	0	007B98	40	44
@@ -146,13 +146,13 @@ exe:800173E8	dive		ポイントアイテム”不発弾”をＧＥＴ！	Got a 
 exe:80017410	dive		ポイントアイテム”エサ”をＧＥＴ！	Got a point item: Bait!	SLPS_028.21	0	007C10	34	36
 exe:80017434	dive		ポイントアイテム”カギ”を使った	Used a point item: Key	SLPS_028.21	0	007C34	32	36
 exe:80017840	tool_use		持っていません{lf}	None held{lf}	SLPS_028.21	0	008040	15	16
-exe:80017850	tool_use		不発弾{lf}	Bomb{lf}	SLPS_028.21	0	008050	7	8
+exe:80017850	tool_use		不発弾{lf}	Unexploded Bomb{lf}	SLPS_028.21	0	008050	7	8
 exe:80017858	tool_use		エサ{lf}	Bait{lf}	SLPS_028.21	0	008058	5	8
 exe:80017860	tool_use		カギ{lf}	Key{lf}	SLPS_028.21	0	008060	5	8
 exe:80017868	tool_use		%s{lf}		SLPS_028.21	0	008068	3	4
 exe:8001786C	tool_use		%s%s{lf}		SLPS_028.21	0	00806C	5	8
 exe:8001801C	pickup		%sをサルベージ！	Salvaged: %s	SLPS_028.21	0	00881C	16	20
-exe:80018030	pickup		%sを	%sx	SLPS_028.21	0	008830	4	8
+exe:80018030	pickup		%sを	%s x	SLPS_028.21	0	008830	4	8
 exe:80018038	pickup		%s%s個落とした。	%s%s dropped.	SLPS_028.21	0	008838	16	20
 exe:8001804C	pickup		%s		SLPS_028.21	0	00884C	2	4
 exe:80018050	pickup		－%s		SLPS_028.21	0	008850	4	8
@@ -169,19 +169,19 @@ exe:800180BC	status		%sＦ＄	%sF${12}	SLPS_028.21	0	0088BC	6	8
 exe:800180C4	status		%s%s個	%s%s{12}	SLPS_028.21	0	0088C4	6	8
 exe:800180CC	status		%s－－	%s{2}-{7}-{5}	SLPS_028.21	0	0088CC	6	8
 exe:800180D4	status		サルベージャーとして有名　	Salvager of Renown	SLPS_028.21	0	0088D4	26	28
-exe:800180F0	status		次の称号までに必要な経験値	EXP to the next rank:	SLPS_028.21	0	0088F0	26	28
+exe:800180F0	status		次の称号までに必要な経験値	Experience to rank up:	SLPS_028.21	0	0088F0	26	28
 exe:8001810C	status		　　　　　　%sｐ	{12}{12}{12}{12}{12}{12}%sp{6}	SLPS_028.21	0	00890C	16	20
 exe:80018120	status		潜った回数：ボンベ有り%s回	Tank dives:{28}%s	SLPS_028.21	0	008920	26	28
 exe:8001813C	status		　　　　　：素潜り　　%s回	Free dives:{30}%s	SLPS_028.21	0	00893C	26	28
 exe:80018158	status		おぼれた回数　　　　　%s回	Drownings:{32}%s	SLPS_028.21	0	008958	26	28
-exe:80018174	status		生物につかまった回数　%s回	Times caught:{15}%s	SLPS_028.21	0	008974	26	28
-exe:80018190	status		落とした宝の数　　　　%s個	Items lost:{30}%s	SLPS_028.21	0	008990	26	28
+exe:80018174	status		生物につかまった回数　%s回	Rides hitched:{15}%s	SLPS_028.21	0	008974	26	28
+exe:80018190	status		落とした宝の数　　　　%s個	Items dropped:{9}%s	SLPS_028.21	0	008990	26	28
 exe:800181AC	status		サルベージした宝の総数%s個	Salvaged:{36}%s	SLPS_028.21	0	0089AC	26	28
 exe:800181C8	status		%s　技術　　　　	%s{12}Skill{52}	SLPS_028.21	0	0089C8	16	20
 exe:800181DC	status		パートナー：%s　	Partner:{32}%s{12}	SLPS_028.21	0	0089DC	16	20
 exe:800181F0	status		%s%s回	%s%sx{6}	SLPS_028.21	0	0089F0	6	8
 exe:800181F8	status		%s　　　　%s回	%s{12}{12}{12}{12}%sx{6}	SLPS_028.21	0	0089F8	14	16
-exe:80018208	status		ダメージ回数	Damage taken	SLPS_028.21	0	008A08	12	16
+exe:80018208	status		ダメージ回数	Hits taken	SLPS_028.21	0	008A08	12	16
 exe:80018218	status		%s回	%sx{6}	SLPS_028.21	0	008A18	4	8
 exe:80018220	status		サルベージした宝の数　　種類別宝取得数累計	Items by Diver{72}Total by Type	SLPS_028.21	0	008A20	42	44
 exe:8001824C	status		ワタル　%s個	Wataru{13}%s{12}	SLPS_028.21	0	008A4C	12	16
@@ -191,10 +191,10 @@ exe:8001827C	status		%s　　　　%sｐ	%s{12}{12}{12}{12}%sp{6}	SLPS_028.21	0	
 exe:8001828C	status		%s%sｐ	%s%sp{6}	SLPS_028.21	0	008A8C	6	8
 exe:80018294	status		依頼された宝：	Requested:	SLPS_028.21	0	008A94	14	16
 exe:800182A4	status		%s特にありません	%sNone	SLPS_028.21	0	008AA4	16	20
-exe:800182B8	status		%sｘ%s個	%sx{6}%s{12}	SLPS_028.21	0	008AB8	8	12
+exe:800182B8	status		%sｘ%s個	%s x{2}%s{12}	SLPS_028.21	0	008AB8	8	12
 exe:800182C4	status		サルベージステータス	Salvage Status	SLPS_028.21	0	008AC4	20	24
 exe:800182DC	status		%s／３	%s/{6}3	SLPS_028.21	0	008ADC	6	8
-exe:800182FC	action		高性能水中無線	Advanced Radio	SLPS_028.21	0	008AFC	14	16
+exe:800182FC	action		高性能水中無線	Advanced Underwater Radio	SLPS_028.21	0	008AFC	14	16
 exe:8001830C	action		出力２００％	200% Output	SLPS_028.21	0	008B0C	12	16
 exe:8001831C	action		危険生物マヒ	Stun Creatures	SLPS_028.21	0	008B1C	12	16
 exe:8001832C	action		特殊移動	Trick Move	SLPS_028.21	0	008B2C	8	12
@@ -216,7 +216,7 @@ exe:800183E8	action		ねらい撃ち	Aimed Shot	SLPS_028.21	0	008BE8	10	12
 exe:800183F4	action		石砂ほり	Dig Gravel	SLPS_028.21	0	008BF4	8	12
 exe:80018400	action		サンゴ砂ほり	Dig Coral Sand	SLPS_028.21	0	008C00	12	16
 exe:80018410	action		貝砂ほり	Dig Shells	SLPS_028.21	0	008C10	8	12
-exe:8001841C	action		砂山ほり	Dig Sand	SLPS_028.21	0	008C1C	8	12
+exe:8001841C	action		砂山ほり	Dig Sand Piles	SLPS_028.21	0	008C1C	8	12
 exe:80018428	action		万能貝たたき	Smash Any Shell	SLPS_028.21	0	008C28	12	16
 exe:80018438	action		大巻貝たたき	Smash Big Conch	SLPS_028.21	0	008C38	12	16
 exe:80018448	action		大貝たたき	Smash Clam	SLPS_028.21	0	008C48	10	12
@@ -228,7 +228,7 @@ exe:80018498	action		ワカメぎり	Cut Wakame	SLPS_028.21	0	008C98	10	12
 exe:800126D4	save_choice		→はい{lf}　いいえ	>{6}Yes{lf}{12}No	SLPS_028.21	0	002ED4	15	24
 exe:800126EC	save_choice		　はい{lf}→いいえ	{12}Yes{lf}>{6}No	SLPS_028.21	0	002EEC	15	24
 item:1	item		サファイア	Sapphire	SLPS_028.21	0	09ED90	10	18
-item:2	item		アラマンドラ金貨	Alamandra Coin	SLPS_028.21	0	09EDBC	16	18
+item:2	item		アラマンドラ金貨	Alamandra Gold Coin	SLPS_028.21	0	09EDBC	16	18
 item:3	item		石仮面	Stone Mask	SLPS_028.21	0	09EDE8	6	18
 item:4	item		古陶磁器	Old Porcelain	SLPS_028.21	0	09EE14	8	18
 item:5	item		パットンシリーズ	Patton Series	SLPS_028.21	0	09EE40	16	18
@@ -241,7 +241,7 @@ item:11	item		王家の燭台	Royal Candelabra	SLPS_028.21	0	09EF48	10	18
 item:12	item		ハンマー	Hammer	SLPS_028.21	0	09EF74	8	18
 item:13	item		シャベル	Shovel	SLPS_028.21	0	09EFA0	8	18
 item:14	item		エンゲージリング	Engagement Ring	SLPS_028.21	0	09EFCC	16	18
-item:15	item		皇龍碗	Royal Dragon Bowl	SLPS_028.21	0	09EFF8	6	18
+item:15	item		皇龍碗	Imperial Dragon Bowl	SLPS_028.21	0	09EFF8	6	18
 item:16	item		古い航海日誌	Old Ship's Log	SLPS_028.21	0	09F024	12	18
 item:17	item		ブルーラグーン	Blue Lagoon	SLPS_028.21	0	09F050	14	18
 item:18	item		ルビー	Ruby	SLPS_028.21	0	09F07C	6	18
@@ -267,7 +267,7 @@ item:37	item		青銅のロザリオ	Bronze Rosary	SLPS_028.21	0	09F3C0	14	18
 item:38	item		メモ	Memo	SLPS_028.21	0	09F3EC	4	18
 item:39	item		モンドのナイフ	Mondo's Knife	SLPS_028.21	0	09F418	14	18
 item:40	item		ウサギの貯金箱	Rabbit Piggy Bank	SLPS_028.21	0	09F444	14	18
-item:41	item		イルカの石像	Dolphin Statue	SLPS_028.21	0	09F470	12	18
+item:41	item		イルカの石像	Stone Dolphin	SLPS_028.21	0	09F470	12	18
 item:42	item		静かなオルゴール	Silent Music Box	SLPS_028.21	0	09F49C	16	18
 item:43	item		火黒石	Black Firestone	SLPS_028.21	0	09F4C8	6	18
 item:44	item		海原石	Ocean Stone	SLPS_028.21	0	09F4F4	6	18
@@ -280,16 +280,16 @@ item:50	item		トパーズ	Topaz	SLPS_028.21	0	09F5FC	8	18
 item:51	item		日時計	Sundial	SLPS_028.21	0	09F628	6	18
 item:52	item		クルクスの女神	Crux Goddess	SLPS_028.21	0	09F654	14	18
 item:53	item		ソーダびん	Soda Bottle	SLPS_028.21	0	09F680	10	18
-item:54	item		沈黙の都市　初稿	Silent City Draft	SLPS_028.21	0	09F6AC	16	18
+item:54	item		沈黙の都市　初稿	Silent City Draft 1	SLPS_028.21	0	09F6AC	16	18
 item:55	item		古伊万里	Old Imari	SLPS_028.21	0	09F6D8	8	18
 item:56	item		蒔絵箱	Maki-e Box	SLPS_028.21	0	09F704	6	18
 item:57	item		大聖堂のタイル	Cathedral Tile	SLPS_028.21	0	09F730	14	18
-item:58	item		重い石膏板	Heavy Plaster	SLPS_028.21	0	09F75C	10	18
-item:59	item		中世の名画	Medieval Painting	SLPS_028.21	0	09F788	10	18
+item:58	item		重い石膏板	Heavy Plaster Slab	SLPS_028.21	0	09F75C	10	18
+item:59	item		中世の名画	Medieval Masterwork	SLPS_028.21	0	09F788	10	18
 item:60	item		地球儀	Globe	SLPS_028.21	0	09F7B4	6	18
-item:61	item		永久の万華鏡	Kaleidoscope	SLPS_028.21	0	09F7E0	12	18
+item:61	item		永久の万華鏡	Eternal Kaleidoscope	SLPS_028.21	0	09F7E0	12	18
 item:62	item		ドアノブ	Doorknob	SLPS_028.21	0	09F80C	8	18
-item:63	item		空き家のドアノブ	Empty House Knob	SLPS_028.21	0	09F838	16	18
+item:63	item		空き家のドアノブ	Empty House Doorknob	SLPS_028.21	0	09F838	16	18
 item:64	item		海洋望遠鏡	Marine Telescope	SLPS_028.21	0	09F864	10	18
 item:65	item		ブリキのおもちゃ	Tin Toy	SLPS_028.21	0	09F890	16	18
 item:66	item		古い香水瓶	Old Perfume Vial	SLPS_028.21	0	09F8BC	10	18
@@ -344,8 +344,8 @@ item:114	item		純愛のチョーカー	True Love Choker	SLPS_028.21	0	0A00FC	16
 item:115	item		ポトラの首飾り	Potra Necklace	SLPS_028.21	0	0A0128	14	18
 item:116	item		ワイヤーロープ	Wire Rope	SLPS_028.21	0	0A0154	14	18
 item:117	item		不発弾	Unexploded Bomb	SLPS_028.21	0	0A0180	6	18
-item:118	item		イルカの石像	Dolphin Statue	SLPS_028.21	0	0A01AC	12	18
-item:119	item		イルカの石像	Dolphin Statue	SLPS_028.21	0	0A01D8	12	18
+item:118	item		イルカの石像	Stone Dolphin	SLPS_028.21	0	0A01AC	12	18
+item:119	item		イルカの石像	Stone Dolphin	SLPS_028.21	0	0A01D8	12	18
 item:120	item		手紙	Letter	SLPS_028.21	0	0A0204	4	18
 item:121	item		モーター	Motor	SLPS_028.21	0	0A0230	8	18
 item:122	item		酸素ボンベ	Oxygen Tank	SLPS_028.21	0	0A025C	10	18
@@ -367,7 +367,7 @@ exe:800B3E24	evaluation		”能力が高くとても優秀な”	"Able and Outst
 exe:800B3E3F	evaluation		”危機回避能力の高い”　　	"Good at Dodging Peril"	SLPS_028.21	0	0A463F	26	27
 exe:800B3E5A	evaluation		”サルベージ率の高い”　　	"High Salvage Rate"	SLPS_028.21	0	0A465A	26	27
 exe:800B3E75	evaluation		”無謀で危なっかしい”　　	"Reckless and Risky"	SLPS_028.21	0	0A4675	26	27
-exe:800B3E90	evaluation		”生き物につかまり好きな”	"Loves Getting Caught"	SLPS_028.21	0	0A4690	26	27
+exe:800B3E90	evaluation		”生き物につかまり好きな”	"Loves Hitching Rides"	SLPS_028.21	0	0A4690	26	27
 exe:800B3EAB	evaluation		”素潜りが得意な”　　　　	"Master Free Diver"	SLPS_028.21	0	0A46AB	26	27
 exe:800B3EC6	evaluation		”文化価値の高い宝を好む”	"Seeks Cultural Finds"	SLPS_028.21	0	0A46C6	26	27
 exe:800B3EE1	evaluation		”雑貨を好む”　　　　　　	"Fond of Sundries"	SLPS_028.21	0	0A46E1	26	27

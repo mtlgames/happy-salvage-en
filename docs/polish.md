@@ -303,3 +303,30 @@ Minor notes from the reviews. Tick `[x]` when fixed or waived with a reason (`ba
 - [x] waived: the Japanese caption says 141A too - 40256:18 - Second album variant numbered 141A - Both Japanese and English duplicate the preceding 141A caption. The surrounding A/B pairs suggest a source numbering error. Verify the image variant during polish. - `No. 141B, from "Parkland Holiday"`
 - [x] exe:80011D28 - Which item to put in the shop - "Put which on sale?" sounds awkward even for Alma and could imply a discount. Match the Stock menu while retaining her clipped delivery - `Alma: "Stock which one?"`
 - [x] exe:80012038 - Sales this time - "Today's sales" introduces a daily reporting period absent from the Japanese - `Alma: "Sales this time...{lf}%sF$."`
+- [x] 10022:66 - ミナミベニウニ shares ベニウニ with "Crimson Urchin" - "Southern Crimson Urchin"
+- [x] exe:80011634 - 可愛い生き物 - "Cute Life" is unnatural as a category - "Cute Animals"
+- [x] exe:80011644 - 宝物に関係する生き物 - "Treasure-Linked Life" is awkward - "Treasure-Linked Animals"
+- [x] exe:80011664 - 危険な生き物 - "Dangerous Life" reads like a risky lifestyle - "Dangerous Animals", on two lines; longer than its slot, so in docs/wide.tsv
+- [x] exe:8001188C - the category menu repeats those three labels - same names; longer than its slot, so in docs/wide.tsv
+- [x] exe:80018190 - 落とした宝の数 - "Items lost" is less precise - "Items dropped"
+- [x] 230:42 - Wataru recalls the Principality's commission. - Lowercase “principality” is inconsistent with its earlier use as a proper designation at 37:33. - Suggested EN `"Yeah... It looks like Dad and Uncle were after something else, besides the Principality's job..."`
+- [x] 1581:3 - Ruly points out a fingertip - “Its finger” suggests the giant squid has fingers, whereas the Japanese leaves ownership unspecified. - "Look at that fingertip, myu!"
+- [x] 2121:0 - Elissa identifies the current as a river - Stretching the final consonant in “riverrr” sounds like a growl and clashes with her soft delivery. - `"Wataru-san, can you tell? I think this current is probably a riiiver."`
+- [x] waived: the phase 6 review asked for this wording - 4072:37 - Ranai celebrates everyone being able to salvage together - The excitement comes through, though her distinctive clipped grammar could be stronger. - "Now everybody go salvaging together!"
+- [x] waived: Ranai breaks off on purpose - 4703:1 - Ranai starts explaining what they will do with the egg - "Because, on this we..." is awkward even for Ranai and blunts her abrupt self-interruption. - "Well, we put some..."
+- [x] 6320:22 - Wataru welcomes Miranda closer - "Yeah... Of course..." is slightly ambiguous after "Mind if I come a little closer?" - "Of course I don't mind..."
+- [x] 6740:12 - Ranai calls out the name of the God’s house - The plural “gods” departs from the established singular riddle terminology. - "House of God~!"
+- [x] 6756:4 - Ranai recognizes the pyramid as the God’s house - Same terminology inconsistency when she sees it. - "Wow... It really is house of God!"
+- [x] 7100:47 - Marina closes her farewell letter - The missing closing quotation mark leaves the letter’s boundary unclear before Wataru’s reaction at 7100:48. - "Well, take care of yourself... Goodbye, Wataru-chan... Thank you so much for everything..."
+- [x] 15641:18 - Wataru recalls the two girls' difficult family circumstances. - The Japanese leaves the individual circumstances unattributed. Retain the explicit assignments only if established elsewhere. - `(Oh, right... One lost her parents, and the other lives apart from hers...)`
+- [x] 9013:21 - Ruly stretches her mock distress - The stretched みゅう～ should follow the established "myuuu" spelling - "Eeee, what's Ruly gonna do, myuuu!?"
+- [x] 12007:192 - Wataru reflects on eventually parting from his friends - The shift from "friends as close as we are" to "our separate ways" makes the narration slightly awkward. - I love them all... But as close as we are, someday we'll have to go our separate ways...
+- [x] 13009:47 - Rosidy has heard enough to draw a conclusion - "That's quite enough!" sounds like a reprimand, slightly undermining her gratitude to the Chief. - "That's plenty to go on! Thank you very much... Chief..."
+- [x] 15243:9 - Wataru urges the feverish Rosidy to see a doctor immediately - “Anyway” slightly softens his urgency. - `"Let's get you to a doctor right away! Hold on to me!"`
+- [x] 15412:33 - Miranda denies crying before admitting her happiness - “D-Dummy” sounds slightly coy for Miranda, but her defensive outburst and vulnerable admission preserve the emotional beat. A rougher insult would suit her usual voice. - `"Y-You idiot... As if I'd cry! ...I'm happy... That's all..."`
+- [x] waived: the Japanese caption says 141A too - 40256:18 - Second album variant numbered 141A - Both Japanese and English repeat the preceding caption. The surrounding A/B pairs suggest a source numbering error. Verify the image variant during polish. - `No. 141B, from "Parkland Holiday"`
+- [x] 2470:3 - Elissa anxiously asks whether something is wrong - “Wronnng” stretches the consonant instead of the vowel, making her delivery sound nasal. - `"Oh, Wataru-san... Is something wrooong? Did Alma do something...?"`
+- [x] 15511:10 - Wataru chooses not to correct Ranai's table manners - “Don't say anything” is slightly misleading because he immediately speaks up to join her - “Let it slide”
+- [x] 6815:0 - Ranai asks about the statues of the God - “God statues” weakens the connection to the specific deity whose house she recognized earlier. - "...Hey, Wataru? These statues of the God... What they for?"
+- [x] 9033:27 - Elissa eagerly acknowledges Wataru's encouragement - "Y-Yes, I will!" sounds slightly awkward immediately after "Good luck!" - "Y-Yes! I'll do my best!"
+- [x] 15243:34 - Jean can smell the perfume on Wataru from far away - The English phrasing is slightly awkward for Jean's teasing delivery. - `"'Cause I can smell that perfume on you a mile away!"`

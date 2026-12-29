@@ -2,7 +2,8 @@
 
     python -X utf8 tools/gfx.py export            Japanese originals to work/gfx/jp/<key>.png
     python -X utf8 tools/gfx.py check [GROUP ..]  every listed image has its English PNG in gfx/out/<group>/: same
-                                                  size, storable colours, nothing changed outside gfx/<group>.tsv's rects
+                                                  size, storable colours, nothing changed outside gfx/<group>.tsv's
+                                                  rects, no Japanese stroke left past them
 
 gfx/images.tsv: key, group, disc, path. A path walks archives with ">": `D/P/MAP.P>#174>0>X.TIM` (map slot, then
 members by name or number), `T/DATA.BIN>@6070272` (byte offset), `SYS.NFP>S0101.PAK>SN0101.TIM`.
@@ -179,6 +180,9 @@ def export():
 
 def problems(groups=()):
     """Everything wrong with the redraws; [] when each listed image is English and storable."""
+    from skill import SCRIPTS  # here, so a clone without the skill can still import this module
+    sys.path.append(SCRIPTS)
+    from rectcover import spill
     bad, images = [], {}
     for row in rows(GFX / "images.tsv"):
         if not groups or row["group"] in groups:
@@ -208,6 +212,13 @@ def problems(groups=()):
                 x, y, w, h = map(int, rect.split(","))
                 allowed[y:y + h, x:x + w] = True
         changed = (old != new).any(2)
+        flat = np.ascontiguousarray(old).view("<u4")[..., 0].tolist()
+        for x, y, w, h in (tuple(map(int, r.split(","))) for text in texts for r in text["rects"].split()):
+            left, right, top, bottom, art = spill(flat, (x, y, w, h))
+            cover = allowed[max(0, y - top):y + h + bottom, max(0, x - left):x + w + right]
+            if not art and not cover.all():  # strokes no rect clears stay behind as stray pixels
+                bad.append(f"{key}: Japanese runs past {x},{y},{w},{h}: left {left}, right {right}, top {top}, "
+                           f"bottom {bottom}")
         if not changed.any():
             bad.append(f"{key}: identical to the Japanese")
         if (stray := changed & ~allowed).any():

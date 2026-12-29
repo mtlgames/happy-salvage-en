@@ -477,7 +477,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 230:39	dialogue	ワタル	「えっ、何かって？」	"Huh? Anything like what?"	0230.TXT	92	01B373	20	0
 230:40	dialogue	マリナ	「いろいろこの島を回って来たんで{br}　しょう？」	"You went all around the island, didn't you?"	0230.TXT	94	01B3E2	45	0
 230:41	dialogue	ワタル	「あっ、そのことか…」	"Oh, you mean that..."	0230.TXT	95	01B448	22	0
-230:42	dialogue	ワタル	「うん…父さんたち、どうやら公国の{br}　依頼以外にも追いかけてた物がある{br}　みたいなんだ…」	"Yeah... It looks like Dad and Uncle were after something else, besides the principality's job..."	0230.TXT	96	01B497	88	0
+230:42	dialogue	ワタル	「うん…父さんたち、どうやら公国の{br}　依頼以外にも追いかけてた物がある{br}　みたいなんだ…」	"Yeah... It looks like Dad and Uncle were after something else, besides the Principality's job..."	0230.TXT	96	01B497	88	0
 230:43	dialogue	マリナ	「えっ、そうなの？」	"Huh? They were?"	0230.TXT	98	01B54D	20	0
 230:44	dialogue	ワタル	「うん、マリナは知らないかも知れ{br}　ないけど、マハロ族って海洋民族の{br}　遺跡関係らしい…」	"Yeah. You might not know them, Marina, but it's about ruins of a seafaring people, the Mahalo..."	0230.TXT	99	01B59A	88	0
 230:45	dialogue	マリナ	「遺跡？{br}　どうしてパパたちが遺跡なんか？」	"Ruins? Why would Papa and Uncle care about ruins?"	0230.TXT	101	01B651	43	0
@@ -648,7 +648,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 420:54	dialogue	マリナ	「パパたちは、{br}　きっと大丈夫ですから！{br}　私、そう信じてますから…」	"Papa and Uncle have gotta be all right! That's what I believe..."	0420.TXT	106	027592	68	0
 420:55	dialogue	シーラ	「まあ…」	"My..."	0420.TXT	107	027623	10	0
 420:56	dialogue	ワタル	「すみません、少しずつですけど…{br}　借金は必ず返しますので、できれば{br}　長い目でみてください…」	"I'm sorry, it'll only be bit by bit... but we'll repay the debt, so please be patient with us..."	0420.TXT	108	027668	94	0
-420:57	dialogue	シーラ	「ああ、それならもういいの…{br}　気にすることはありませんよ…{br}　二人のせいではないんだしね…」	"Oh, that is quite all right now... Do not let it trouble you... It is not your fault, after all..."	0420.TXT	109	027713	92	0
+420:57	dialogue	シーラ	「ああ、それならもういいの…{br}　気にすることはありませんよ…{br}　二人のせいではないんだしね…」	"Oh, you need not repay a thing... Do not let it trouble you... It is not your fault, after all..."	0420.TXT	109	027713	92	0
 420:58	dialogue	マリナ	「でも、一応契約書には…」	"But the contract does say..."	0420.TXT	111	0277BF	26	0
 420:59	dialogue	シーラ	「私がそう決めればそれでいいの…{br}　一応、これでも元女王ですからね」	"If I decide so, then so it is... I am a former queen, after all, for what it is worth."	0420.TXT	112	027826	67	0
 420:60	dialogue	ワタル	「そんなのダメです！」	"No, that's not right!"	0420.TXT	113	0278A5	22	0
@@ -933,7 +933,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 670:30	dialogue	ワタル	「えっ？　そうなの？{br}　そんなに大切なお金なんだ…」	"Huh? It is? This money's that important to you..."	0670.TXT	59	03E6BB	51	0
 670:31	dialogue	ラナイ	「心配ないよ、大丈夫！{br}　ラナイ働き者だもん！{br}　これくらいすぐ稼げるから…」	"No worry, is okay! Ranai hard worker! Ranai earn this much in no time..."	0670.TXT	61	03E752	76	0
 670:32	dialogue	ワタル	「あ、ありがとう…」	"Th-Thank you..."	0670.TXT	62	03E7D7	20	0
-670:33	dialogue	ワタル	（形はどうあれ、ラナイの{br}　気持ちは嬉しいなあ～）	(Whatever shape it comes in, I'm happy Ranai feels that way~)	0670.TXT	63	03E827	49	0
+670:33	dialogue	ワタル	（形はどうあれ、ラナイの{br}　気持ちは嬉しいなあ～）	(Funny shape and all, it's sweet of Ranai to think of me~)	0670.TXT	63	03E827	49	0
 670:34	dialogue	ラナイ	「えへへっ、ほらっ、{br}　ワタル持って帰って！」	"Ehehe, here, Wataru, take it home!"	0670.TXT	65	03E8C5	45	0
 670:35	dialogue	ワタル	「えっ？　そ、そんな…{br}　む、無理だと…」	"Huh? B-But... I-I don't think I can..."	0670.TXT	66	03E92D	41	0
 670:36	dialogue	ラナイ	「……………………………………」	"....................."	0670.TXT	67	03E9A5	32	0
@@ -1487,7 +1487,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 10021:56	treasure		漆で描いた文様に、金、銀、錫、色粉{br}などをつけて繊細に仕上げた{br}日本文化独特の味わいを持つ芸術的工{br}芸品だ。	A fine example of traditional Japanese craftsmanship. Patterns drawn in lacquer are delicately finished with gold, silver, tin and colored powders.	10021.TXT	57	064ECD	105	0
 10021:57	treasure		フランクリン公国本国の大聖堂を修復{br}するため、輸送される途中海に沈んだ{br}色とりどりのタイル。大聖堂のモザイ{br}ク画に使用される筈だったらしい。{br}もしかしていっぱい集めれば…	Colorful tiles that sank on the way to repair the cathedral in the Principality of Franklin's homeland. They were meant for its mosaics. Maybe if I collect a lot of them...	10021.TXT	58	064F3E	166	0
 10021:58	treasure		一畳ほどもある巨大な石膏板。{br}かさばる上に重い。どこからどう見て{br}も単なる石膏の塊だけど、なにか意味{br}があるのかな？	A huge plaster slab, as big as a tatami mat. Bulky, and heavy too. However you look at it, it's just a lump of plaster, but could it mean something?	10021.TXT	59	064FEC	113	0
-10021:59	treasure		『重い石膏板』の中から現れた、中世{br}の著名な画家の手による美しい風景画{br}だ。それにしても、なんのために石膏{br}で包んでいたのかな？　もしかして{br}密輸でもするつもりで…	A beautiful landscape by a famous medieval painter, found inside the 'Heavy Plaster'. But why was it wrapped in plaster? Maybe somebody meant to smuggle it...	10021.TXT	60	065065	160	0
+10021:59	treasure		『重い石膏板』の中から現れた、中世{br}の著名な画家の手による美しい風景画{br}だ。それにしても、なんのために石膏{br}で包んでいたのかな？　もしかして{br}密輸でもするつもりで…	A beautiful landscape by a famous medieval painter, found inside the 'Heavy Plaster Slab'. But why was it wrapped in plaster? Maybe somebody meant to smuggle it...	10021.TXT	60	065065	160	0
 10021:60	treasure		一見、アンティークな地球儀。地形も{br}結構いい加減だ。でも、台座の裏にあ{br}る制作年代は、ガリレオが「地球は丸{br}い」と主張する５０年も前！う～ん、{br}持ち主はどんな人だったんだろう。	Looks like an antique globe, with pretty sloppy geography. But the date under the base is 50 years before Galileo said 'the Earth is round'! Hmm, I wonder what its owner was like.	10021.TXT	61	06510D	172	0
 10021:61	treasure		大理石の板を組み合わせて作られた{br}万華鏡で、中には小さな宝石類が入っ{br}ている。ひとたびのぞき込めば、その{br}美しさに人は永久の価値を見いだすと{br}いわれるロマンチックなアイテムだ。	A kaleidoscope made of marble plates, with tiny gems inside. A romantic item: one look inside, they say, and people find eternal value in its beauty.	10021.TXT	62	0651C1	172	0
 10021:62	treasure		真ちゅう性で、昔の船によく使われて{br}いた備品。有名なサルベージポイント{br}ではよく見かけられるガラクタだ。	A brass fitting often used on old ships. It's junk you see a lot at famous salvage points.	10021.TXT	63	065275	102	0
@@ -1597,7 +1597,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 10022:45	creature		パイドガザミ	Pied Swimming Crab	10022.TXT	16	0680E4	12	0
 10022:46	description		主にパイド諸島近辺の洞穴や岩場に{br}生息している。{br}狭い場所を好む習性があるらしい。	Lives mainly in caves and rocky areas around the Pied Islands. It seems to have a liking for tight spaces.	10022.TXT	16	0680F3	80	0
 10022:47	habitat		パイド諸島近辺		10022.TXT	16	068146	14	0
-10022:48	creature		チャスナガザミ	Sandy Swimming Crab	10022.TXT	17	06815B	14	0
+10022:48	creature		チャスナガザミ	Brown Sand Swimming Crab	10022.TXT	17	06815B	14	0
 10022:49	description		ごくまれに、砂地で見かけられる。{br}大きな爪を激しく振り{br}威嚇してくるが、{br}近づかなければ大丈夫だろう。	Seen on sandy ground, but very rarely. It threatens you by wildly waving its big claws, but it should be safe if you keep away.	10022.TXT	17	06816C	99	0
 10022:50	habitat		永久の島近辺		10022.TXT	17	0681D2	12	0
 10022:51	creature		アオガザミ	Blue Swimming Crab	10022.TXT	18	0681E4	10	0
@@ -1615,7 +1615,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 10022:63	creature		ムラサキウニ	Purple Urchin	10022.TXT	22	06840B	12	0
 10022:64	description		敵が近づくと、刺を振るわせて{br}攻撃してくる。{br}近づかなければ大丈夫だろう。	When an enemy comes near, it attacks by shaking its spines. It should be safe if you keep away.	10022.TXT	22	06841A	72	0
 10022:65	habitat		永久の島近辺		10022.TXT	22	068465	12	0
-10022:66	creature		ミナミベニウニ	Southern Red Urchin	10022.TXT	23	068478	14	0
+10022:66	creature		ミナミベニウニ	Southern Crimson Urchin	10022.TXT	23	068478	14	0
 10022:67	description		敵が近づくと、刺を振るわせて{br}攻撃してくる。{br}近づかなければ大丈夫だろう。	When an enemy comes near, it attacks by shaking its spines. It should be safe if you keep away.	10022.TXT	23	068489	72	0
 10022:68	habitat		永久の島近辺		10022.TXT	23	0684D4	12	0
 10022:69	creature		ウメイソギンチャク	Plum Anemone	10022.TXT	24	0684E7	18	0
@@ -1762,7 +1762,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 10022:210	creature		チャマキヤドカリ	Brown Hermit Crab	10022.TXT	71	069DAB	16	0
 10022:211	description		甲長約５ｃｍ。{br}遺跡付近の浅瀬に生息する。{br}敵が近づくと貝の中に身を隠す。	Its carapace is about 5 cm long. It lives in the shallows near ruins. When an enemy comes near, it hides inside its shell.	10022.TXT	71	069DBE	72	0
 10022:212	habitat		海底遺跡近海		10022.TXT	71	069E09	12	0
-10022:213	creature		スベスベミドリヤドカリ	Smooth Hermit Crab	10022.TXT	72	069E1B	22	0
+10022:213	creature		スベスベミドリヤドカリ	Smooth Green Hermit Crab	10022.TXT	72	069E1B	22	0
 10022:214	description		甲長約５ｃｍ。{br}敵が近づくと貝の中に身を隠す。{br}他種のヤドカリから貝殻を奪うらしい。	Its carapace is about 5 cm long. When an enemy comes near, it hides inside its shell. It seems to steal shells from other hermit crabs.	10022.TXT	72	069E34	82	0
 10022:215	habitat		ハルクイン近辺		10022.TXT	72	069E89	14	0
 10022:216	creature		ムラサキヤドカリ	Purple Hermit Crab	10022.TXT	73	069E9E	16	0
@@ -1840,7 +1840,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 10022:288	creature		海竜	Sea Dragon	10022.TXT	97	06AB70	4	0
 10022:289	description		マンタバレーの奥に生息していた、古代竜の生き残り。{br}できればこのままそっとしておいてあげたい。	A survivor of the ancient dragons that lived deep in Manta Valley. If possible, I'd like to leave it in peace.	10022.TXT	97	06AB77	93	0
 10022:290	habitat		マンタバレー付近		10022.TXT	97	06ABD7	16	0
-10022:291	creature		巨大ミドリマダラエビ	Giant Spotted Shrimp	10022.TXT	98	06ABEE	20	0
+10022:291	creature		巨大ミドリマダラエビ	Giant Green-Spotted Shrimp	10022.TXT	98	06ABEE	20	0
 10022:292	description		海底ピラミッドの最上階を守る番人。{br}近づくものがいると眠りから覚め、鋭いハサミで襲いかかる。{br}動きは鈍いが攻撃力は最強だろう。	The guardian of the top floor of the Undersea Pyramid. It wakes if anyone comes near and attacks with sharp claws. It is slow, but its attack is likely the strongest of all.	10022.TXT	98	06AC05	124	0
 10022:293	habitat		海底ピラミッド		10022.TXT	98	06AC84	14	0
 1003:0	dialogue	ロシディメット	「少なくとも私はそうにらんでいるわ」	"At least, that's what I suspect."	1003.TXT	3	06C068	36	0
@@ -2628,7 +2628,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 12007:189	narration		僕は、本当はいったい誰が好きなんだろう？{br}この事件をきっかけに、僕は、時折そんな{br}ことを考えるようになっていた。	Who is it that I really care for? After this incident, I began to think about that from time to time.	12007.TXT	431	09A8D7	110	0
 12007:190	narration		マリナ、ルーリー、エリッサ、ラナイ、{br}ミランダ、パナシェ、アルマ、そして{br}ロシディ先生…	Marina, Ruly, Elissa, Ranai, Miranda, Panache, Alma, and Rosidy-sensei...	12007.TXT	432	09A953	86	0
 12007:191	narration		たくさんの仲間に囲まれた、今、この時こそ{br}が、もしかしたら、最高に幸せな時なのかも{br}しれない…	Maybe this is the happiest I've ever been, right here with all my friends...	12007.TXT	433	09A9B7	92	0
-12007:192	narration		僕は、みんなが大好きだ…{br}でもいつかこんな素敵な仲間とも{br}きっと離ればなれになる時がくる…	I love them all... But someday, even friends as close as we are will have to go our separate ways...	12007.TXT	434	09AA21	88	0
+12007:192	narration		僕は、みんなが大好きだ…{br}でもいつかこんな素敵な仲間とも{br}きっと離ればなれになる時がくる…	I love them all... But as close as we are, someday we'll have to go our separate ways...	12007.TXT	434	09AA21	88	0
 12007:193	narration		その時、僕はいったい誰を選ぶのだろうか…	When that time comes, who on earth will I choose...?	12007.TXT	435	09AA87	40	0
 12008:0	dialogue	ワタル	「あれ？{br}　みんなどこにいるんだろう？」	"Huh? I wonder where everybody is."	12008.TXT	7	09B0AA	39	0
 12009:0	dialogue		…その夜…	...That night...	12009.TXT	7	09B899	10	0
@@ -2978,7 +2978,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 13008:37	dialogue	マリナメット無し	「ふ～ん…まあ、いいけどね…」	"Hmmm... Well, if you say so..."	13008.TXT	93	0AB2B4	30	0
 13009:0	dialogue	エリッサ	「ワタルさん…{br}　珍しいものをゲットしたって…」	"Wataru-san... I heard you got something unusual..."	13009.TXT	10	0AB927	47	0
 13009:1	dialogue	ワタル	「これなんだけど…」	"It's this right here..."	13009.TXT	11	0AB98F	20	0
-13009:2	dialogue		『イルカの石像』を取り出した	Took out the 'Dolphin Statue'.	13009.TXT	14	0AB9FD	28	0
+13009:2	dialogue		『イルカの石像』を取り出した	Took out the 'Stone Dolphin'.	13009.TXT	14	0AB9FD	28	0
 13009:3	dialogue	マリナ	「ほんとだあ～、他のと違って{br}　これだけ色が白いね？」	"You're right~ This is the only white one, isn't it?"	13009.TXT	17	0ABA8E	53	0
 13009:4	dialogue	ルーリー	「それに、おめめも{br}　ウサギさんみたいに赤いみゅう！」	"And its eyes are red like Mister Bunny's, myu!"	13009.TXT	19	0ABB2D	53	0
 13009:5	dialogue	ワタル	「マハロ族のご神体か何かだとは{br}　思うんだけど…」	"I think it's some kind of sacred object of the Mahalo..."	13009.TXT	22	0ABC01	49	0
@@ -3023,7 +3023,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 13009:44	dialogue	ワタル	「えっ？」	"Huh?"	13009.TXT	93	0AD033	10	0
 13009:45	dialogue	長老	「わしにもそれしかわからない…{br}　本当だ…」	"That is all I know of it, too... It is the truth..."	13009.TXT	94	0AD076	43	0
 13009:46	dialogue	ワタル	「で、でも…」	"B-But..."	13009.TXT	95	0AD0E1	14	0
-13009:47	dialogue	ロシディ	「もう充分よ！{br}　ありがとうございました…酋長…」	"That's quite enough! Thank you very much... Chief..."	13009.TXT	97	0AD142	49	0
+13009:47	dialogue	ロシディ	「もう充分よ！{br}　ありがとうございました…酋長…」	"That's plenty to go on! Thank you very much... Chief..."	13009.TXT	97	0AD142	49	0
 13009:48	dialogue	ワタル	「先生？　何かわかったんですか？」	"Sensei? Did you figure something out?"	13009.TXT	98	0AD1AC	34	0
 13009:49	dialogue	ロシディ	「ええ、とっても興味深かったわ…」	"Yes, it was most interesting..."	13009.TXT	100	0AD221	34	0
 13009:50	dialogue	ワタル	「そうですか…」	"I see..."	13009.TXT	101	0AD27C	16	0
@@ -3815,7 +3815,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 15241:15	dialogue	ワタル	「ロシディ先生だ！{br}　どこへ行くんだろう？{br}　よーし…」	"It's Rosidy-sensei! I wonder where she's going. All right..."	15241.TXT	36	0DFFDB	54	0
 15241:16	dialogue	ロシディ	「……………………」	"............"	15241.TXT	40	0E0096	20	0
 15241:17	dialogue	ワタル	（あれっ、鐘楼に昇っていったぞ？）	(Huh? She went up the bell tower.)	15241.TXT	43	0E0104	34	0
-15241:18	dialogue	ワタル	（まさか飛び降りたりする気じゃ…{br}　とにかく追いかけなきゃ！）	(She's not going to jump, is she...? Anyway, I've got to go after her!)	15241.TXT	44	0E0163	61	0
+15241:18	dialogue	ワタル	（まさか飛び降りたりする気じゃ…{br}　とにかく追いかけなきゃ！）	(She's not going to jump, is she...? I've got to go after her, quick!)	15241.TXT	44	0E0163	61	0
 15241:19	dialogue	ロシディ	「……………」	"......"	15241.TXT	49	0E0232	14	0
 15241:20	dialogue	ワタル	「先生！　こんなところで何を…」	"Sensei! What are you doing in a place like this..."	15241.TXT	50	0E0279	32	0
 15241:21	dialogue	ロシディ	「あらっ、七海くん、{br}　まだいたのね…」	"Oh my, Nanami-kun, you're still here...?"	15241.TXT	52	0E02FC	39	0
@@ -3915,7 +3915,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 15243:6	dialogue	ワタル	「待って下さい！　熱を…」	"Hold on! Let me check for a fever..."	15243.TXT	15	0E3B0B	26	0
 15243:7	dialogue	ワタル	「うわ！{br}　すごい熱いですよ、先生！」	"Whoa! You're burning up, Sensei!"	15243.TXT	16	0E3B5E	37	0
 15243:8	dialogue	ロシディ	「…少し無理しすぎたかしら…」	"...I wonder if I pushed myself a little too hard..."	15243.TXT	18	0E3BD8	30	0
-15243:9	dialogue	ワタル	「とにかくお医者さんに{br}　行きましょう！{br}　僕につかまって下さい！」	"Anyway, let's get you to a doctor! Hold on to me!"	15243.TXT	19	0E3C2F	66	0
+15243:9	dialogue	ワタル	「とにかくお医者さんに{br}　行きましょう！{br}　僕につかまって下さい！」	"Let's get you to a doctor right away! Hold on to me!"	15243.TXT	19	0E3C2F	66	0
 15243:10	dialogue	ロシディ	「…ありがとう…七海くん…{br}　ごめんなさいね…」	"...Thank you... Nanami-kun... I'm sorry..."	15243.TXT	21	0E3CC6	47	0
 15243:11	dialogue	ワタル	「よかったですね…ただの風邪で…」	"I'm glad it's nothing... Just a cold..."	15243.TXT	25	0E3D5D	34	0
 15243:12	dialogue	ロシディパジャマ	「ええ…」	"Yes..."	15243.TXT	27	0E3DDC	10	0
@@ -3940,7 +3940,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 15243:31	dialogue	ワタル	「そうだったんだ…{br}　ありがとう！　助かるよ！」	"I didn't know that... Thanks! You're a big help!"	15243.TXT	60	0E4741	47	0
 15243:32	dialogue	ジャン	「兄ちゃん！{br}　さては女の家に行くんだな？」	"Bro! You're going to a lady's house, aren't you?"	15243.TXT	62	0E47D1	43	0
 15243:33	dialogue	ワタル	「な、なんでだよ？」	"Wh-What makes you say that?"	15243.TXT	63	0E4835	20	0
-15243:34	dialogue	ジャン	「だって、香水のいい匂い{br}　ぷんぷんしてるもん！」	"'Cause you smell like perfume a mile away!"	15243.TXT	65	0E48AA	49	0
+15243:34	dialogue	ジャン	「だって、香水のいい匂い{br}　ぷんぷんしてるもん！」	"'Cause I can smell that perfume on you a mile away!"	15243.TXT	65	0E48AA	49	0
 15243:35	dialogue	ワタル	「そ、そう？」	"D-Do I?"	15243.TXT	66	0E4914	14	0
 15243:36	dialogue	ジャン	「しょうがないな、もろバレだよ！{br}　まあ、僕は秘密にしといてあげる{br}　けど」	"Sheesh, you're so obvious! Well, I'll keep it a secret for you."	15243.TXT	68	0E4983	74	0
 15243:37	dialogue	ジャン	「気づかれたくない人がいるなら、{br}　気をつけた方がいいよ！」	"But if there's somebody you don't want finding out, you'd better be careful!"	15243.TXT	70	0E4A2E	59	0
@@ -4965,7 +4965,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 15412:30	dialogue	ワタル	「やったね！　ミランダ！」	"We did it, Miranda!"	15412.TXT	135	10D9FC	26	0
 15412:31	dialogue	ミランダ	「あ、ああ…」	"Y-Yeah..."	15412.TXT	137	10DA85	14	0
 15412:32	dialogue	ワタル	「どうしたの？　な、泣いてるの？」	"What's wrong? A-Are you crying?"	15412.TXT	138	10DACC	34	0
-15412:33	dialogue	ミランダ	「バ、バカ…そんなワケないだろう！{br}　…嬉しいんだよ…{br}　ただ、それだけだよ…」	"D-Dummy... As if I'd cry! ...I'm happy... That's all..."	15412.TXT	140	10DB54	78	0
+15412:33	dialogue	ミランダ	「バ、バカ…そんなワケないだろう！{br}　…嬉しいんだよ…{br}　ただ、それだけだよ…」	"Y-You idiot... As if I'd cry! ...I'm happy... That's all..."	15412.TXT	140	10DB54	78	0
 15412:34	dialogue	ワタル	「よかったね…ミランダ…」	"I'm so glad for you... Miranda..."	15412.TXT	141	10DBDB	26	0
 15420:0	dialogue	マーシュ	「ワタルさん…ミランダ姉さんのこと{br}　よろしくお願いしますね！」	"Wataru-san... Please take good care of my sister Miranda!"	15420.TXT	32	10E1F4	63	0
 15420:1	dialogue	ワタル	「うん、マーシュも病気に{br}　負けないよう、がんばって！」	"I will. And you hang in there, Marsh. Don't let your illness beat you!"	15420.TXT	33	10E26C	55	0
@@ -5138,7 +5138,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 15511:7	dialogue		（ザワザワザワ）	(Murmur, murmur)	15511.TXT	22	115C23	16	0
 15511:8	dialogue	ワタル	「どうしよう？　注目の的だ…」	"What do I do? Everybody's staring at us..."	15511.TXT	23	115C6C	30	0
 15511:9	choice		注意する	Say something	15511.TXT	26	115CC4	8	0
-15511:10	choice		注意しない	Don't say anything	15511.TXT	26	115CCF	10	0
+15511:10	choice		注意しない	Let it slide	15511.TXT	26	115CCF	10	0
 15511:11	dialogue	ワタル	「ラナイ、ダメだよ！{br}　ちゃんとナイフとフォークを{br}　使わないと」	"Ranai, you can't do that! You have to use your knife and fork properly."	15511.TXT	30	115D3C	64	0
 15511:12	dialogue	ラナイおめかし	「えっ？」	"What?"	15511.TXT	32	115DD5	10	0
 15511:13	dialogue	ラナイおめかし	「ごめんね、ワタル…{br}　ラナイのせいで笑われちゃったね」	"Sorry, Wataru... People laugh at Wataru because of Ranai..."	15511.TXT	38	115E96	55	0
@@ -5992,14 +5992,14 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 15641:15	dialogue	ワタル	「まあまあ…{br}　じゃあ、ごめんね二人とも…」	"Now, now... Well, sorry about this, you two..."	15641.TXT	36	13D8D1	43	0
 15641:16	dialogue	ミランダ	「ああ、気にするな…{br}　もうすぐ村の方に合流する」	"Yeah, don't worry about it... We'll join you at the village soon."	15641.TXT	38	13D962	49	0
 15641:17	dialogue	エリッサ	「お父様たちに{br}　よろしくお伝えください～」	"Please give your fathers our best regaaards."	15641.TXT	40	13D9F8	43	0
-15641:18	dialogue	ワタル	（あっ、そう言えば…　あの二人は{br}　両親を亡くしたり、離ればなれで{br}　生活したりしてるんだった…）	(Oh, right... Miranda lost her parents, and Elissa lives apart from hers...)	15641.TXT	43	13DA7F	96	0
+15641:18	dialogue	ワタル	（あっ、そう言えば…　あの二人は{br}　両親を亡くしたり、離ればなれで{br}　生活したりしてるんだった…）	(Oh, right... One lost her parents, and the other lives apart from hers...)	15641.TXT	43	13DA7F	96	0
 15641:19	dialogue	ワタル	（もしかしたら、僕たちの姿を{br}　見ているのがつらいのかも…{br}　知れないな…）	(Maybe it's painful for them... to see us like this...)	15641.TXT	44	13DB1A	74	0
 1580:0	dialogue	ルーリーメット	「ねえ、ワタルお兄ちゃん、{br}　この扉、妙に頑丈だみゅう！」	"Hey, Big Brother Wataru, this door's awful tough, myu!"	1580.TXT	5	13E09E	57	0
 1580:1	dialogue	ワタルメット	「何かで開けられそうだけど…」	"Looks like we could open it with something..."	1580.TXT	6	13E116	30	0
 1581:0	dialogue	ワタルメット	「う、うわあああ！{br}　やばい巨大イカの巣みたいだ！」	"Wh-Whoaaa! This is bad! I think it's a giant squid's nest!"	1581.TXT	2	13E84E	51	0
 1581:1	dialogue	ルーリーメット	「あ～っ！{br}　ねえ、あれ見て見て！」	"Aaah! Hey, look, look at that!"	1581.TXT	4	13E8DA	35	0
 1581:2	dialogue	ワタルメット	「へっ？」	"Huh?"	1581.TXT	5	13E93C	10	0
-1581:3	dialogue	ルーリーメット	「ほらっ、あの指先だみゅう！」	"There! On the tip of its finger, myu!"	1581.TXT	7	13E99F	30	0
+1581:3	dialogue	ルーリーメット	「ほらっ、あの指先だみゅう！」	"There! On that fingertip, myu!"	1581.TXT	7	13E99F	30	0
 1582:0	dialogue	ワタルメット	「あ、あれは！{br}　指輪だ！」	"Th-That's... a ring!"	1582.TXT	3	13F068	27	0
 1583:0	dialogue	ルーリーメット	「ねえ、もしかして！」	"Hey, could that be...!"	1583.TXT	3	13F868	22	0
 1583:1	dialogue	ワタルメット	「うん！　おそらくね！{br}　よおおしっ！」	"Yeah! I'd bet on it! Okaaay, here goes!"	1583.TXT	4	13F8BD	39	0
@@ -6290,7 +6290,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 16141:27	dialogue	ミランダパジャマ	「はあはあ…ち、近づくと、{br}　あ、危ないぞ！　こいつ急に{br}　あたしに襲いかかって来たんだ！」	"Huff, huff... S-Stay back, it's dangerous! He just suddenly came at me!"	16141.TXT	68	152F5B	90	0
 16141:28	dialogue	ルーリーパジャマ	「ふ～ん、なんだワタルお兄ちゃん{br}　そんなに飢えてるなら…」	"Hmmm, so Big Brother Wataru was playing monster..."	16141.TXT	70	153010	59	0
 16141:29	dialogue	ルーリーパジャマ	「ルーリーを襲ってくれれば{br}　いいのにみゅう！」	"He should've asked Ruly to play, too, myu!"	16141.TXT	72	1530AF	47	0
-16141:30	dialogue	マリナパジャマ	「バカなこと言わないの！{br}　それにしてもどうして、{br}　そんなことを…」	"Don't be silly! But still, why would he do a thing like that...?"	16141.TXT	74	153138	68	0
+16141:30	dialogue	マリナパジャマ	「バカなこと言わないの！{br}　それにしてもどうして、{br}　そんなことを…」	"Don't be silly! But still... what on earth happened between you two?"	16141.TXT	74	153138	68	0
 16141:31	dialogue	ミランダパジャマ	「あ、あたしを疑ってるのか？」	"Y-You suspect me?"	16141.TXT	76	1531E0	30	0
 16141:32	dialogue	ミランダパジャマ	「違うぞ！　あたしは、ただ手に入れ{br}　たサルベージ品の話をしていて…」	"You're wrong! I was just talking about the thing we salvaged..."	16141.TXT	78	153262	69	0
 16141:33	dialogue	ロシディパジャマ	「それだわ！」	"That's it!"	16141.TXT	80	153304	14	0
@@ -6661,7 +6661,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 2102:0	dialogue	ワタルメット無し	「ここはエリッサの出番だね…{br}　よろしく頼むよ！」	"This is where you come in, Elissa... I'm counting on you!"	2102.TXT	4	170069	49	0
 2102:1	dialogue	エリッサパイロット	「はい！」	"Yes!"	2102.TXT	6	170108	10	0
 2120:0	dialogue	ワタルメット	「ん？{br}　この流れは？」	"Hm? What's this current?"	2120.TXT	2	17084E	23	0
-2121:0	dialogue	エリッサパイロット	「ワタルさん、わかりますか？{br}　この流れ、{br}　おそらく川だと思いますぅ」	"Wataru-san, can you tell? I think this current is probably a riverrr."	2121.TXT	3	17106C	70	0
+2121:0	dialogue	エリッサパイロット	「ワタルさん、わかりますか？{br}　この流れ、{br}　おそらく川だと思いますぅ」	"Wataru-san, can you tell? I think this current is probably a riiiver."	2121.TXT	3	17106C	70	0
 2122:0	dialogue	ワタルメット	「川？」	"A river?"	2122.TXT	2	17184E	8	0
 2122:1	dialogue	エリッサパイロット	「はい、海流には潮の流れと{br}　川の流れがあるんです！」	"Yes! Some sea currents come from tides, others from rivers!"	2122.TXT	4	1718B3	53	0
 2123:0	dialogue	ワタルメット	「なるほど…」	"I see..."	2123.TXT	4	1720D8	14	0
@@ -6883,14 +6883,14 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 2390:28	dialogue	ワタル	「なにが書いてあったんですか？」	"What did it say?"	2390.TXT	65	182691	32	0
 2390:29	dialogue	ロシディ	「う～ん、これも今の段階では{br}　何とも言えないけど…」	"Hmm, I can't really say anything about this one yet, either..."	2390.TXT	68	182728	53	0
 2390:30	narration		『老人のもとを辞する時、彼は沖に浮かぶ{br}　この島を目を細めて眺め、付け加えた…』	'As I took my leave of the old man, he gazed with narrowed eyes at this island in the offing, and added...'	2390.TXT	69	18276B	79	0
-2390:31	narration		『永久の島は神の帽子…　神がそう命じられ{br}　た時、私はすぐにこの島を、神の冠として{br}　捧げなければならない、と…』	'The Isle of Eternity is God's Hat... When God so commands, I must at once offer it up as God's Crown...'	2390.TXT	70	1827C8	112	0
+2390:31	narration		『永久の島は神の帽子…　神がそう命じられ{br}　た時、私はすぐにこの島を、神の冠として{br}　捧げなければならない、と…』	'The Isle of Eternity is God's Hat... When God so commands, he said, I must at once offer up this island as God's Crown...'	2390.TXT	70	1827C8	112	0
 2390:32	narration		『そのような奇跡が我が身に降りかかるなら{br}　喜ばしい限りだが、これは何かの暗示なの{br}　だろうか…？』	'Should such a miracle befall me, I would only rejoice, but is this perhaps a hint of something...?'	2390.TXT	71	182846	98	0
 2390:33	dialogue	ワタル	「確かに、よくわかりませんね」	"You're right, it doesn't make much sense."	2390.TXT	73	1828ED	30	0
 2390:34	dialogue	ワタル	「とにかく、アルマに話を聞いて{br}　きます！」	"Anyway, I'll go and ask Alma about it!"	2390.TXT	74	182944	43	0
 2470:0	dialogue	アルマ店	「…………」	"......"	2470.TXT	8	1830BF	12	0
 2470:1	dialogue	ワタル	「あっ、アルマ！{br}　ちょっと、キミに聞きたいことが{br}　あるんだ！」	"Oh, Alma! There's something I want to ask you!"	2470.TXT	9	183104	64	0
 2470:2	dialogue	アルマ店	「アルマに…聞きたいこと…？」	"Something to ask... Alma...?"	2470.TXT	11	1831A5	30	0
-2470:3	dialogue	エリッサ	「あっ、ワタルさん…{br}　どうかしたんですかぁ？{br}　アルマが何か…？」	"Oh, Wataru-san... Is something wronnng? Did Alma do something...?"	2470.TXT	17	1832A6	66	0
+2470:3	dialogue	エリッサ	「あっ、ワタルさん…{br}　どうかしたんですかぁ？{br}　アルマが何か…？」	"Oh, Wataru-san... Is something wrooong? Did Alma do something...?"	2470.TXT	17	1832A6	66	0
 2470:4	dialogue	ワタル	「ちょうどいいや、{br}　エリッサも聞いてくれる？」	"Perfect timing. Will you listen too, Elissa?"	2470.TXT	18	183321	47	0
 2470:5	dialogue	ワタル	「ロシディ先生がね、ジーン博士の{br}　日記の一部を翻訳してくれたんだ{br}　けど…」	"See, Rosidy-sensei translated part of Dr. Gene's diary for us..."	2470.TXT	19	183389	76	0
 2470:6	dialogue	アルマ店	「ジーン博士の日記を…」	"Dr. Gene's diary..."	2470.TXT	21	18343F	24	0
@@ -8099,7 +8099,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 4072:34	dialogue	ロットワイラー	「ふむ、船を出すとするか…{br}　仲間の嬢ちゃんたちにもお披露目{br}　してやったらどうじゃ？」	"Hmm, let's get her out on the water... Why not show her off to those lasses of yers, too?"	4072.TXT	83	1E8E3A	86	0
 4072:35	dialogue	ワタル	「あっ、そうですね…{br}　さっそく呼んできます！」	"Oh, good idea... I'll go get them right away!"	4072.TXT	84	1E8EC9	47	0
 4072:36	dialogue	ルーリー	「わあ～、今度の船は{br}　大きいみゅう！」	"Waaah, this ship's really big, myu!"	4072.TXT	89	1E8F89	39	0
-4072:37	dialogue	ラナイ	「これからはみんなでサルベージに{br}　いけるんだね！」	"Now everybody go salvaging together!"	4072.TXT	95	1E9092	51	0
+4072:37	dialogue	ラナイ	「これからはみんなでサルベージに{br}　いけるんだね！」	"Now everybody can go salvaging together!"	4072.TXT	95	1E9092	51	0
 4072:38	dialogue	パナシェ	「ワタルさん、みなさん、{br}　おめでとうございます！」	"Wataru-san, everyone, congratulations!"	4072.TXT	103	1E91DE	51	0
 4072:39	dialogue	ロシディ	「すごいわね、七海くん！{br}　これだけの船を持っている人なんて{br}　そうそういないわよ？」	"This is amazing, Nanami-kun! There aren't many people who own a ship like this, you know?"	4072.TXT	106	1E9294	84	0
 4072:40	dialogue	マリナ	「先生、投資ですよ、投資！{br}　まだまだ借金は残ってるんだから…」	"It's an investment, Sensei, an investment! We've still got debts left..."	4072.TXT	108	1E934C	63	0
@@ -8407,7 +8407,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 4710:18	dialogue	ラナイ	「ねえ、ルーリー？{br}　本当に大丈夫？」	"Hey, Ruly? Is really okay?"	4710.TXT	58	20A370	37	0
 4710:19	dialogue	ルーリー	「うん！　確か、あれを使えば…」	"Yeah! If Ruly remembers right, we use that thing..."	4710.TXT	60	20A401	32	0
 4710:20	dialogue		（ガサゴソ）	(Rustle, rustle)	4710.TXT	63	20A46F	12	0
-4710:21	choice		イルカの石像	Dolphin Statue	4710.TXT	65	20A49D	12	0
+4710:21	choice		イルカの石像	Stone Dolphin	4710.TXT	65	20A49D	12	0
 4710:22	choice		ジーンの日記	Gene's Diary	4710.TXT	65	20A4AC	12	0
 4710:23	choice		ラナイのオカリナ	Ranai's Ocarina	4710.TXT	65	20A4BB	16	0
 4710:24	choice		不思議な薬	Mystic Medicine	4710.TXT	65	20A4CE	10	0
@@ -8416,7 +8416,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 4710:27	dialogue	ルーリー	「う～ん、ルーリー、{br}　これじゃないと思うみゅう…」	"Hmmm, Ruly doesn't think it's this one, myu..."	4710.TXT	83	20A755	51	0
 4710:28	dialogue	ルーリー	「そうそう、これこれみゅう！」	"Yeah, yeah, this is it, myu!"	4710.TXT	91	20A84D	30	0
 4711:0	dialogue	ラナイ	「ワタル、私が一緒に行って、{br}　あの子に説明するよ！」	"Wataru, Ranai come too! Ranai tell Sea Dragon-san!"	4711.TXT	6	20B095	53	0
-4712:0	choice		イルカの石像	Dolphin Statue	4712.TXT	3	20B82E	12	0
+4712:0	choice		イルカの石像	Stone Dolphin	4712.TXT	3	20B82E	12	0
 4712:1	choice		ジーンの日記	Gene's Diary	4712.TXT	3	20B83D	12	0
 4712:2	choice		ラナイのオカリナ	Ranai's Ocarina	4712.TXT	3	20B84C	16	0
 4712:3	choice		不思議な薬	Mystic Medicine	4712.TXT	3	20B85F	10	0
@@ -8424,7 +8424,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 4712:5	dialogue	ルーリー	「う～ん、ルーリー、{br}　これじゃないと思うみゅう…」	"Hmmm, Ruly doesn't think it's this one, myu..."	4712.TXT	14	20B9F8	51	0
 4712:6	dialogue	ルーリー	「う～ん、ルーリー、{br}　これじゃないと思うみゅう…」	"Hmmm, Ruly doesn't think it's this one, myu..."	4712.TXT	21	20BAE6	51	0
 4712:7	dialogue	ルーリー	「そうそう、これこれみゅう！」	"Yeah, yeah, this is it, myu!"	4712.TXT	29	20BBDE	30	0
-4713:0	choice		イルカの石像	Dolphin Statue	4713.TXT	6	20C051	12	0
+4713:0	choice		イルカの石像	Stone Dolphin	4713.TXT	6	20C051	12	0
 4713:1	choice		ジーンの日記	Gene's Diary	4713.TXT	6	20C060	12	0
 4713:2	choice		ラナイのオカリナ	Ranai's Ocarina	4713.TXT	6	20C06F	16	0
 4713:3	choice		不思議な薬	Mystic Medicine	4713.TXT	6	20C082	10	0
@@ -10607,7 +10607,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 6320:19	dialogue	ミランダおめかし	「なあ、ワタル…」	"Hey, Wataru..."	6320.TXT	48	29D251	18	0
 6320:20	dialogue	ワタル	「えっ？」	"Huh?"	6320.TXT	49	29D29C	10	0
 6320:21	dialogue	ミランダおめかし	「もう少し、{br}　そっちに行ってもいいか？」	"Mind if I come a little closer?"	6320.TXT	51	29D30B	41	0
-6320:22	dialogue	ワタル	「うん…もちろんだよ…」	"Yeah... Of course..."	6320.TXT	52	29D36D	24	0
+6320:22	dialogue	ワタル	「うん…もちろんだよ…」	"Yeah... I don't mind at all..."	6320.TXT	52	29D36D	24	0
 6320:23	dialogue	ミランダおめかし	「なんだか無性にぬくもりが欲しいん{br}　だ…　今までは、いつも一人で夕日{br}　を見ていたのに…」	"Don't know why, but I'm aching for some warmth... I always watched sunsets alone..."	6320.TXT	54	29D3EA	90	0
 6320:24	dialogue	ミランダおめかし	「おかしいよな…{br}　急に人恋しくなるなんてさ…」	"Funny, huh? Getting lonesome all of a sudden..."	6320.TXT	56	29D4A9	47	0
 6320:25	dialogue	ワタル	「ミランダ…」	"Miranda..."	6320.TXT	57	29D511	14	0
@@ -10971,7 +10971,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 6740:9	dialogue	アルマ	「…………」	"......"	6740.TXT	30	2B0E19	12	0
 6740:10	dialogue	エリッサパイロット	「あれっ？　アルマ…顔が…」	"Huh? Alma... Your faaace..."	6740.TXT	33	2B0EA5	28	0
 6740:11	dialogue	ルーリーメット	「さあ、ワタルお兄ちゃん！{br}　早く行こうよ～！」	"C'mon, Big Brother Wataru! Let's hurry up and go~!"	6740.TXT	35	2B0F30	47	0
-6740:12	dialogue	ラナイ	「神さまの家～！」	"House of the gods~!"	6740.TXT	37	2B0FCA	18	0
+6740:12	dialogue	ラナイ	「神さまの家～！」	"House of the God~!"	6740.TXT	37	2B0FCA	18	0
 6740:13	dialogue	ロシディメット無し	「そうね…{br}　操縦お願いね、七海くん！」	"Yes, let's... Take the helm, Nanami-kun!"	6740.TXT	41	2B106E	39	0
 6740:14	dialogue	ワタルメット無し	「はい、わかりました！」	"Yes, ma'am!"	6740.TXT	42	2B10D9	24	0
 6740:15	dialogue	エリッサパイロット	「…………」	"......"	6740.TXT	47	2B119D	12	0
@@ -11036,7 +11036,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 6756:1	dialogue	ロシディメット	「本当に…あったんだわ…！」	"It really... does exist...!"	6756.TXT	4	2BA0B7	28	0
 6756:2	dialogue	ミランダメット	「海底…ピラミッド…！」	"The Undersea... Pyramid...!"	6756.TXT	6	2BA12D	24	0
 6756:3	dialogue	ルーリーメット	「うわああ、大きいみゅう～！」	"Uwaaah, it's so big, myuuu!"	6756.TXT	8	2BA19D	30	0
-6756:4	dialogue	ラナイ	「すごい…{br}　ホントに、神さまの家だあ！」	"Wow... It really is house of the gods!"	6756.TXT	10	2BA20D	41	0
+6756:4	dialogue	ラナイ	「すごい…{br}　ホントに、神さまの家だあ！」	"Wow... It really is house of the God!"	6756.TXT	10	2BA20D	41	0
 6756:5	dialogue	エリッサパイロット	「こんなところに…{br}　ずっと、眠っていたんですね…」	"It's been sleeping here... all this tiiime..."	6756.TXT	12	2BA293	51	0
 6757:0	dialogue	マリナメット	「ワタルちゃん…　よかったね…{br}　ついに、ここまで来たんだよ…」	"Wataru-chan... I'm so happy for you... You finally made it here..."	6757.TXT	3	2BA863	63	0
 6757:1	dialogue	ワタルメット	「う、うん…」	"Y-Yeah..."	6757.TXT	4	2BA8E1	14	0
@@ -11142,7 +11142,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 6813:4	dialogue	ワタルメット無し	「これが、マハロ族の最後の{br}　財宝だったんだ…」	"So this was the last treasure of the Mahalo..."	6813.TXT	8	2C89E6	47	0
 6814:0	dialogue	ラナイ	「…えへへっ、最高の宝物だね…」	"...Eheheh, best treasure ever..."	6814.TXT	3	2C906A	32	0
 6814:1	dialogue	ワタルメット無し	「そうだね…」	"It sure is..."	6814.TXT	4	2C90D7	14	0
-6815:0	dialogue	ラナイ	「…ねえ、ワタル？　でもこの{br}　神さまの像はなんだろう？」	"...Hey, Wataru? But what these god statues for?"	6815.TXT	3	2C9860	57	0
+6815:0	dialogue	ラナイ	「…ねえ、ワタル？　でもこの{br}　神さまの像はなんだろう？」	"...Hey, Wataru? These statues of the God... What they for?"	6815.TXT	3	2C9860	57	0
 6816:0	dialogue	ラナイ	「…えっ？」	"...Huh?"	6816.TXT	3	2CA060	12	0
 6817:0	dialogue	ワタルメット無し	「ほら、この石像もこうやって見ると{br}　隣の物だよ…」	"Look, if you see it this way, these statues are 'beside' each other, too..."	6817.TXT	2	2CA853	51	0
 6818:0	dialogue	ラナイ	「うわあっ…ホントだあ～！」	"Uwaah... They really are~!"	6818.TXT	3	2CB061	28	0
@@ -11638,7 +11638,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 7100:44	narration		「ごめんね…やっぱり面と向かって言うのは{br}　恥ずかしいから…{br}　こうして、手紙に書いていくね…	"I'm sorry... I'm just too shy to say it to your face... So I'm writing it in this letter..."	7100.TXT	99	2F14E7	92	0
 7100:45	narration		「それから、迷ったんだけど、最後に思いきっ{br}　て私の本当に伝えたかった気持ちを、素直な{br}　思いを、そっと砂浜の上に残していくから…	"One last thing... I almost lost my nerve, but I'm going to write how I really feel about you there in the sand...	7100.TXT	102	2F156A	128	0
 7100:46	narration		「そう、何かの歌の歌詞みたいだけど、{br}　砂に書いたラヴレター…{br}　できれば、消えちゃう前に読んでね…	"I know, it sounds like the words to some song. A love letter written in the sand... If you can, read it before it washes away...	7100.TXT	105	2F1611	98	0
-7100:47	narration		「それじゃあ、元気でね…{br}　さようなら、ワタルちゃん…{br}　本当にありがとう…	"Well, take care of yourself... Goodbye, Wataru-chan... Thank you so much for everything...	7100.TXT	108	2F169A	74	0
+7100:47	narration		「それじゃあ、元気でね…{br}　さようなら、ワタルちゃん…{br}　本当にありがとう…	"Well, take care of yourself... Goodbye, Wataru-chan... Thank you so much for everything..."	7100.TXT	108	2F169A	74	0
 7100:48	narration		「…マリナ…」	"...Marina..."	7100.TXT	111	2F170A	14	0
 7100:49	dialogue	ワタル	「あっ…　これは…」	"Ah... This is..."	7100.TXT	116	2F178A	20	0
 7100:50	dialogue		「ワタルちゃん、大好き…」	"Wataru-chan, I love you..."	7100.TXT	119	2F17EC	26	0
@@ -12569,7 +12569,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 7161:72	dialogue	ワタル	「パ、パナシェ…」	"P-Panache..."	7161.TXT	166	314D3F	18	0
 7161:73	dialogue	パナシェ	「ワタルさん…」	"Wataru-san..."	7161.TXT	168	314DB8	16	0
 7161:74	dialogue	ワタル	「どうしたの？　そんな顔して…」	"What's wrong? Why the long face...?"	7161.TXT	169	314E01	32	0
-7161:75	dialogue	パナシェ	「ごめんなさい…　昨日、あんな{br}　約束をしたばかりなのに…{br}　もう破ってしまって…」	"I am sorry... We made that promise only yesterday, and I have already broken it..."	7161.TXT	171	314E88	82	0
+7161:75	dialogue	パナシェ	「ごめんなさい…　昨日、あんな{br}　約束をしたばかりなのに…{br}　もう破ってしまって…」	"I am sorry... Only yesterday I said it would be for one day, and I have already broken my word..."	7161.TXT	171	314E88	82	0
 7161:76	dialogue	パナシェ	「でも、どうしても、もう一度、{br}　もう一度だけワタルさんに{br}　会っておきたかったんです…」	"But I just had to see you once more, only once more, Wataru-san..."	7161.TXT	173	314F48	88	0
 7161:77	dialogue	パナシェ	「ワタルさんが日本に{br}　帰ってしまう前に…」	"Before you go back to Japan, Wataru-san..."	7161.TXT	175	315005	43	0
 7161:78	dialogue	パナシェ	「思い出になってしまう前に…」	"Before you become a memory..."	7161.TXT	177	31509C	30	0
@@ -12810,7 +12810,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 7305:1	dialogue	ロシディ	「ＢＥ　ＨＡＰＰＹ！」	"BE HAPPY!"	7305.TXT	8	320151	22	0
 7306:0	dialogue	パナシェ	「最後まで遊んでくれてありがとう{br}　ございました！　また、いつか{br}　お会いしましょうね！」	"Thank you very much for playing to the very end! I hope that we shall meet again someday!"	7306.TXT	6	32089F	88	0
 7306:1	dialogue	パナシェ	「ＢＥ　ＨＡＰＰＹ！」	"BE HAPPY!"	7306.TXT	8	32095D	22	0
-7307:0	dialogue	アルマ	「私はアルマ…{br}　最後まで遊んでくれてありがとう…{br}　また、いつか会えたら嬉しい…」	"I am Alma... Thank you for playing to the end... If we meet again someday, I will be glad..."	7307.TXT	6	32109C	82	0
+7307:0	dialogue	アルマ	「私はアルマ…{br}　最後まで遊んでくれてありがとう…{br}　また、いつか会えたら嬉しい…」	"This is Alma... Thank you for playing to the end... Alma would be glad to meet you again someday..."	7307.TXT	6	32109C	82	0
 7307:1	dialogue	アルマ	「ＢＥ　ＨＡＰＰＹ！！」	"BE HAPPY!!"	7307.TXT	8	321151	24	0
 7400:0	dialogue	ラナイ	「うわああ、大きな建物～」	"Wowww, big building~"	7400.TXT	6	32189E	26	0
 7400:1	dialogue	エリッサ	「本当ですぅ～{br}　見上げてるだけで立ちくらみ{br}　しちゃいそう…」	"It really iiis~ I could get dizzy just from looking up at it..."	7400.TXT	8	32190B	62	0
@@ -12851,7 +12851,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 7420:5	dialogue	ロシディ	「でも、何が待っているかわからない{br}　わ…　みんな気を引き締めていきま{br}　しょう！」	"Still, we don't know what's waiting for us... Let's all stay on our toes!"	7420.TXT	19	32336B	82	0
 7420:6	dialogue	ワタル	「はいっ！」	"Right!"	7420.TXT	27	323487	12	0
 7420:7	dialogue	ルーリー	「わ～い、楽しみだみゅう！」	"Yaaay, Ruly can't wait, myu!"	7420.TXT	31	323516	28	0
-7420:8	dialogue	ラナイ	「お爺ちゃんがね、怖い顔で{br}『くれぐれも神さまに失礼のない{br}　ように！』って言ってたけど…」	"Grandpa make scary face, say 'Take great care not to be rude to the gods!' But..."	7420.TXT	35	3235B4	90	0
+7420:8	dialogue	ラナイ	「お爺ちゃんがね、怖い顔で{br}『くれぐれも神さまに失礼のない{br}　ように！』って言ってたけど…」	"Grandpa make scary face, say 'Take great care not to be rude to the God!' But..."	7420.TXT	35	3235B4	90	0
 7420:9	dialogue	ラナイ	「ホントはうらやましいんだよ、{br}　絶対！」	"Really, Grandpa jealous! For sure!"	7420.TXT	37	323672	41	0
 7420:10	dialogue	マリナ	「あははっ、それはあるかもね！」	"Ahaha, yeah, that could be it!"	7420.TXT	41	323717	32	0
 7420:11	dialogue	エリッサ	「あははははははっ！」	"Ahahahahaha!"	7420.TXT	50	323813	22	0
@@ -13461,7 +13461,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 7615:7	dialogue	ワタル	「すいません、ちょっと頭を冷やして{br}　から、考え直します…」	"I'm sorry, let me clear my head a bit and think it over again..."	7615.TXT	28	343BBE	59	0
 7615:8	dialogue	ロシディ	「そうね…わかったわ…」	"Yes... All right..."	7615.TXT	31	343C7A	24	0
 7615:9	dialogue	ロシディ	「ウフフッ、頼りにしてるわよ、{br}　七海くん！」	"Hehe, I'm counting on you, Nanami-kun!"	7615.TXT	37	343D65	45	0
-7616:0	narration		「マハロ文字」「門→誰が通る」{br}「ロシディ」「導く」	"Mahalo Script" "Gate -> Who Passes?" "Rosidy" "Lead"	7616.TXT	9	344074	51	0
+7616:0	narration		「マハロ文字」「門→誰が通る」{br}「ロシディ」「導く」	"Mahalo Script" "Dolphin" "Rosidy" "Lead"	7616.TXT	9	344074	51	0
 7616:1	dialogue	ワタル	「この組み合わせで考えると…{br}　どうでしょう？」	"What do you think of this combination...?"	7616.TXT	12	344100	47	0
 7616:2	dialogue	ロシディ	「う～ん…　でもこれだと、{br}　なんだかよくわからないわね…」	"Hmm... But like this, I can't really make sense of it..."	7616.TXT	14	344194	59	0
 7616:3	dialogue	ワタル	「そ、そうですか…{br}　そうですよね…」	"O-Oh... No, I guess not..."	7616.TXT	15	34420A	37	0
@@ -13811,7 +13811,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 9013:18	dialogue	ワタル	（？）	(?)	9013.TXT	58	362AB3	6	0
 9013:19	dialogue	ルーリー	「ワタルお兄ちゃん…{br}　この間はゴメンね？{br}　心配かけて…」	"Big Brother Wataru... Ruly's sorry she made you worry the other day..."	9013.TXT	64	362B48	58	0
 9013:20	dialogue	ルーリー	「でもルーリー、今までより{br}　もっともっとワタルお兄ちゃんが{br}　好きになっちゃったあ！」	"But now Ruly loves Big Brother Wataru way, way more than before!"	9013.TXT	66	362BDE	86	0
-9013:21	dialogue	ルーリー	「や～ん、困ったみゅう～！」	"Eeee, what's Ruly gonna do, myu~!?"	9013.TXT	68	362C90	28	0
+9013:21	dialogue	ルーリー	「や～ん、困ったみゅう～！」	"Eeee, what's Ruly gonna do, myuuu!?"	9013.TXT	68	362C90	28	0
 9013:22	dialogue	ワタル	「あ、ありがとう…」{br}（困ってなさそうだなあ…）	"Th-Thank you..." (She doesn't look too troubled about it...)	9013.TXT	69	362CE8	47	0
 9013:23	dialogue	ルーリー	「えへへっ、ワタルお兄ちゃん…{br}　待っててね～！」	"Eheheh, Big Brother Wataru... Wait for Ruly, okay~!?"	9013.TXT	71	362D6A	49	0
 9013:24	dialogue	ルーリー	「早くサルベージに行こうよ～、{br}　ワタルお兄ちゃん！」	"Let's hurry up and go salvaging~, Big Brother Wataru!"	9013.TXT	76	362E17	53	0
@@ -13851,7 +13851,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 9014:27	dialogue	ワタル	「な、なに言ってるの、もう…」	"Wh-What are you talking about? Honestly..."	9014.TXT	74	364710	30	0
 9020:0	dialogue	ラナイ	「ワタル…ごめんね、{br}　ヘンな事に巻き込んじゃって…」	"Wataru... Sorry. Ranai drag you into strange business..."	9020.TXT	9	3648DF	53	0
 9020:1	dialogue	ラナイ	「ワタル！　早くお宝を捜して、{br}　ミランダの弟を助けなくちゃ！」	"Wataru! We must find treasure fast, save Miranda's brother!"	9020.TXT	50	364C15	63	0
-9020:2	dialogue	ラナイ	「神さまの家…{br}　どんなお家なんだろうね？」	"House of the gods... What kind of house, you think?"	9020.TXT	85	364F07	43	0
+9020:2	dialogue	ラナイ	「神さまの家…{br}　どんなお家なんだろうね？」	"House of the God... What kind of house, you think?"	9020.TXT	85	364F07	43	0
 9020:3	dialogue	ラナイ	「ワタル、{br}　早く神さまの島に行こうよ～」	"Wataru, let's go to Island of the God soon~"	9020.TXT	97	365040	41	0
 9020:4	dialogue	ラナイ	「ほらっ、ワタル急いで！{br}　早くしないと一生後悔しちゃうよ！」	"Come on, Wataru, hurry! Too late and you'll regret it forever!"	9020.TXT	109	365177	61	0
 9020:5	dialogue	ラナイ	「あ、ワタル！　元気？」	"Ah, Wataru! You good?"	9020.TXT	114	365230	24	0
@@ -13861,14 +13861,14 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 9020:9	dialogue	ワタル	「ちょっと待っててね、{br}　まだいろいろ準備があるから…」	"Hold on just a bit, I've still got a lot to get ready..."	9020.TXT	123	3653EC	55	0
 9020:10	dialogue	ラナイ	「あっ、ワタル…どうしたの？{br}　ラナイに会いに来てくれたの？」	"Ah, Wataru... What's up? You come to see Ranai?"	9020.TXT	128	36549E	61	0
 9020:11	dialogue	ラナイ	「えへへっ、{br}　ラナイとってもうれしいな！」	"Eheheh, Ranai very happy!"	9020.TXT	130	365536	43	0
-9021:0	dialogue	ラナイ	「ワタル、聞いたよ…{br}　神さまの家の場所、わかったって…」	"Wataru, Ranai heard... You found where house of the gods is..."	9021.TXT	7	3658A8	57	0
+9021:0	dialogue	ラナイ	「ワタル、聞いたよ…{br}　神さまの家の場所、わかったって…」	"Wataru, Ranai heard... You found where house of the God is..."	9021.TXT	7	3658A8	57	0
 9021:1	dialogue	ラナイ	「もちろん…行くんだよね？」	"You going there... of course, yes?"	9021.TXT	9	365945	28	0
 9021:2	dialogue	ワタル	「うん…なんていうか、{br}　僕たち海洋考古学を学ぶ者の{br}　夢でもあるし…」	"Yeah... How do I put it? It's a dream for those of us who study marine archaeology..."	9021.TXT	10	36599A	70	0
 9021:3	dialogue	ワタル	「でも、ラナイはやっぱり反対かな？{br}　マハロ族の聖地みたいな場所だもん{br}　ね…」	"But are you against it after all, Ranai? It's like a holy place for the Mahalo, so..."	9021.TXT	11	365A1B	78	0
 9021:4	dialogue	ラナイ	「えっ、反対なんかしないよ！{br}　そんな意味で言ったんじゃないの！」	"What? Ranai not against it! Not what Ranai meant!"	9021.TXT	13	365ACF	65	0
 9021:5	dialogue	ラナイ	「だってワタルはお爺ちゃんにも{br}　認められたマハロの勇者だもん！」	"Because Wataru is hero of Mahalo! Even Grandpa say so!"	9021.TXT	16	365B80	65	0
-9021:6	dialogue	ラナイ	「神さまもきっと、ワタルを{br}　受け入れてくれると思うよ！」	"Ranai think the gods will welcome Wataru too, for sure!"	9021.TXT	18	365C25	57	0
-9021:7	dialogue	ラナイ	「ただ…神さまはきっと、{br}　試練を用意してる…{br}　それが心配なだけ…」	"Only... The gods must have trial ready... That is all Ranai worry about..."	9021.TXT	21	365CD0	68	0
+9021:6	dialogue	ラナイ	「神さまもきっと、ワタルを{br}　受け入れてくれると思うよ！」	"Ranai think the God will welcome Wataru too, for sure!"	9021.TXT	18	365C25	57	0
+9021:7	dialogue	ラナイ	「ただ…神さまはきっと、{br}　試練を用意してる…{br}　それが心配なだけ…」	"Only... The God must have trial ready... That is all Ranai worry about..."	9021.TXT	21	365CD0	68	0
 9021:8	dialogue	ラナイ	「ワタルに何かあったら…{br}　ラナイ、悲しいから…」	"If something happen to Wataru... Ranai be sad..."	9021.TXT	23	365D83	49	0
 9021:9	dialogue	ワタル	「ラナイ…{br}　大丈夫だよ、十分気をつけるし…{br}　それに…」	"Ranai... It'll be all right. I'll be really careful... And besides..."	9021.TXT	24	365DED	56	0
 9021:10	choice		ラナイがいるから…	I've got you, Ranai...	9021.TXT	26	365E6F	18	0
@@ -13923,7 +13923,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 9023:22	dialogue	ラナイ	「ダメだよ！　行かせちゃ！」	"No! Don't let her go!"	9023.TXT	60	36834B	28	0
 9023:23	dialogue	ワタル	「えっ？」	"Huh?"	9023.TXT	61	3683A0	10	0
 9023:24	dialogue	ラナイ	「マリナの気持ち、{br}　ワタルにはわからないの？」	"Wataru can't tell how Marina feels?"	9023.TXT	63	3683FC	47	0
-9023:25	dialogue	ラナイ	「止めて欲しいんだよ！　絶対！{br}　ワタルに…」	"She want to be stopped! For sure! By Wataru..."	9023.TXT	65	36847F	45	0
+9023:25	dialogue	ラナイ	「止めて欲しいんだよ！　絶対！{br}　ワタルに…」	"She wants you to stop her! For sure! You, Wataru..."	9023.TXT	65	36847F	45	0
 9023:26	dialogue	ラナイ	「ラナイにはわかるよ！{br}　これでも女の子だもん！」	"Ranai understand! Ranai is a girl too, you know!"	9023.TXT	67	3684FE	49	0
 9023:27	dialogue	ワタル	「ラナイ…」	"Ranai..."	9023.TXT	68	368568	12	0
 9023:28	dialogue	ラナイ	「ほらっ、ワタル急いで！{br}　早くしないと一生後悔しちゃうよ！」	"Come on, Wataru, hurry! Too late and you'll regret it forever!"	9023.TXT	70	3685C6	61	0
@@ -13989,7 +13989,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 9033:24	dialogue	エリッサ	「ワタルさん…　この間は、本当に{br}　ご迷惑をおかけしました…」	"Wataru-san... I'm really sorry for all the trouble I caused you the other day..."	9033.TXT	81	36C60C	61	0
 9033:25	dialogue	エリッサ	「今、ラナイさんに泳ぎを{br}　教わってるところです…{br}　私、がんばりますぅ！」	"Right now, Ranai-san is teaching me how to swim... I'll do my veeery best!"	9033.TXT	83	36C69C	74	0
 9033:26	dialogue	ワタル	「気にしなくてもいいと思うけど、{br}　エリッサがそういうなら…{br}　がんばってね！」	"I don't think you need to worry about it, but if that's what you want, Elissa... Good luck!"	9033.TXT	84	36C71F	78	0
-9033:27	dialogue	エリッサ	「は、はいっ！」	"Y-Yes, I will!"	9033.TXT	86	36C7BF	16	0
+9033:27	dialogue	エリッサ	「は、はいっ！」	"Y-Yes! I'll do my best!"	9033.TXT	86	36C7BF	16	0
 9033:28	dialogue	エリッサ	「ワタルさん、しっかりしてくださ{br}　い～　急がないと、このままじゃ{br}　お化けに…」	"Wataru-san, please snap out of iiit~ If we don't hurry, at this rate the ghost will..."	9033.TXT	92	36C86C	80	0
 9033:29	dialogue	ワタル	「ははは…平気平気…」	"Hahaha... I'm fine, I'm fine..."	9033.TXT	93	36C8FA	22	0
 9033:30	dialogue	エリッサ	「もぉ、ワタルさん～！」	"Geeez, Wataru-san~!"	9033.TXT	95	36C965	24	0
@@ -14642,7 +14642,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 9203:14	dialogue	ロットワイラー	「そうか…まあ、そういうことなら{br}　別にかまわんさ」	"That so... Well, if that's how it is, I don't mind."	9203.TXT	35	38C6C7	51	0
 9204:0	dialogue	ロットワイラー	「…ん？　ちょっと待て」	"...Hm? Hold on a minute."	9204.TXT	5	38C888	24	0
 9204:1	dialogue	ロットワイラー	「お前、かなりの大金を持っとるな…{br}　それだけあれば、探知機を改造でき{br}　るぞ」	"That's a real pile o' money ya got there... With that much, I could upgrade your Radar."	9204.TXT	8	38C909	78	0
-9204:2	dialogue		『探知機　カスタマイズ』{br}　部品費用…１０００００Ｆ＄{br}　機能…高性能水中無線	'Radar Customization'{br}Cost of parts: 100,000 F${br}Function: Advanced Radio	9204.TXT	9	38C981	76	0
+9204:2	dialogue		『探知機　カスタマイズ』{br}　部品費用…１０００００Ｆ＄{br}　機能…高性能水中無線	'Radar Customization'{br}Cost of parts: 100,000 F${br}Function: Advanced Underwater Radio	9204.TXT	9	38C981	76	0
 9204:3	dialogue	ロットワイラー	「まあ、こんな感じになるな」	"Well, it'd turn out somethin' like this."	9204.TXT	10	38CA22	28	0
 9204:4	dialogue	ワタル	「へえ、そうなんですか！」	"Oh, really!"	9204.TXT	11	38CA77	26	0
 9204:5	dialogue	ロットワイラー	「どうだ、改造せんか？」	"Well? Want me to upgrade it?"	9204.TXT	12	38CAE6	24	0

@@ -230,6 +230,20 @@ Prose rulings (not checked by the tool):
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
 | アルマイト合金 | Alumite Alloy | | | |
+| アラマンドラ金貨 | Alamandra Gold Coin | | full item name, D12 | Alamandra Coin |
+| 皇龍碗 | Imperial Dragon Bowl | | full item name, D12 | Royal Dragon Bowl |
+| イルカの石像 | Stone Dolphin | | イルカの像 (item:110) is "Dolphin Figure" | Dolphin Statue |
+| 沈黙の都市　初稿 | Silent City Draft 1 | | full item name, D12 | |
+| 重い石膏板 | Heavy Plaster Slab | | full item name, D12 | |
+| 中世の名画 | Medieval Masterwork | | full item name, D12 | Medieval Painting |
+| 永久の万華鏡 | Eternal Kaleidoscope | | full item name, D12 | |
+| 空き家のドアノブ | Empty House Doorknob | | full item name, D12 | Empty House Knob |
+| 不発弾 | Unexploded Bomb | | full item name, D12 | |
+| 高性能水中無線 | Advanced Underwater Radio | | D12 | Advanced Radio |
+| チャスナガザミ | Brown Sand Swimming Crab | | D12 | Sandy Swimming Crab |
+| スベスベミドリヤドカリ | Smooth Green Hermit Crab | | | |
+| 巨大ミドリマダラエビ | Giant Green-Spotted Shrimp | | D12 | |
+| ミナミベニウニ | Southern Crimson Urchin | | ベニウニ Crimson Urchin | |
 | シャコガイの森 | Giant Clam Forest | | also the map sign シャコ貝の森 | |
 | 大シャコガイ / オオシャコガイ | Giant Clam | | | |
 | ベイト湾大決戦 | Battle of Bait Bay | | | |
@@ -271,6 +285,8 @@ Prose rulings (not checked by the tool):
 Prose rulings:
 - Ruly's other animals follow her own pattern: "Mister Sea Dragon" (13011:23), "Mister Dolphin", "Mister Turtle". Ranai says "Sea Dragon-san".
 - イカさん: "Mister Squid" from Ruly, "Squid-san" from Ranai.
+- Blank English on purpose, never drawn by the game (`docs/re/english.md`): the party labels exe:800AFF64 to exe:800AFFD4, creature habitats, number records.
+- The God of the island and the pyramid is one: 神さま from Ranai there is "the God", never "the gods".
 - Riddle: 神さまの島 is always "Island of the God", 神さまの家 "house of the God" (Ranai drops "the").
 - そうですね / そうなの? / はい are answered to the line before them ("It really is", "Oh, you are?", "Yes, ma'am"), never one stock English. Women get "ma'am".
 - A line of only …… ！ ？ is written out in English dots or marks, three dots for every two ….
