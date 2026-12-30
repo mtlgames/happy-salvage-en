@@ -14,7 +14,7 @@ Two discs: `happy` (the game, SLPS-02821) and `otakara` (Otakara Disc, SLPS-0282
 - Coverage: `python -X utf8 tools/skill.py textcover.py work/qa/tour work/qa/strings.tsv --waive docs/text_unshown.tsv` and `python -X utf8 tools/gfxcover.py`  (every string and redrawn picture was on screen)
 - Verdicts: `qa_gate.py init` and `todo` on `work/qa/tour`, then `vqa.py codex CHUNK.. --verdicts work/qa/verdicts --jp work/qa/tour_jp`
 - Saves:    `python -X utf8 tools/debug/save.py edit work/saves/base.mcd DST.mcd --money 9999999 --all-items 99 --all-encyclopedia`
-- Release:  `python -X utf8 tools/release.py --version X.Y` (written in phase 9; patch + verify; never publish without the user)
+- Release:  `python -X utf8 tools/release.py --version X.Y` (patch + verify; never publish without the user)
 - Clean:    `python -X utf8 tools/skill.py clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 - Clone setup: `git config core.hooksPath tools/hooks`
 

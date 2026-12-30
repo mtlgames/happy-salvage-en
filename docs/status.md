@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release. Phase 8 (QA in the emulator) passed 2026-12-30: `qa_gate.py check work/qa/manifest.tsv work/qa/verdicts` exits 0.
+- **Phase:** 9. Release — PASSED 2026-12-30 (`python -X utf8 tools/release.py --version 1.0 --force` exits 0; release zip built and verified, ready for owner review/publish).
 - **Done:**
   - Phase 0: repo wired; emulator, BIOS and disc tools fetched; `emu.py --selfcheck` and cold-boot smoke pass on both discs.
   - Phase 1: full recon of both discs documented in `docs/re/` (`README.md`, `happy-overview.md`, `happy-text.md`, `otakara.md`, `graphics.md`).
@@ -24,9 +24,16 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Phase 8: `tools/tour.py` plays every event line and menu of both discs (237 scenes, `--jp` for the originals). `textcover.py`: 15,147 of 15,193 strings seen, 46 waived with reasons (`docs/text_unshown.tsv`). `tools/gfxcover.py`: 300 of 311 pictures seen, 11 ruled (`docs/gfx_unshown.tsv`). Codex passed all 1,369 sheets against the originals.
   - Phase 8 movies: both Otakara movies are tour scenes; the staff roll is played by `tools/debug/staffroll.lua` (cards 2 to 10 seen in game, the rest only as drawn previews). Fixed: broken letters in fades, ghosts on the end cards.
   - Phase 8 boxes: the centred name plates pass `inkbox.py`; choice lists start beside their cursor as in the original, so it does not apply to them.
-- **Next (phase 9):**
-  - Write `tools/release.py` from the skill's `assets/release.py`; README, 4 page screenshots, `docs/polish.md`.
-  - `qa_gate.py init` tags only sheets newer than `build/happy_en.bin`, and every build (also the commit hook) rewrites that file. Before an init, set its time back when its SHA-1 has not changed; else run the tour again (about an hour).
+  - Phase 9 (2026-12-30):
+    - Regenerated all 26 `happy` savestates + 2 save cases on the final English build (`28/28 ok`).
+    - Ran 5 agent playtest sessions (`docs/playtester-brief.md`, 196 turns total across Disc 1 cold boot/Options/Extras/Prologue/Halquin Town/Airfield reunion, Disc 2 Otakara Disc all 3 game sections + Voice Player + Breakout + commercial, Thomas's shop Buy/Sell, Treasure & Sea Life encyclopedias + Memory Card save/overwrite, Underwater salvage dive/Tool Ring/Salvage Results, Library choices, Continue with `test_rich.mcd`/Status pages, Marina's ending & ending FMV). All findings settled in `docs/bugs.md` (0 translation bugs; 1 load-save finding reproduced identically on the original Japanese disc in `work/qa/repro_pt5_jp/final.png`).
+    - Committed 4 full-frame English page screenshots in `docs/screenshots/` (`01-title.png`, `02-dialogue.png`, `03-play.png`, `04-menu.png`).
+    - Completed `README.md` (translation status table, Redump base hashes, playing notes, credits) and zip `docs/release/README.txt`.
+    - Added `tools/release.py` (from `assets/release.py`) and release checks in `tools/audit.py` (`--jp-left`, `--debug-off`, `--otakara-track1`).
+    - `python -X utf8 tools/release.py --version 1.0` exited 0 (42 tests, fresh build, smoke on both discs, `jp_left`, `qa_gate` 1369 tour + 20 story sheets, `qa_gate scope` 0 scenes, `page_shots`, `textcover` 15,147/15,193 + 46 waived, `gfxcover` 300/311 + 11 ruled, `boxes` 0 problems, `polish` & `bugs` all ticked, `readme`, `debug_off`, `otakara_en_track1.bin` verified against Track 2, xdelta3 patches built, re-applied to clean originals and compared byte-for-byte, `patchaudit.py` clean).
+    - Output: `release/Happy_Salvage_EN_v1.0.zip` (19,146,153 B, SHA-1 `683fa4c451c6ce576c5c93c6a533fb9f6683a16d`), containing `Happy_Salvage_EN_v1.0_Disc1.xdelta` (5,083,048 B, SHA-1 `5af204e1d6cf0fe184657aad9439cebd8f1a1ba4`, carries 15.2 MB), `Happy_Salvage_EN_v1.0_Disc2.xdelta` (14,057,601 B, SHA-1 `805f851a73e03064e7b8b664a6bdb23e0c762e8b`, carries 15.5 MB), and `README.txt`.
+- **Next:**
+  - Release v1.0 is built and verified locally in `release/Happy_Salvage_EN_v1.0.zip` (playable images remain in `build/`). Owner decides when to publish (`gh release create`) and whether to free disk space afterward (`python -X utf8 tools/skill.py clean.py --yes`).
 - **Open bugs:** none.
 - **Waiting on the user (not blocking):**
   - Keyboard input in the emulator window (`tools/pcsx/`) is not tested: it needs window focus. `--selfcheck` proves pad input only.
