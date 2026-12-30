@@ -477,3 +477,58 @@ def left_japanese(built, programs, event):
     bad += [f"{k[0]} {k[1]}: unreviewed Japanese {found[k]}" for k in found if k not in kept]
     bad += [f"docs/jp_kept.tsv: {d} {where} is gone or changed" for d, where, _, _ in sorted(kept - found.keys())]
     return bad
+
+
+def _read_built_programs():
+    """Read (happy_exe, happy_event, happy_font, otakara_exe) directly from build/*_en.bin."""
+    with (ROOT / "build/happy_en.bin").open("rb") as f:
+        files, read = iso_files(f)
+        happy = tuple(read(*files[n]) for n in (extract.EXE, extract.EVENT, markers.FONT))
+    with (ROOT / "build/otakara_en.bin").open("rb") as f:
+        files, read = iso_files(f)
+        otakara_exe = read(*files["SLPS_028.22"])
+    return happy, otakara_exe
+
+
+def main(argv=None):
+    args = argv if argv is not None else sys.argv[1:]
+    if args == ["--jp-left"]:
+        orig = tuple((ROOT / "work/happy/tree" / n).read_bytes() for n in (extract.EXE, extract.EVENT, markers.FONT))
+        happy, otakara_exe = _read_built_programs()
+        bad, built = program(orig, happy)
+        bad += left_japanese(built, {"happy": happy[0], "otakara": otakara_exe}, happy[1])
+        print("\n".join(bad[:60]) or "jp_left OK: 0 unreviewed Japanese runs on both built discs")
+        return 1 if bad else 0
+    if args == ["--debug-off"]:
+        orig = tuple((ROOT / "work/happy/tree" / n).read_bytes() for n in (extract.EXE, extract.EVENT, markers.FONT))
+        orig_otakara = (ROOT / "work/otakara/tree/SLPS_028.22").read_bytes()
+        happy, otakara_exe = _read_built_programs()
+        bad, _ = program(orig, happy)
+        if b"[10:0]" in happy[1]:
+            bad.append("EVENT.OUT contains marker build strings")
+        if otakara_exe != orig_otakara:
+            bad.append("otakara SLPS_028.22 differs from original (unexpected code patch)")
+        print("\n".join(bad[:60]) or "debug_off OK: release code only, no debug tool or markers compiled in")
+        return 1 if bad else 0
+    if args == ["--otakara-track1"]:
+        built_bin = ROOT / "build/otakara_en.bin"
+        t1_orig = ROOT / "rom/Happy Salvage - Otakara Disc (Japan) (Track 1).bin"
+        t2_orig = ROOT / "rom/Happy Salvage - Otakara Disc (Japan) (Track 2).bin"
+        t1_size = t1_orig.stat().st_size
+        t2_bytes = t2_orig.read_bytes()
+        if built_bin.stat().st_size != t1_size + len(t2_bytes):
+            sys.exit(f"otakara_en.bin size {built_bin.stat().st_size} != Track 1 ({t1_size}) + Track 2 ({len(t2_bytes)})")
+        with built_bin.open("rb") as f:
+            t1_data = f.read(t1_size)
+            t2_data = f.read()
+        if t2_data != t2_bytes:
+            sys.exit("otakara_en.bin Track 2 audio differs from original Track 2")
+        out = ROOT / "build/otakara_en_track1.bin"
+        out.write_bytes(t1_data)
+        print(f"wrote {out.relative_to(ROOT).as_posix()} ({len(t1_data):,} bytes, Track 2 verified identical)")
+        return 0
+    sys.exit("usage: python -X utf8 tools/audit.py --jp-left | --debug-off | --otakara-track1")
+
+
+if __name__ == "__main__":
+    sys.exit(main())
