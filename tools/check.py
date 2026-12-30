@@ -1,8 +1,4 @@
-"""One-command check, run by the pre-commit hook: every test. Exit code gates the commit."""
-import subprocess
-import sys
-from pathlib import Path
+"""One-command check, run by the pre-commit hook: the same run as phase 7 (tools/check_insert.py). Needs rom/."""
+import check_insert
 
-ROOT = Path(__file__).resolve().parents[1]
-sys.exit(subprocess.run([sys.executable, "-X", "utf8", "-m", "unittest", "discover", "-s", "tests"],
-                        cwd=ROOT).returncode)
+check_insert.main()

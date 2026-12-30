@@ -1,10 +1,29 @@
 # English engine and marker measurements
 
+## Final layout (the normal build)
+
+`python -X utf8 tools/build.py` makes the English discs (`tools/insert.py`).
+The sections below describe the marker build and the measurements taken on it;
+their sizes are marker-only where they differ from this list.
+
+* `T/KANJI.OUT` is 81,920 bytes: the original glyphs, the English font at
+  +0x11E00, and 128 item-name rows of 32 bytes at +0x13000.
+* Item names advance 114 px (marker build: 96) and come from that table
+  (`tools/english_full.asm`), not the 18-byte record field. That file also
+  widens the windows that show a full item or tool name.
+* Strings that outgrew their slots sit behind the glyph code, ending before
+  0x8002C4D8; `insert.REFS` lists how the game reaches each.
+* All three movies are subtitled, `HAPPY2` included: xdelta carry 15.0 MB
+  (happy) and 15.4 MB (Otakara) against the 16 MB limit, verified with
+  `patchaudit.py` in the phase 7 review.
+* `tools/audit.py` checks the built EXE, events, font and graphics;
+  `docs/jp_kept.tsv` explains the Japanese left in the programs.
+
 Run `python -X utf8 tools/check_markers.py` from the repository root. It builds
 `build/happy_en.cue`, walks the image, runs the PCSX-Redux interpreter from
 cold boot, checks the marker strings and pixel budgets, then runs the skill's
 `boxes.py`. For the disc alone use `python -X utf8 tools/build.py happy --markers`.
-The ordinary build and `build.repack` still produce pristine images.
+`build.repack` still produces pristine images.
 
 ## Disc and renderer
 

@@ -1,5 +1,6 @@
 """Pixel budgets for the game renderer. IDs are stable even if EVENT sectors move."""
 import re
+from functools import cache
 from itertools import product
 
 import extract
@@ -78,7 +79,50 @@ def limits():
     return result
 
 
-def expand(e, text):
+# Arguments that are inserted names, not digit cells: {format: {argument: what fills it}}. A part is a box of script rows
+# (the widest one as the build stores it) or one more format's id, expanded the same way.
+NAMED = {
+    0x1574: {0: ("item",)}, 0x159c: {0: ("item",)}, 0x1d94: {0: ("item",)},
+    0x18c8: {1: ("item", "creature")},
+    0x801c: {0: ("item",)}, 0x8030: {0: ("item",)}, 0x8038: {0: ("exe:80018030",)},
+    0x82a4: {0: ("exe:80018294",)}, 0x82b8: {0: ("exe:80018294", "item")},
+}
+
+
+@cache
+def script():
+    """id -> (box, English) of script/*.tsv."""
+    out = {}
+    for name in ("events.tsv", "exe.tsv"):
+        lines = (extract.ROOT / "script" / name).read_text(encoding="utf8").splitlines()
+        head = lines[0].split("\t")
+        for line in lines[1:]:
+            row = dict(zip(head, line.split("\t")))
+            out[row["id"]] = row["box"], row["en"]
+    return out
+
+
+@cache
+def widest(part):
+    if part.startswith("exe:"):
+        text = plain(script()[part][1])
+        names = NAMED.get(int(part[4:], 16) & 65535, {})
+        return text % tuple(widest_of(p) for p in names.values()) if "%s" in text else text
+    texts = (plain(en) for box, en in script().values() if box == part and en)
+    if part in FIXED:
+        texts = (pad(text, FIXED[part], 31) for text in texts)
+    return max(texts, key=latin.width)
+
+
+def widest_of(parts):
+    """One argument: the listed parts side by side, except that item and creature names are alternatives."""
+    if parts == ("item", "creature"):
+        return max(map(widest, parts), key=latin.width)
+    return "".join(map(widest, parts))
+
+
+def expand(e, text, real=False):
+    """The text with the widest values in its placeholders; `real` takes inserted names from the English script."""
     if not e.slot:
         return text
     fmt = re.findall(r"%[sd]", e.raw.decode("cp932"))
@@ -88,7 +132,10 @@ def expand(e, text):
     if len(fmt) != len(args):
         raise ValueError(f"{e.id}: missing placeholder widths")
     text = text.rstrip("\n")
-    return text % tuple("88"*n for n in args) if args else text  # "200% Output" is no format
+    if not args:
+        return text  # "200% Output" is no format
+    named = NAMED.get((extract.BASE + e.offset) & 65535, {}) if real else {}
+    return text % tuple(widest_of(named[i]) if i in named else "88" * n for i, n in enumerate(args))
 
 
 LIMITS = limits()
@@ -165,7 +212,7 @@ def problems(e, en):
     text = layout(e, en)
     out = []
     try:
-        shown = expand(e, text).split("\n")
+        shown = expand(e, text, real=True).split("\n")
     except ValueError as error:
         return [str(error)]
     px, rows = budget(e)
@@ -178,6 +225,29 @@ def problems(e, en):
     if size > room(e):
         out.append(f"{size} bytes, room for {room(e)}")
     return out
+
+
+def export_english(dest):
+    """The final English for the skill's boxes.py, one row per window a string shows in; raises on a line that does
+    not fit. tools/audit.py proves the build stores exactly these strings."""
+    tree = markers.WORK / "tree"
+    budgets, rows, errors = limits(), [], []
+    for e in markers.entries((tree / extract.EXE).read_bytes(), (tree / extract.EVENT).read_bytes()):
+        if markers.special(e):
+            continue
+        en = script()[e.id][1]
+        errors += [f"{e.id}: {p}" for p in problems(e, en)]
+        shown = expand(e, layout(e, en), real=True).rstrip("\n")
+        jp = e.raw.decode("cp932").replace("@", "\n")
+        for j, group in enumerate(groups(e)):
+            if group not in budgets:
+                errors.append(f"{e.id}: no box {group}")
+            rows.append("\t".join((e.id if not j else f"{e.id}#{j+1}", group, jp.replace("\n", r"\n"),
+                                   shown.replace("\x7f", "   ").replace("\x1f", "\u2002").replace("\n", r"\n"))))
+    if errors:
+        raise ValueError("\n".join(errors[:20]))
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    dest.write_text("\n".join(rows) + "\n", encoding="utf8")
 
 
 def export(dest):

@@ -1,0 +1,18 @@
+#Japanese that jp_left.py still finds in the built programs, one explained range per row (RAM, hi exclusive). tools/audit.py fails on a run outside them.
+disc	lo	hi	reason
+happy	80011664	80011671	old slot of exe:80011664, moved behind the glyph code; the audit fails on any reference left
+happy	8001188C	800118C8	old slot of exe:8001188C, moved; same stale-reference check
+happy	800120EC	80012100	old slot of the card title, moved in full-width Latin
+happy	80012CDC	80013C08	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	800170F4	800171D4	developer warnings passed to debug printf calls (loading, map data, too many dolphins)
+happy	80017458	80017465	developer trace passed to a debug printf
+happy	80017850	8001787C	old slot of exe:80017850, moved; same stale-reference check
+happy	80017B40	80017B74	developer script-error text outside every drawn string pool
+happy	800182FC	8001830C	old slot of exe:800182FC, moved; same stale-reference check
+happy	8001841C	80018428	old slot of exe:8001841C, moved; same stale-reference check
+happy	8001A000	800AE000	machine code and binary tables whose bytes happen to decode as Shift-JIS
+happy	800AE590	800AFB40	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AFF64	800AFFE0	party record labels, no reader found (docs/re/english.md)
+happy	800B6F00	800B7C00	binary tables whose bytes happen to decode as Shift-JIS
+otakara	80010495	800108C1	disabled staff records, never drawn (docs/re/otakara.md)
+otakara	80021000	80065000	machine code and binary tables whose bytes happen to decode as Shift-JIS

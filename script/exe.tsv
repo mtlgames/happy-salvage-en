@@ -68,7 +68,7 @@ exe:80011CAC	shop		トーマス：「なんだ、{lf}　　　　　　何も持
 exe:80011CE8	shop		ミューラー：「ほう、いろいろと{lf}　　　　　　　お持ちのようで…」	Müller: "Oho, I see you have{lf}quite a collection there..."	SLPS_028.21	0	0024E8	63	64
 exe:80011D28	shop		アルマ：「どれを店に置く…？」	Alma: "Stock which one?"	SLPS_028.21	0	002528	30	32
 exe:80011D48	shop		トーマス：「どれどれ、見せてみな…{lf}　　　　　　俺がじっくり鑑定してやるよ」	Thomas: "Well, well, let's have a look...{lf}I'll give it a proper appraisal."	SLPS_028.21	0	002548	75	76
-exe:80011D94	shop		　　　%s　%s個{lf}	{12}{12}{12}%s{6}x%s{lf}	SLPS_028.21	0	002594	15	16
+exe:80011D94	shop		　　　%s　%s個{lf}	{12}{12}{12}%sx%s{lf}	SLPS_028.21	0	002594	15	16
 exe:80011DA4	shop		ミューラー：「これはすばらしい！{lf}　　　　　　　%sＦ＄で{lf}　　　　　　　お譲り願えますか？」	Müller: "This is magnificent!{lf}Would you be willing to part with it{lf}for %sF$?"	SLPS_028.21	0	0025A4	90	92
 exe:80011E00	shop		アルマ：「ワタルオーナー、これでいい？」	Alma: "Owner Wataru, is this all right?"	SLPS_028.21	0	002600	40	44
 exe:80011E2C	shop		トーマス：「それなら、{lf}　　　　　　%sＦ＄って{lf}　　　　　　ところだな。それでいいかい？」	Thomas: "For that,{lf}I'd say about %sF$.{lf}Sound good to you?"	SLPS_028.21	0	00262C	88	92
@@ -189,7 +189,7 @@ exe:8001825C	status		%s個	%s{12}	SLPS_028.21	0	008A5C	4	8
 exe:80018264	status		プレーヤーの総合評価	Overall Player Rating	SLPS_028.21	0	008A64	20	24
 exe:8001827C	status		%s　　　　%sｐ	%s{12}{12}{12}{12}%sp{6}	SLPS_028.21	0	008A7C	14	16
 exe:8001828C	status		%s%sｐ	%s%sp{6}	SLPS_028.21	0	008A8C	6	8
-exe:80018294	status		依頼された宝：	Requested:	SLPS_028.21	0	008A94	14	16
+exe:80018294	status		依頼された宝：	Requested:{6}	SLPS_028.21	0	008A94	14	16
 exe:800182A4	status		%s特にありません	%sNone	SLPS_028.21	0	008AA4	16	20
 exe:800182B8	status		%sｘ%s個	%s x{2}%s{12}	SLPS_028.21	0	008AB8	8	12
 exe:800182C4	status		サルベージステータス	Salvage Status	SLPS_028.21	0	008AC4	20	24

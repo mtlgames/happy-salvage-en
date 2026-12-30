@@ -19,6 +19,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Phase 6 graphics: 9 groups, 311 pictures in `gfx/out/<group>/` from `gfx/<group>.tsv` + `gfx/styles.tsv`. `tools/gfx_draw.py [GROUP]` redraws and hands over to `tools/gfx_<group>.py` where a group has its own script; `tools/gfx.py check GROUP` compares with the originals.
   - Phase 6 movies: English for the staff roll (`LAST`), the commercial (`HAPPY1`) and the drama promo (`HAPPY2`) in `gfx/movies/*.tsv`, drawn on real frames by `tools/movies.py draw`. `OP`, `HOUKAI` and `Z3202243` need nothing.
   - Phase 7: `tools/insert.py` (text, relocated strings and item table), `gfx.insert`, `tools/movies.py`/`mdec.py` (only touched macroblocks re-encoded). `docs/wide.tsv` is empty. Patch carry: happy 15.0 MB, Otakara 15.4 MB (limit 16, `patchaudit.py` ok). 28 tests and both cold-boot smokes pass. 26/26 scenes on the English build; options highlights aligned with the original; a save written in game carries the full card title.
+  - Phase 7 review fixes (2026-12-30): sale row 180 px (lint now measures inserted names, not 12 px cells); `check.py` and phase 7 are one run (`check_insert.py`, ~3 min, also the pre-commit hook); `tools/audit.py` checks built EXE/events/font by `romdiff.py --writes`, every redraw occurrence, and Japanese left (`docs/jp_kept.tsv`), with negative tests; the string viewer shows the English build (`--original` for Japanese).
 - **Next (phase 8):**
   - QA tour and visual QA per SKILL.md; recheck viewer-only prompts on real routes.
   - Judge the antialiased 11 px styles in game (`happy_screens_spec`, `happy_menus_rname`, `happy_menus_rlabel`); `aa=0` if they blur.
@@ -29,7 +30,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Keyboard input in the emulator window (`tools/pcsx/`) is not tested: it needs window focus. `--selfcheck` proves pad input only.
   - D8: is the Otakara Disc wanted, including its parts about the two other games? Phase 1 sized it at 0 runtime strings + ~136 TIM graphics + 3 STR movies; continuing with yes.
   - D9: about 20 staff names in the ending roll have guessed readings; corrections go in `gfx/movies/last.tsv`.
-  - D10: the drama promo `HAPPY2` (65 MB) may not fit the 16 MB carry limit with English burned in. Default: it stays Japanese and its text goes in the README, unless you raise the limit.
+  - D10: resolved, `HAPPY2` is subtitled and the Otakara patch stays at 15.4 MB (limit 16).
   - D11: Sakuya's Sister Princess cards are softened from romantic to fond.
   - D13: two lines where Wataru notices Elissa's looks are kept mild.
   - The drama promo's speech was transcribed by machine from faint audio. Lines marked "(?)" and speakers marked "?" in `gfx/movies/happy2.tsv` want a Japanese speaker's ear.

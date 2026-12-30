@@ -142,6 +142,9 @@ L.on_exec(0x800327F0, function()
   local it = items[idx]
   local nbytes = write_item(it)
   L.log(string.format("TEXT %s", it.id))
+  local drawn = {}
+  for i = 0, nbytes - 1 do drawn[#drawn + 1] = string.format("%02x", peek8(QUOTE_BUF + i)) end
+  L.log(string.format("BYTES %s %s", it.id, table.concat(drawn)))
   L.log(string.format("VIEWER [%d/%d] id=%s bytes=%d frame=%d", idx, #items, it.id, nbytes, L.frame))
   shot_id = it.id
   waiting_shot = true

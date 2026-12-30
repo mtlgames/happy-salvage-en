@@ -1,6 +1,7 @@
 """Stage the English files of one disc under work/<disc>/en/ and write the mkpsxiso layout that uses them.
 
 tools/build.py calls stage(); nothing under work/<disc>/tree/ is written."""
+import shutil
 import struct
 import subprocess
 from xml.etree import ElementTree
@@ -110,6 +111,7 @@ def stage(disc):
     """Write the changed files and return the layout XML that builds the disc from them."""
     work = ROOT / "work" / disc
     dest = work / "en"
+    shutil.rmtree(dest, ignore_errors=True)  # a file the build no longer writes must not linger
     files = english(dest) if disc == "happy" else {}
     for path, data in gfx.insert(disc, files).items():
         if len(data) != (work / "tree" / path).stat().st_size:
