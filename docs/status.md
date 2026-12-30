@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release — PASSED 2026-12-30 (`python -X utf8 tools/release.py --version 1.0 --force` exits 0; release zip built and verified, ready for owner review/publish).
+- **Phase:** 9. Release — PASSED 2026-12-30 (`python -X utf8 tools/release.py --version 1.0 --force` exits 0; release zip built and verified; published 2026-12-31).
 - **Done:**
   - Phase 0: repo wired; emulator, BIOS and disc tools fetched; `emu.py --selfcheck` and cold-boot smoke pass on both discs.
   - Phase 1: full recon of both discs documented in `docs/re/` (`README.md`, `happy-overview.md`, `happy-text.md`, `otakara.md`, `graphics.md`).
@@ -33,7 +33,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - `python -X utf8 tools/release.py --version 1.0` exited 0 (42 tests, fresh build, smoke on both discs, `jp_left`, `qa_gate` 1369 tour + 20 story sheets, `qa_gate scope` 0 scenes, `page_shots`, `textcover` 15,147/15,193 + 46 waived, `gfxcover` 300/311 + 11 ruled, `boxes` 0 problems, `polish` & `bugs` all ticked, `readme`, `debug_off`, `otakara_en_track1.bin` verified against Track 2, xdelta3 patches built, re-applied to clean originals and compared byte-for-byte, `patchaudit.py` clean).
     - Output: `release/Happy_Salvage_EN_v1.0.zip` (19,146,153 B, SHA-1 `683fa4c451c6ce576c5c93c6a533fb9f6683a16d`), containing `Happy_Salvage_EN_v1.0_Disc1.xdelta` (5,083,048 B, SHA-1 `5af204e1d6cf0fe184657aad9439cebd8f1a1ba4`, carries 15.2 MB), `Happy_Salvage_EN_v1.0_Disc2.xdelta` (14,057,601 B, SHA-1 `805f851a73e03064e7b8b664a6bdb23e0c762e8b`, carries 15.5 MB), and `README.txt`.
 - **Next:**
-  - Release v1.0 is built and verified locally in `release/Happy_Salvage_EN_v1.0.zip` (playable images remain in `build/`). Owner decides when to publish (`gh release create`) and whether to free disk space afterward (`python -X utf8 tools/skill.py clean.py --yes`).
+  - v1.0 published 2026-12-31: https://github.com/mtlgames/happy-salvage-en/releases/tag/v1.0 (repo public, tag on `fc0983c`, public zip re-downloaded and its SHA-1 matches). Watch GitHub issues for player bug reports.
+  - Disk freed the same day with `clean.py --yes`. Kept: `rom/`, `release/`, `work/states/`, `work/saves/`, QA records. Before the next build or check, refetch `tools/pcsx`, `tools/armips` and `tools/xdelta3` (`tools/skill.py fetch_emu.py NAME`).
 - **Open bugs:** none.
 - **Waiting on the user (not blocking):**
   - Keyboard input in the emulator window (`tools/pcsx/`) is not tested: it needs window focus. `--selfcheck` proves pad input only.
