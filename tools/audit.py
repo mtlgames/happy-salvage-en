@@ -280,8 +280,11 @@ def disc_image(image, original, staged):
             original.seek((old_lba + i) * 2352)
             old = original.read(2352)
             if video is not None and old[24:28] == b"\x60\x01\x01\x80":
-                if new[16:24] != old[16:24] or new[24:2072] != video[i * 2336 + 8:i * 2336 + 2056]:
+                if new[24:2072] != video[i * 2336 + 8:i * 2336 + 2056]:
                     return f"sector {i} is not the staged video"
+                # mdec.Str.put changes only the frame length (36:40) and the copy of the frame's header (44:52)
+                if any(new[a:b] != old[a:b] for a, b in ((16, 36), (40, 44), (52, 56))):
+                    return f"sector {i}: STR header fields changed"
             elif new[16:] != old[16:]:
                 return f"sector {i} differs from the original"
         return None

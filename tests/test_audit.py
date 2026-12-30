@@ -39,6 +39,7 @@ class TestAudit(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         build.unpack("happy")
+        build.unpack("otakara")
         cls.orig = [(markers.WORK / "tree" / n).read_bytes() for n in NAMES]
         with tempfile.TemporaryDirectory() as tmp:
             files = insert.english(Path(tmp))
@@ -112,12 +113,24 @@ class TestAudit(unittest.TestCase):
             self.assertNotEqual(before, audit.leaves(path, data.replace(name, b"X" + name[1:], 1), self.orig[0]))
 
     def test_an_altered_disc_fails(self):
-        build.unpack("otakara")
         with build.OTAKARA_DATA.open("rb") as original:
             self.assertEqual(audit.disc_image(original, original, {})[0], [])
             with build.OTAKARA_DATA.open("rb") as copy:
                 damaged = Patched(copy, 0xDFDE7B8, b"changed")  # SLPS_028.22 at 0x80030000
                 self.assertIn("SLPS_028.22: sector", "".join(audit.disc_image(damaged, original, {})[0]))
+
+    def test_a_wrong_str_header_fails_even_when_staged(self):
+        name = "VOICE/HAPPY1.STR"
+        video = (markers.ROOT / "work/otakara/tree" / name).read_bytes()
+        self.assertEqual(video[8:12], b"\x60\x01\x01\x80")
+        with build.OTAKARA_DATA.open("rb") as original, build.OTAKARA_DATA.open("rb") as copy:
+            first = audit.iso_files(original)[0][name][0] * 2352 + 16
+            self.assertEqual(audit.disc_image(copy, original, {name: video})[0], [])
+            for at in (12, 16, 24, 36):  # chunk number, frame number, frame width, the last header word
+                new = bytes([video[at] ^ 1])
+                staged = video[:at] + new + video[at + 1:]
+                bad = audit.disc_image(Patched(copy, first + at, new), original, {name: staged})[0]
+                self.assertEqual(bad, [f"{name}: sector 0: STR header fields changed"], at)
 
     def test_composed_rows_hold_the_widest_names(self):
         entries = {e.id: e for e in extract.exe_entries(self.orig[0])}
