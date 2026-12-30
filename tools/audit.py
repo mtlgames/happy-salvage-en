@@ -1,5 +1,6 @@
 """What the built files must hold, worked out from the originals, the script and the assembly rather than from
 tools/insert.py's output. tools/check_insert.py runs it on both discs; tests/test_audit.py proves it catches damage."""
+import hashlib
 import re
 import struct
 import subprocess
@@ -61,21 +62,32 @@ def hooks(exe, asm):
         if offset % 4:
             continue
         w = int.from_bytes(bytes(asm.get(offset + i, 0) for i in range(4)), "little")
-        addr, op = offset + BASE, w >> 26
-        if op in (2, 3):
-            target = 0x80000000 | (w & 0x3FFFFFF) << 2
-        elif op in (4, 5, 6, 7) or op == 1:
-            target = addr + 4 + 4 * struct.unpack("<h", struct.pack("<H", w & 0xFFFF))[0]
-        else:
-            continue
-        if target - BASE not in asm and target not in EXITS:
+        addr = offset + BASE
+        target = branch(addr, w)
+        if target is not None and target - BASE not in asm and target not in EXITS:
             bad.append(f"{addr:08X}: patch branches to {target:08X}")
-    for pos in range(0x800, len(exe) - 3, 4):  # the replaced helpers must really be dead
-        w = struct.unpack_from("<I", exe, pos)[0]
-        target = 0x80000000 | (w & 0x3FFFFFF) << 2 if w >> 26 in (2, 3) else w
-        if GLYPH[0] <= target < GLYPH[1] and not GLYPH[0] <= pos + BASE < GLYPH[1]:
-            bad.append(f"{pos + BASE:08X}: still reaches the replaced routine at {target:08X}")
+    # Nothing left of the game may enter what the patch overwrote: the dead helpers (glyph code and moved strings)
+    # nowhere, a patch in live code only at its first instruction.
+    spans = [GLYPH] + [(lo + BASE, hi + BASE) for lo, hi in runs(asm) if not GLYPH[0] <= lo + BASE < GLYPH[1]]
+    for pos in range(0x800, len(exe) - 3, 4):
+        addr, w = pos + BASE, struct.unpack_from("<I", exe, pos)[0]
+        if any(lo <= addr < hi for lo, hi in spans):
+            continue
+        target = branch(addr, w)
+        for lo, hi in spans:
+            if (target is not None and lo + 4 * (lo != GLYPH[0]) <= target < hi) or (lo, hi) == GLYPH and lo <= w < hi:
+                bad.append(f"{addr:08X}: still reaches the replaced code at {target or w:08X}")
     return bad
+
+
+def branch(addr, w):
+    """Where a stock instruction word jumps or branches to, or None."""
+    op = w >> 26
+    if op in (2, 3):
+        return 0x80000000 | (w & 0x3FFFFFF) << 2
+    if op in (4, 5, 6, 7) or op == 1 and w >> 16 & 31 in (0, 1, 16, 17) or w >> 21 == 0x228:  # last: bc2f/bc2t
+        return addr + 4 + 4 * struct.unpack("<h", struct.pack("<H", w & 0xFFFF))[0]
+    return None
 
 
 def stale(exe, old):
@@ -219,6 +231,79 @@ def program(orig, new, asm=None):
     return bad, built
 
 
+def iso_files(image):
+    """({path: (first sector, size)}, read(sector, size)) from the ISO directory of a raw MODE2/2352 image."""
+    files = {}
+
+    def read(lba, size):
+        out = bytearray()
+        for i in range((size + 2047) // 2048):
+            image.seek((lba + i) * 2352 + 24)
+            out.extend(image.read(2048))
+        return bytes(out[:size])
+
+    def directory(record, prefix):
+        data = read(*struct.unpack_from("<I4xI", record, 2))
+        i = 0
+        while i < len(data):
+            if not data[i]:
+                i += 2048 - i % 2048
+                continue
+            row = data[i:i + data[i]]
+            i += len(row)
+            if row[33] < 2:
+                continue
+            path = prefix + row[33:33 + row[32]].decode("ascii").split(";")[0]
+            if row[25] & 2:
+                directory(row, path + "/")
+            else:
+                files[path] = struct.unpack_from("<I4xI", row, 2)
+
+    directory(read(16, 2048)[156:190], "")
+    return files, read
+
+
+def disc_image(image, original, staged):
+    """(problems, files, read) of a built data track against the original one: the same files, each holding its
+    staged bytes or else the original's sectors, wherever it moved to. Sync and address (the first 16 bytes of a
+    sector) depend on the position; the subheader, data, EDC and ECC must not change."""
+    files, read = iso_files(image)
+    old_files = iso_files(original)[0]
+    bad = [f"{n}: only on one of the original and built discs" for n in sorted(files.keys() ^ old_files.keys())]
+    bad += [f"{n}: not on the built disc" for n in sorted(staged.keys() - files.keys())]
+    end = original.seek(0, 2) // 2352  # entries past the data track are CD audio, checked as a track
+
+    def differs(lba, old_lba, count, video=None):
+        for i in range(count):
+            image.seek((lba + i) * 2352)
+            new = image.read(2352)
+            original.seek((old_lba + i) * 2352)
+            old = original.read(2352)
+            if video is not None and old[24:28] == b"\x60\x01\x01\x80":
+                if new[16:24] != old[16:24] or new[24:2072] != video[i * 2336 + 8:i * 2336 + 2056]:
+                    return f"sector {i} is not the staged video"
+            elif new[16:] != old[16:]:
+                return f"sector {i} differs from the original"
+        return None
+
+    if differs(0, 0, 16):
+        bad.append("system area changed")
+    for name in sorted(files.keys() & old_files.keys()):
+        (lba, size), (old_lba, old_size) = files[name], old_files[name]
+        data, video = staged.get(name), name.endswith(".STR")
+        if data is not None and not video:
+            problem = None if read(lba, size) == data else "not the staged file"
+        elif size != old_size or data is not None and len(data) != (size + 2047) // 2048 * 2336:
+            problem = "changed size"
+        elif old_lba >= end:
+            problem = None
+        else:
+            problem = differs(lba, old_lba, (size + 2047) // 2048, data)
+        if problem:
+            bad.append(f"{name}: {problem}")
+    return bad, files, read
+
+
 def trim_nfp(name, data):
     """Drop the zero sectors gfx.insert appends to keep an NFP its disc size: the reader wants the indexed end."""
     if not name.endswith(".NFP"):
@@ -242,8 +327,11 @@ def leaves(name, data, exe, key=()):
     nested = upper.endswith((".NFP", ".PAK")) or archives.is_pack(archives.Entry(upper.encode("latin1"), data))
     if not nested or data == archives.EMPTY_MAP:
         return {key: data}
-    return {k: v for i, e in enumerate(gfx.unpack(name, data)[0])
-            for k, v in leaves(e.filename.decode("latin1"), e.data, exe, (*key, i)).items()}
+    entries = gfx.unpack(name, data)[0]
+    out = {(*key, "names"): b"\0".join(e.filename for e in entries)}  # in order: the game finds members by name
+    for i, e in enumerate(entries):
+        out.update(leaves(e.filename.decode("latin1"), e.data, exe, (*key, i)))
+    return out
 
 
 def redraws(disc, path, orig, new, exe):
@@ -301,20 +389,73 @@ def redraws(disc, path, orig, new, exe):
     return bad
 
 
-def japanese(data, extra=()):
-    """[(offset, bytes, text)] jp_left.py finds."""
+def japanese(data):
+    """[(offset, gap, bytes, text)] jp_left.py finds: gap 0 for a plain run, else one character every gap bytes."""
     with tempfile.TemporaryDirectory() as tmp:
         path = Path(tmp) / "scan"
         path.write_bytes(data)
         r = subprocess.run([sys.executable, "-X", "utf8", f"{SCRIPTS}/jp_left.py", path, "--sjis", "--kanji-runs",
-                            "--min", "2", "--limit", "0", *extra], capture_output=True, text=True, encoding="utf-8")
+                            "--min", "2", "--limit", "0"], capture_output=True, text=True, encoding="utf-8")
     if r.returncode not in (0, 1):
         raise ValueError(r.stderr)
-    return [(int(m[1], 16), int(m[2]), m[3]) for m in re.finditer(r"^0x(\w+)\s+(\d+)B\s+(.*)$", r.stdout, re.M)]
+    out = []
+    *lines, total = r.stdout.splitlines()
+    for line in lines:
+        if m := re.fullmatch(r"0x(\w+)\s+(\d+)B  (.*)", line):
+            at = int(m[1], 16)
+            out.append((at, 0, data[at:at + int(m[2])], m[3]))
+        elif m := re.fullmatch(r"0x(\w+) spaced, every (\d+)B  (.*)", line):
+            at, gap = int(m[1], 16), int(m[2])
+            out.append((at, gap, b"".join(data[at + gap * i:at + gap * i + 2] for i in range(len(m[3]))), m[3]))
+        else:
+            raise ValueError(f"jp_left.py: unread line {line!r}")
+    if not re.match(r"\d+ Japanese runs", total):
+        raise ValueError(f"jp_left.py: no summary: {total!r}")
+    return out
 
 
-def left_japanese(built, programs):
-    """Japanese in the translated strings, or in a program outside the ranges docs/jp_kept.tsv explains."""
+KEYWORDS = (0x800129D8, 0x80013C18)  # speaker, face and asset names event commands match by bytes, never drawn
+
+
+def event_japanese(exe, event):
+    """[(place, bytes)] of the Japanese in the built EVENT.OUT that its script grammar does not account for.
+    Comments are free; a quoted string holds ASCII or blank cells; a bare word before the first quote is one of the
+    EXE's keywords. Other bracketed labels there come back as ("word", label); any other line as
+    ("file:line", the line without its ASCII quoted text). The template is never run and is pinned whole, by sha1."""
+    lo, hi = (a - BASE for a in KEYWORDS)
+    keywords = set(exe[lo:hi].split(b"\0"))
+    out = []
+    for name, (first, end) in extract.event_index(exe, len(event)).items():
+        chunk = event[first * 2048:end * 2048]
+        if name == extract.TEMPLATE:
+            out.append((name, hashlib.sha1(chunk).digest()))
+            continue
+        for number, line in enumerate(chunk.rstrip(b"\0").split(b"\n"), 1):
+            line = line.rstrip(b"\r")
+            if line.isascii():
+                continue
+            code = re.match(rb'(?:"[^"]*"|[^"/]|/(?!/))*(?:".*)?', line)[0]  # up to a // outside quotes
+            parts, bad = code.split(b'"'), False
+            for i, part in enumerate(parts):
+                if i % 2:
+                    bad |= not part.replace("\u3000".encode("cp932"), b"").isascii()
+                    continue
+                for w in part.decode("cp932", "replace").split():
+                    if w.isascii() or not i and w.encode("cp932", "replace") in keywords:
+                        continue
+                    if not i and w[0] in "(（":
+                        out.append(("word", w.encode("cp932", "replace")))
+                    else:
+                        bad = True
+            if bad:
+                out.append((f"{name}:{number}", b'"'.join(b"" if i % 2 and p.isascii() else p
+                                                         for i, p in enumerate(parts))))
+    return out
+
+
+def left_japanese(built, programs, event):
+    """Japanese in the translated strings, or in a program or the event script beyond the reviewed runs in
+    docs/jp_kept.tsv, each matched by position and content."""
     bad = []
     for key, data in built.items():
         # The English codes are all ASCII. Only the card title is Shift-JIS, and it must be full-width Latin.
@@ -322,11 +463,14 @@ def left_japanese(built, programs):
                                              for c in data.decode("cp932"))
         if not data.isascii() and not wide:
             bad.append(f"{key}: not English: {data.decode('cp932', 'replace')}")
-    kept = gfx.rows(ROOT / "docs/jp_kept.tsv")
+    kept = {(r["disc"], r["where"], r["gap"], r["hex"]) for r in gfx.rows(ROOT / "docs/jp_kept.tsv")
+            if len(r["reason"]) > 8}
+    found = {}
     for disc, data in programs.items():
-        ranges = [(int(r["lo"], 16), int(r["hi"], 16)) for r in kept if r["disc"] == disc and len(r["reason"]) > 8]
-        for offset, size, text in japanese(data):
-            addr = offset + BASE
-            if not any(lo <= addr and addr + size <= hi for lo, hi in ranges):
-                bad.append(f"{disc} EXE {addr:08X}: unexplained Japanese {text}")
+        for offset, gap, raw, text in japanese(data):
+            found[disc, f"{offset + BASE:08X}", str(gap), raw.hex()] = text
+    for place, raw in event_japanese(programs["happy"], event):
+        found["happy", place, "0", raw.hex()] = raw.decode("cp932", "replace")[:60]
+    bad += [f"{k[0]} {k[1]}: unreviewed Japanese {found[k]}" for k in found if k not in kept]
+    bad += [f"docs/jp_kept.tsv: {d} {where} is gone or changed" for d, where, _, _ in sorted(kept - found.keys())]
     return bad

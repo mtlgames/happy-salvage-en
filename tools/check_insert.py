@@ -3,11 +3,13 @@ staging folder, every translation check, the final English through the box gate,
 
     python -X utf8 tools/check_insert.py
 """
+import re
 import struct
 import subprocess
 import sys
 
 import audit
+import build
 import extract
 import gfx
 import insert
@@ -23,40 +25,13 @@ def run(*args):
         sys.exit(f"FAIL {' '.join(args)}")
 
 
-def disc_files(image):
-    """{path: (first sector, size)} from the ISO directory."""
-    files = {}
-
-    def read(lba, size):
-        out = bytearray()
-        for i in range((size + 2047) // 2048):
-            image.seek((lba + i) * 2352 + 24)
-            out.extend(image.read(2048))
-        return out[:size]
-
-    def directory(record, prefix):
-        data = read(*struct.unpack_from("<I4xI", record, 2))
-        i = 0
-        while i < len(data):
-            if not data[i]:
-                i += 2048 - i % 2048
-                continue
-            row = data[i:i + data[i]]
-            i += len(row)
-            if row[33] < 2:
-                continue
-            path = prefix + row[33:33 + row[32]].decode("ascii").split(";")[0]
-            if row[25] & 2:
-                directory(row, path + "/")
-            else:
-                files[path] = struct.unpack_from("<I4xI", row, 2)
-
-    directory(read(16, 2048)[156:190], "")
-    return files, read
+def tracks(cue):
+    """The .bin files a cue names."""
+    return [cue.parent / name for name in re.findall(r'^FILE "(.+)" BINARY', cue.read_text(), re.M)]
 
 
 def check_disc(disc):
-    """(problems, {id: built string}) of one built disc."""
+    """(problems, {id: built string}, {name: the program as read from the built disc}) of one built disc."""
     tree, dest = ROOT / "work" / disc / "tree", ROOT / "work" / disc / "en"
     staged = {p.relative_to(dest).as_posix(): p.read_bytes() for p in dest.rglob("*") if p.is_file()}
     pictures = {r["path"].split(">")[0] for r in gfx.rows(gfx.GFX / "images.tsv") if r["disc"] == disc}
@@ -67,28 +42,25 @@ def check_disc(disc):
     bad = [f"{disc} {name}: not a file the build may write" for name in set(staged) - allowed]
     bad += [f"{disc} {name}: not written" for name in allowed - set(staged)]
     if bad:
-        return bad, {}
+        return bad, {}, {}
 
-    with (ROOT / "build" / f"{disc}_en.bin").open("rb") as image:
-        files, read = disc_files(image)
-        for name, data in staged.items():
-            lba, size = files[name]
-            if name.endswith(".STR"):  # 2336-byte sectors: compare the user data of the video ones
-                for i in range(len(data) // 2336):
-                    sector = data[i * 2336:(i + 1) * 2336]
-                    if sector[8:12] == b"\x60\x01\x01\x80" and read(lba + i, 2048) != sector[8:2056]:
-                        bad.append(f"{disc} {name}: sector {i} differs on the disc")
-                        break
-            elif read(lba, size) != data:
-                bad.append(f"{disc} {name}: the disc holds something else")
+    cue = ROOT / "build" / f"{disc}_en.cue"
+    (data_track, *audio), (old_track, *old_audio) = tracks(cue), tracks(ROOT / build.DISCS[disc])
+    with data_track.open("rb") as image, old_track.open("rb") as original:
+        if old_audio:  # one built .bin holds both tracks
+            tail = old_audio[0].read_bytes()
+            start = image.seek(0, 2) - len(tail)
+            image.seek(start)
+            if audio or image.read() != tail or start != old_track.stat().st_size:
+                bad.append(f"{disc}: the audio track changed or moved")
+        problems, files, read = audit.disc_image(image, original, staged)
+        bad += [f"{disc} {p}" for p in problems]
+        exe = extract.EXE if disc == "happy" else "SLPS_028.22"
+        built_programs = {n: read(*files[n]) for n in (exe, *([extract.EVENT] if disc == "happy" else []))}
 
-    for name in films:  # audio and every sector header stay the original's
-        old, new = (tree / name).read_bytes(), staged[name]
-        if old == new:
+    for name in films:
+        if (tree / name).read_bytes() == staged[name]:
             bad.append(f"{disc} {name}: still the Japanese movie")
-        if len(old) != len(new) or any(old[i:i + 2336] != new[i:i + 2336] for i in range(0, len(old), 2336)
-                                       if old[i + 8:i + 12] != b"\x60\x01\x01\x80"):
-            bad.append(f"{disc} {name}: more than video changed")
 
     happy_exe = (ROOT / "work/happy/tree" / extract.EXE).read_bytes()
     for name in sorted(pictures - programs):
@@ -106,7 +78,7 @@ def check_disc(disc):
             if files[name][0] != start:
                 bad.append(f"sector list: {name} is at {files[name][0]}, the EXE says {start}")
                 break
-    return bad, built
+    return bad, built, built_programs
 
 
 def main():
@@ -115,11 +87,12 @@ def main():
     run("tools/check_translation.py")
     windows.export_english(ROOT / "work/qa/english.tsv")
     run("tools/skill.py", "boxes.py", "work/qa/english.tsv", "docs/boxes.tsv")
-    bad, built = check_disc("happy")
-    bad += check_disc("otakara")[0]
-    bad += audit.left_japanese(built, {
-        "happy": (ROOT / "work/happy/en" / extract.EXE).read_bytes(),
-        "otakara": (ROOT / "work/otakara/tree/SLPS_028.22").read_bytes()})
+    bad, built, happy = check_disc("happy")
+    problems, _, otakara = check_disc("otakara")
+    bad += problems
+    if happy and otakara:
+        bad += audit.left_japanese(built, {"happy": happy[extract.EXE], "otakara": otakara["SLPS_028.22"]},
+                                   happy[extract.EVENT])
     wide = [r for r in (ROOT / "docs/wide.tsv").read_text(encoding="utf8").splitlines() if r[:1] != "#"]
     bad += [f"docs/wide.tsv still has {len(wide)} rows"] if wide else []
     print("\n".join(bad[:60]) or "insert OK: both discs hold the English and nothing else changed")

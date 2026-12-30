@@ -9,11 +9,30 @@ sys.path.append(str(Path(__file__).resolve().parents[1] / "tools"))
 import audit
 import build
 import extract
+import gfx
 import insert
 import markers
 import windows
 
 NAMES = (extract.EXE, extract.EVENT, markers.FONT)
+
+
+class Patched:
+    """A read-only file with some bytes replaced."""
+
+    def __init__(self, file, at, new):
+        self.file, self.at, self.new = file, at, new
+
+    def seek(self, *args):
+        return self.file.seek(*args)
+
+    def read(self, size):
+        start = self.file.tell()
+        out = bytearray(self.file.read(size))
+        for i, byte in enumerate(self.new, self.at - start):
+            if 0 <= i < len(out):
+                out[i] = byte
+        return bytes(out)
 
 
 class TestAudit(unittest.TestCase):
@@ -54,6 +73,51 @@ class TestAudit(unittest.TestCase):
         exe = bytearray(self.new[0])
         exe[entry.offset:entry.offset + entry.slot] = self.orig[0][entry.offset:entry.offset + entry.slot]
         self.assertTrue(self.problems(exe=bytes(exe)))
+
+    def test_a_jump_into_overwritten_code_fails(self):
+        # j into the item hook, a branch into the glyph code, a branch into the relocated strings
+        for at, word in ((0x8002F700, 0x08000000 | (0x8002F810 & 0x0FFFFFFF) >> 2),
+                         (0x8002C300, 0x10000000 | (0x8002C330 - 0x8002C304) >> 2),
+                         (0x8002C300, 0x04110000 | (0x8002C4D0 - 0x8002C304) >> 2)):
+            exe = bytearray(self.orig[0])
+            struct.pack_into("<I", exe, at - extract.BASE, word)
+            self.assertIn(f"{at:08X}: still reaches", "".join(audit.hooks(bytes(exe), self.asm)))
+
+    def test_new_japanese_fails_anywhere(self):
+        programs = {"happy": self.new[0], "otakara": (markers.ROOT / "work/otakara/tree/SLPS_028.22").read_bytes()}
+        self.assertEqual(audit.left_japanese({}, programs, self.new[1]), [])
+        line = "日本語の文章です".encode("cp932")
+        for disc, at in (("otakara", 0x80030000), ("happy", 0x80030000), ("happy", 0x800AE590)):
+            exe = bytearray(programs[disc])
+            exe[at - extract.BASE:at - extract.BASE + len(line)] = line
+            bad = audit.left_japanese({}, {**programs, disc: bytes(exe)}, self.new[1])
+            self.assertIn("unreviewed Japanese", "".join(bad), f"{disc} {at:08X}")
+        spaced = bytearray(programs["happy"])  # one character every 8 bytes
+        kana = "これはにほんごです".encode("cp932")
+        for i in range(0, len(kana), 2):
+            at = 0x80030000 - extract.BASE + 4 * i
+            spaced[at:at + 2] = kana[i:i + 2][::-1]  # little-endian codes, as script records store them
+        self.assertTrue(audit.left_japanese({}, {**programs, "happy": bytes(spaced)}, self.new[1]))
+        for old, new in ((b"\r\n", b"\r\nMSG_DRAW " + line + b"\r\n"), (b'"', b'"' + line)):
+            event = self.new[1].replace(old, new, 1)[:len(self.new[1])]
+            self.assertTrue(audit.left_japanese({}, programs, event), old)
+
+    def test_a_renamed_archive_member_fails(self):
+        for nfp, name in (("BGT.NFP", b"BBG01.TIM"), ("SYS.NFP", b"BLOCK0.PAK")):
+            disc, path = next((r["disc"], r["path"].split(">")[0]) for r in gfx.rows(gfx.GFX / "images.tsv")
+                              if r["disc"] == "otakara" and r["path"].split(">")[0].endswith(nfp))
+            data = (markers.ROOT / "work" / disc / "tree" / path).read_bytes()
+            self.assertIn(name, data)
+            before = audit.leaves(path, data, self.orig[0])
+            self.assertNotEqual(before, audit.leaves(path, data.replace(name, b"X" + name[1:], 1), self.orig[0]))
+
+    def test_an_altered_disc_fails(self):
+        build.unpack("otakara")
+        with build.OTAKARA_DATA.open("rb") as original:
+            self.assertEqual(audit.disc_image(original, original, {})[0], [])
+            with build.OTAKARA_DATA.open("rb") as copy:
+                damaged = Patched(copy, 0xDFDE7B8, b"changed")  # SLPS_028.22 at 0x80030000
+                self.assertIn("SLPS_028.22: sector", "".join(audit.disc_image(damaged, original, {})[0]))
 
     def test_composed_rows_hold_the_widest_names(self):
         entries = {e.id: e for e in extract.exe_entries(self.orig[0])}

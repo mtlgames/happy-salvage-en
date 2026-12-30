@@ -16,8 +16,10 @@ their sizes are marker-only where they differ from this list.
 * All three movies are subtitled, `HAPPY2` included: xdelta carry 15.0 MB
   (happy) and 15.4 MB (Otakara) against the 16 MB limit, verified with
   `patchaudit.py` in the phase 7 review.
-* `tools/audit.py` checks the built EXE, events, font and graphics;
-  `docs/jp_kept.tsv` explains the Japanese left in the programs.
+* `tools/audit.py` checks the built discs (every file and both tracks against
+  the originals), EXE, events, font and graphics. `docs/jp_kept.tsv` lists the
+  Japanese left in the programs and event script, one reviewed run per row
+  (place and bytes); a new, changed or vanished run fails the check.
 
 Run `python -X utf8 tools/check_markers.py` from the repository root. It builds
 `build/happy_en.cue`, walks the image, runs the PCSX-Redux interpreter from

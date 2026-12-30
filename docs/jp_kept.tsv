@@ -1,18 +1,734 @@
-#Japanese that jp_left.py still finds in the built programs, one explained range per row (RAM, hi exclusive). tools/audit.py fails on a run outside them.
-disc	lo	hi	reason
-happy	80011664	80011671	old slot of exe:80011664, moved behind the glyph code; the audit fails on any reference left
-happy	8001188C	800118C8	old slot of exe:8001188C, moved; same stale-reference check
-happy	800120EC	80012100	old slot of the card title, moved in full-width Latin
-happy	80012CDC	80013C08	portrait and expression asset names that event commands match by bytes, not text on screen
-happy	800170F4	800171D4	developer warnings passed to debug printf calls (loading, map data, too many dolphins)
-happy	80017458	80017465	developer trace passed to a debug printf
-happy	80017850	8001787C	old slot of exe:80017850, moved; same stale-reference check
-happy	80017B40	80017B74	developer script-error text outside every drawn string pool
-happy	800182FC	8001830C	old slot of exe:800182FC, moved; same stale-reference check
-happy	8001841C	80018428	old slot of exe:8001841C, moved; same stale-reference check
-happy	8001A000	800AE000	machine code and binary tables whose bytes happen to decode as Shift-JIS
-happy	800AE590	800AFB40	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
-happy	800AFF64	800AFFE0	party record labels, no reader found (docs/re/english.md)
-happy	800B6F00	800B7C00	binary tables whose bytes happen to decode as Shift-JIS
-otakara	80010495	800108C1	disabled staff records, never drawn (docs/re/otakara.md)
-otakara	80021000	80065000	machine code and binary tables whose bytes happen to decode as Shift-JIS
+#Japanese left in the built programs and event script, one reviewed run per row, matched by disc, place and bytes.
+#tools/audit.py fails on a run that is not listed and on a row that is gone or changed. where: RAM address, script:line, or 'word'.
+disc	where	gap	hex	text	reason
+happy	80011664	0	8aeb8caf82c890b682ab95a8	危険な生き物	old slot of exe:80011664, moved behind the glyph code; the audit fails on any reference left
+happy	8001188E	0	8aeb8caf82c890b682ab95a8	危険な生き物	old slot of exe:8001188C, moved; same stale-reference check
+happy	8001189D	0	95f395a882c98ad68c5782b782e990b682ab95a8	宝物に関係する生き物	old slot of exe:8001188C, moved; same stale-reference check
+happy	800118B4	0	89c288a482a290b682ab95a8	可愛い生き物	old slot of exe:8001188C, moved; same stale-reference check
+happy	800118C3	0	8a439194	海藻	old slot of exe:8001188C, moved; same stale-reference check
+happy	800120EC	0	836e8362837383428354838b8378	ハッピィサルベ	old slot of the card title, moved in full-width Latin
+happy	80012CDC	0	8341838b837d9358	アルマ店	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80012D6A	0	8bc182ab	驚き	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80012D92	0	94f78fce	微笑	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80012DBA	0	94df82b582a2	悲しい	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80012DE2	0	8baf82a682e9	怯える	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80012E0A	0	8da282e9	困る	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80012E32	0	8fce8ae7	笑顔	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80012EEE	0	8fce82a2	笑い	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80012FA2	0	92ca8fed	通常	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013134	0	838f835e838b	ワタル	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	8001313C	0	838f835e838b83818362836796b382b5	ワタルメット無し	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013150	0	838f835e838b838183628367	ワタルメット	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013160	0	838f835e838b90859285	ワタル水着	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	8001316C	0	838f835e838b978188df	ワタル浴衣	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013178	0	838f835e838b837d836e838d9597	ワタルマハロ風	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013188	0	837d838a8369	マリナ	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013190	0	837d838a836983818362836796b382b5	マリナメット無し	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	800131A4	0	837d838a8369838183628367	マリナメット	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	800131B4	0	837d838a836990859285	マリナ水着	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	800131C0	0	837d838a8369837083578383837d	マリナパジャマ	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	800131D0	0	837d838a8369836f8358835e8349838b	マリナバスタオル	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	800131E4	0	837d838a836982a882df82a982b5	マリナおめかし	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	800131F4	0	837d838a8369978188df	マリナ浴衣	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013200	0	837d838a836983478376838d8393	マリナエプロン	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013210	0	837d838a83698358834a	マリナスカ	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013234	0	83818362836796b382b5	メット無し	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013248	0	838183628367	メット	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013258	0	90859285	水着	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013268	0	837083578383837d	パジャマ	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	8001327C	0	836f8358835e8349838b	バスタオル	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013290	0	82a882df82a982b5	おめかし	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	800132A4	0	978188df	浴衣	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	800132B4	0	83478376838d8393	エプロン	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	800132D8	0	8354838b8378	サルベ	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	800132E0	0	83578358	ジス	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	800132EC	0	838d835683668342	ロシディ	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	800132F8	0	838d83568366834283818362836796b382b5	ロシディメット無し	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	8001330C	0	838d835683668342838183628367	ロシディメット	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	8001331C	0	838d83568366834290859285	ロシディ水着	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	8001332C	0	838d835683668342837083578383837d	ロシディパジャマ	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013340	0	838d835683668342836f8358835e8349838b	ロシディバスタオル	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013354	0	838d83568366834282a882df82a982b5	ロシディおめかし	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013368	0	838d835683668342978188df	ロシディ浴衣	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013378	0	837e83898393835f	ミランダ	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013384	0	837e83898393835f83818362836796b382b5	ミランダメット無し	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013398	0	837e83898393835f838183628367	ミランダメット	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	800133A8	0	837e83898393835f90859285	ミランダ水着	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	800133B8	0	837e83898393835f837083578383837d	ミランダパジャマ	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	800133CC	0	837e83898393835f836f8358835e8349838b	ミランダバスタオル	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	800133E0	0	837e83898393835f82a882df82a982b5	ミランダおめかし	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	800133F4	0	837e83898393835f978188df	ミランダ浴衣	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013404	0	8347838a83628354	エリッサ	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013410	0	8347838a8362835483708343838d83628367	エリッサパイロット	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013424	0	8347838a8362835490859285	エリッサ水着	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013434	0	8347838a83628354837083578383837d	エリッサパジャマ	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013448	0	8347838a83628354836f8358835e8349838b	エリッサバスタオル	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	8001345C	0	8347838a8362835482a882df82a982b5	エリッサおめかし	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013470	0	8347838a83628354978188df	エリッサ浴衣	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013480	0	838983698343	ラナイ	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013488	0	83898369834390859285	ラナイ水着	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013494	0	838983698343837083578383837d	ラナイパジャマ	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	800134A4	0	838983698343836f8358835e8349838b	ラナイバスタオル	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	800134B8	0	83898369834382a882df82a982b5	ラナイおめかし	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	800134C8	0	838983698343978188df	ラナイ浴衣	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	800134D4	0	8370836983568346	パナシェ	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	800134E0	0	837083698356834690859285	パナシェ水着	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	800134F0	0	8370836983568346837083578383837d	パナシェパジャマ	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013504	0	8370836983568346836f8358835e8349838b	パナシェバスタオル	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013518	0	837083698356834682a882df82a982b5	パナシェおめかし	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	8001352C	0	8370836983568346978188df	パナシェ浴衣	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	8001353C	0	8341838b837d	アルマ	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013544	0	8341838b837d938d	アルマ桃	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013550	0	8341838b837d9ef2	アルマ橙	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	8001355C	0	8341838b837d90d4	アルマ赤	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013568	0	8341838b837d8e87	アルマ紫	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013574	0	8341838b837d8d95	アルマ黒	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013580	0	8341838b837d9492	アルマ白	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	8001358C	0	8341838b837d97ce	アルマ緑	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013598	0	8341838b837d834c8383837e	アルマキャミ	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	800135A8	0	8341838b837d978188df	アルマ浴衣	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	800135B4	0	8341838b837d9787	アルマ裸	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	800135C0	0	8341838b837d82a882df82a982b5	アルマおめかし	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	800135D0	0	8341838b837d836f8358835e8349838b	アルマバスタオル	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	800135EC	0	8f5c8eb58dce	十七歳	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	800135FC	0	88ea8eb58dce	一七歳	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013604	0	838f835e838b	ワタル	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013610	0	837d838a8369	マリナ	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	8001361C	0	838f835e838b9583	ワタル父	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013628	0	837d838a83699583	マリナ父	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013638	0	837d8358	マス	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013640	0	838d83628367838f83438389	ロットワイラ	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	8001365C	0	838990b39195	ラ正装	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013668	0	838996ec97c79285	ラ野良着	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013674	0	8374838d83438358905f9583	フロイス神父	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013684	0	8374838d83438358	フロイス	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013690	0	835783838393	ジャン	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	8001369C	0	83568385	シュ	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	800136A8	0	83568385958192699285	シュ普段着	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	800136B4	0	837d836e838d92b79856	マハロ長老	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	800136C0	0	92b79856	長老	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	800136C8	0	8cb39163837d836e838d8f5592b7	元祖マハロ酋長	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	800136D8	0	8cb39163837d836e838d91b082cc8f97	元祖マハロ族の女	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	800136EC	0	8cb39163837d836e838d91b08f97	元祖マハロ族女	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013700	0	8cb39163837d836e838d82cc8f97	元祖マハロの女	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013714	0	8cb39163837d836e838d91b082cc8f97	元祖マハロ族の女	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013728	0	8cb39163837d836e838d91b08f97	元祖マハロ族女	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	8001373C	0	8cb39163837d836e838d82cc8f97	元祖マハロの女	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013758	0	838d8362835e	ロッタ	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013760	0	838a836283678393	リットン	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	8001376C	0	834a8343	カイ	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013774	0	838b838b	ルル	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	8001377C	0	838a83628360838283938368	リッチモンド	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	8001378C	0	835783878393	ジョン	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013794	0	837b837596ea	ボブ爺	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	8001379C	0	8343838b834a82cc92b28bb38e74	イルカの調教師	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	800137AC	0	92b28bb38e74	調教師	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	800137B4	0	837283938353	ビンゴ	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	800137C0	0	838f836283508393	ワッケン	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	800137CC	0	83608393	チン	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	800137D4	0	837483428349946b	フィオ婆	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	800137E0	0	8cc38a94834b	古株ガ	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	800137E8	0	83668342	ディ	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	800137F4	0	83668342	ディ	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	800137FC	0	905695c4837c	新米ポ	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013814	0	8367839392ac92b7	トン町長	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013824	0	83678393	トン	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	8001382C	0	95f390ce8fa4838d83938368	宝石商ロンド	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	8001383C	0	838d83938368	ロンド	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013844	0	8f979286	女中	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	8001384C	0	8f979286	女中	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013854	0	91448fe682e8	船乗り	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	8001385C	0	91e58d48	大工	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013864	0	82a88c5a82b382f1	お兄さん	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013870	0	82a88c5a82b382f1	お兄さん	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	8001387C	0	82a88e6f82b382f1	お姉さん	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013888	0	82a88e6f82b382f1	お姉さん	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013894	0	82a882b682b382f1	おじさん	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	800138A0	0	82a882b682b382f1	おじさん	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	800138AC	0	82a882b682b382f1	おじさん	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	800138B8	0	82a882ce82b382f1	おばさん	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	800138C4	0	82a882ce82b382f1	おばさん	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	800138D0	0	82a882ce82b382f1	おばさん	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	800138DC	0	82a882b682a282b382f1	おじいさん	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	800138EC	0	82a882ce82a082b382f1	おばあさん	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	800138FC	0	82a882ce82a082b382f1	おばあさん	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	8001390C	0	926a82cc8e71	男の子	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013918	0	926a82cc8e71	男の子	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013920	0	926a82cc8e71	男の子	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	8001392C	0	8f9782cc8e71	女の子	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013938	0	8f9782cc8e71	女の子	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013940	0	8f9782cc8e71	女の子	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	8001394C	0	83688362834f89ae93588ee5	ドッグ屋店主	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	8001395C	0	8e4789dd89ae93588ee5	雑貨屋店主	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013968	0	905f9583	神父	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013970	0	837d836e838d91b082cc90ed8e6d	マハロ族の戦士	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013984	0	90ed8e6d	戦士	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	8001398C	0	837d836e838d90ed8e6d	マハロ戦士	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013998	0	837d836e838d91b082cc90ed8e6d	マハロ族の戦士	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	800139AC	0	90ed8e6d	戦士	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	800139B4	0	837d836e838d91b082cc90ed8e6d	マハロ族の戦士	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	800139C8	0	90ed8e6d	戦士	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	800139D0	0	837d836e838d91b082cc8f97	マハロ族の女	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	800139E0	0	837d836e838d91b082cc8f97	マハロ族の女	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	800139F0	0	837d836e838d91b082cc8f97	マハロ族の女	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013A00	0	837d836e838d91b082cc9856906c	マハロ族の老人	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013A10	0	837d836e838d91b082cc98568f97	マハロ族の老女	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013A20	0	837d836e838d91b082cc926a82cc8e71	マハロ族の男の子	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013A34	0	837d836e838d91b082cc8f9782cc8e71	マハロ族の女の子	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013A48	0	838c83498393948e8e6d	レオン博士	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013A54	0	838c83498393	レオン	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013A5C	0	8eb78e96837e8385	執事ミュ	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013A6C	0	837e8385	ミュ	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013A78	0	838b834a	ルカ	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013A80	0	8a4397b3	海竜	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013A88	0	8e718a4397b3	子海竜	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013A90	0	8e718b9f837e83898393835f	子供ミランダ	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013AA0	0	8e718b9f837d	子供マ	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013AA8	0	83568385	シュ	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013AB0	0	837e83898393835f9583	ミランダ父	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013ABC	0	8b4c8ed2	記者	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013AC4	0	935888f5	店員	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013ACC	0	935888f5	店員	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013AD8	0	8e718b9f	子供	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013AE0	0	82b182c782e0	こども	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013AEA	0	9a7d8fce	嘲笑	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013AF6	0	8fc682ea	照れ	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013B02	0	937b82e8	怒り	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013B0E	0	83808362	ムッ	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013B1A	0	82b782cb82e9	すねる	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013B26	0	8d6c82a682e9	考える	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013B32	0	956e8c8c	貧血	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013B3E	0	8d5182c482e9	慌てる	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013B4A	0	978e925f	落胆	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013B56	0	8341838b837d	アルマ	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013B62	0	90b39195	正装	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013B6E	0	96ec97c79285	野良着	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013B7A	0	958192699285	普段着	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013BF2	0	90d496ca	赤面	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	80013BFE	0	97e282e28abe	冷や汗	portrait and expression asset names that event commands match by bytes, not text on screen
+happy	800170F4	0	89bd82a993c782dd82b182f182c582a282e9	何か読みこんでいる	developer warnings passed to debug printf calls (loading, map data, too many dolphins)
+happy	80017122	0	835e82aa82a082e882dc82b982f1	タがありません	developer warnings passed to debug printf calls (loading, map data, too many dolphins)
+happy	80017138	0	8c788d90	警告	developer warnings passed to debug printf calls (loading, map data, too many dolphins)
+happy	80017142	0	8343838b834a82f08adc82df82c488ea89e696ca82c9955c8ea689c2945c82c8906c909482cd8ea995aa82f08adc82df	イルカを含めて一画面に表示可能な人数は自分を含め	developer warnings passed to debug printf calls (loading, map data, too many dolphins)
+happy	80017176	0	906c82c582b7	人です	developer warnings passed to debug printf calls (loading, map data, too many dolphins)
+happy	8001719C	0	8c788d90	警告	developer warnings passed to debug printf calls (loading, map data, too many dolphins)
+happy	800171A6	0	88ea89e696ca82c9955c8ea689c2945c82c8906c909482cd8ea995aa82f08adc82df	一画面に表示可能な人数は自分を含め	developer warnings passed to debug printf calls (loading, map data, too many dolphins)
+happy	800171CC	0	906c82c582b7	人です	developer warnings passed to debug printf calls (loading, map data, too many dolphins)
+happy	80017458	0	8b7e8dcf8f88927594ad93ae	救済処置発動	developer trace passed to a debug printf
+happy	80017850	0	957394ad9265	不発弾	old slot of exe:80017850, moved; same stale-reference check
+happy	80017874	0	89f382b582bd	壊した	old slot of exe:80017850, moved; same stale-reference check
+happy	80017B40	0	8358834e838a8376836782cc8ff08c8f82aa8349	スクリプトの条件がオ	developer script-error text outside every drawn string pool
+happy	80017B5A	0	82b582c482a282e989c2945c90ab82aa82a082e882dc82b7	している可能性があります	developer script-error text outside every drawn string pool
+happy	800182FC	0	8d8290ab945c9085928696b390fc	高性能水中無線	old slot of exe:800182FC, moved; same stale-reference check
+happy	8001841C	0	8dbb8e5282d982e8	砂山ほり	old slot of exe:8001841C, moved; same stale-reference check
+happy	8001A06F	0	8ea08a83	滋潟	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8001A12D	0	92478c7e	竪鯨	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8001A81F	0	948093c2	楳督	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8001A84B	0	947c93c3	培禿	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8001A8B7	0	948493a3	売謄	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8001AA0F	0	946e9363	馬田	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8001AA5F	0	94709363	廃田	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8001BA3F	0	8fd09343	紹鼎	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8001BA95	0	93448ce0	泥呉	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8001BB39	0	93458ce0	摘呉	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8001BCA9	0	93488ce0	滴呉	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8001BD45	0	93488ce0	滴呉	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8001BDDF	0	8fd09348	紹滴	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8001C3A7	0	909895a2	据覆	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8001C493	0	8da89543	昏匹	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8001C6CF	0	8c4ce163	鍬當	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8001C711	0	95438cf0	匹交	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8001C77B	0	8ea89544	耳疋	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8001CF0D	0	95448ce8	疋瑚	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8001D039	0	95448ce8	疋瑚	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8001D091	0	95448ce8	疋瑚	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8001D9A5	0	e1448e45	瓮殺	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8001E0B7	0	965ee1c2	某眥	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8001E15B	0	945ee1c4	膿眛	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8001E1C7	0	945ae163	濃當	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8001E299	0	96468c93	芳兼	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8001E383	0	945ee1c4	膿眛	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8001E514	0	e69593a4e695	謨豆謨	not text: code or table bytes that happen to decode as 3 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8001E639	0	96448c67	縫携	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8001E649	0	e1448c89	瓮潔	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8001E66B	0	8fd09562	紹秒	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8001E6A3	0	8f5ce145	十瓲	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8001E77F	0	8e5ae165	算疇	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8001E8F1	0	e1448c89	瓮潔	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8001F051	0	e16494e8	疆碑	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	800202B3	0	8f809842	準錬	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8002042F	0	8fb09c6b	床很	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	800205DB	0	8f90998c	署剏	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8002361E	0	e4a4e08d	荀熏	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8002366A	0	e4a4e08d	荀熏	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	80025125	0	ea84946b	黻婆	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	800269D9	0	e7448c73	蹈茎	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	80026BB2	0	93a6e688	逃謌	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	80026F84	0	e4e782a2	蓍い	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8002A78D	0	e7429050	蹌娠	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8002B2D8	0	e4efe38c	蔡繻	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8002B324	0	e4efe38c	蔡繻	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8002C475	0	908290829981	垂垂凵	not text: code or table bytes that happen to decode as 3 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8002C481	0	8c829682	撃魔	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8002D2E5	0	e5448c78	薀警	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8002E703	0	8fdce440	賞隋	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8002E737	0	8fdce440	賞隋	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8002FE8B	0	8c7e9642	鯨烹	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	80030B8D	0	e7458cfc	蹙向	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	80030BF3	0	8fc0e740	沼蹇	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	80031149	0	e2458c5d	礒珪	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	800311B1	0	e2448c6b	礇渓	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	80031301	0	e7448ca8e742	蹈肩蹌	not text: code or table bytes that happen to decode as 3 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	80031FA9	0	e7448ca8e742	蹈肩蹌	not text: code or table bytes that happen to decode as 3 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	80032071	0	e7448ca8e742	蹈肩蹌	not text: code or table bytes that happen to decode as 3 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	800320BD	0	e7448ca8e742	蹈肩蹌	not text: code or table bytes that happen to decode as 3 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	800482D8	0	e043e3a4	澆网	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	80048632	0	e2a0e843	笄錣	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	80048C16	0	82a0e843	あ錣	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	80048E80	0	e843e284	錣邃	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	80048EBC	0	e843e384	錣繖	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	80048F08	0	e843e384	錣繖	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	80048F5C	0	e843e384	錣繖	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	800493F8	0	e443e794	腓逕	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	800497B2	0	82a0e843	あ錣	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	80049B6E	0	82a0e843	あ錣	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	80049E7A	0	82a0e843	あ錣	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8004A372	0	82a0e843	あ錣	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8004A766	0	82a0e843	あ錣	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8004A8F6	0	82a0e843	あ錣	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8004AE8E	0	82a0e843	あ錣	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8004AFDA	0	8994e443	鉛腓	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8004B222	0	82a0e843	あ錣	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8004B268	0	e843e284	錣邃	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8004B2E6	0	82a0e843e284	あ錣邃	not text: code or table bytes that happen to decode as 3 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8004B782	0	82a0e843	あ錣	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8004BA50	0	e243e794	磴逕	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8004BC3C	0	e243e794	磴逕	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8004C106	0	82a0e843	あ錣	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8004C31A	0	82a0e843	あ錣	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8004CC1A	0	82a0e843	あ錣	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8004CC5A	0	82a0e843	あ錣	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8004CDB8	0	9842e78d	錬迯	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8004CF54	0	9842e48d	錬芻	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8004D1D0	0	e0438994	澆鉛	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8004D2EC	0	9842e38c	錬繻	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8004D370	0	9842e38c	錬繻	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8004D538	0	e0438994	澆鉛	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8004D7A4	0	e0438994	澆鉛	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8004E7F2	0	82a0e043	あ澆	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8004E902	0	e78de843	迯錣	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8004EA30	0	9842e48c	錬芟	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8004EA80	0	9842e48c	錬芟	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8004EC0C	0	e0438a94	澆株	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8004EE2E	0	e38e9842	緕錬	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8004EFB8	0	e04382a4	澆う	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8004F09E	0	8994e243e494	鉛磴苳	not text: code or table bytes that happen to decode as 3 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8004F8EE	0	82a0e843	あ錣	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8004FA30	0	e443e794	腓逕	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8004FE3A	0	82a0e843	あ錣	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8004FFEC	0	e0438994	澆鉛	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	80052350	0	e843e386	錣繙	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8005261A	0	e3909842	辮錬	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8005273E	0	e3909842	辮錬	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	800527DC	0	e843e386	錣繙	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	80052864	0	e843e286	錣竊	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	800532D0	0	9842e38c	錬繻	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8005332C	0	9842e48c	錬芟	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	80055804	0	9842e38c	錬繻	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	80055C2C	0	9842e28c	錬竚	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	800565E6	0	8394e959	ヴ餾	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	80065677	0	97d0e76b	厘輒	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	80066E13	0	97d0e76b	厘輒	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	800777F6	0	e88c9842	闌錬	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	800838F3	0	9274e263	稚稍	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8008D5BC	0	e841e58d	錢蜊	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	8008D63C	0	e841e38d	錢纃	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	80098151	0	8e429465	撮覇	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	800A1670	0	e8c9e78c	靄迪	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	800AE590	0	83548374834083438341	サファイア	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AE5BC	0	83418389837d8393836883898be089dd	アラマンドラ金貨	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AE5E8	0	90ce89bc96ca	石仮面	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AE614	0	8cc393a98ea58aed	古陶磁器	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AE640	0	83708362836783938356838a	パットンシリ	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AE66C	0	837d836e838d82cc90af8ca994c2	マハロの星見板	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AE698	0	8be089dd	金貨	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AE6C4	0	8be089f2	金塊	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AE6F0	0	837483468343838d8393	フェイロン	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AE71C	0	838a838a834182cc8ef18ffc82e8	リリアの首飾り	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AE748	0	89a489c682cc904391e4	王家の燭台	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AE774	0	836e8393837d	ハンマ	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AE7A0	0	835683838378838b	シャベル	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AE7CC	0	834783938351	エンゲ	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AE7D4	0	8357838a8393834f	ジリング	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AE7F8	0	8d6397b49871	皇龍碗	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AE824	0	8cc382a28d718a4393fa8e8f	古い航海日誌	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AE850	0	8375838b	ブル	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AE856	0	8389834f	ラグ	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AE87C	0	838b8372	ルビ	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AE8A8	0	835f83438384838283938368	ダイヤモンド	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AE8D4	0	908592868f65	水中銃	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AE900	0	8a438cd382b582e582a4	海胡しょう	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AE92C	0	89a98be082cc918d93fc82ea8e95	黄金の総入れ歯	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AE958	0	8353838082c882aa82ae82c2	ゴムながぐつ	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AE984	0	837d836e838d93798aed	マハロ土器	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AE9B0	0	82a89283	お茶	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AE9DC	0	83548389837d8393835f	サラマンダ	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AEA08	0	8354838b8378	サルベ	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AEA10	0	83578abf95fb	ジ漢方	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AEA34	0	905e8eec	真珠	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AEA60	0	837a834e8354834382cc94c596d8	ホクサイの版木	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AEA8C	0	8be08dbd	金鎖	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AEAB8	0	837e838982cc8a4c8a6b	ミラの貝殻	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AEAE4	0	90a28b499696838f83438393	世紀末ワイン	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AEB10	0	95738e768b6382c88d8196d8	不思議な香木	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AEB3C	0	89a489c682cc8e7797d6	王家の指輪	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AEB68	0	837d838a836982cc8ef18ffc82e8	マリナの首飾り	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AEB94	0	83898369834382cc8349834a838a8369	ラナイのオカリナ	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AEBC0	0	90c293ba82cc838d8355838a8349	青銅のロザリオ	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AEBEC	0	83818382	メモ	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AEC18	0	83828393836882cc836983438374	モンドのナイフ	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AEC44	0	83458354834d82cc92998be094a0	ウサギの貯金箱	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AEC70	0	8343838b834a82cc90ce919c	イルカの石像	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AEC9C	0	90c382a982c88349838b8353	静かなオルゴ	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AECC8	0	89ce8d9590ce	火黒石	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AECF4	0	8a438cb490ce	海原石	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AED20	0	8cc38d7a90ce	古鉱石	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AED4C	0	8cc391e382cc834b838983588aed	古代のガラス器	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AED78	0	8bb097b382cc9791	恐竜の卵	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AEDA4	0	8a4397b382cc89bb90ce	海竜の化石	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AEDD0	0	83498370	オパ	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AEDFC	0	83678370	トパ	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AEE28	0	93fa8e9e8c76	日時計	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AEE54	0	834e838b834e835882cc8f97905f	クルクスの女神	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AEE84	0	835f82d182f1	ダびん	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AEEAC	0	92be96d982cc93738e73	沈黙の都市	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AEEB8	0	8f898d65	初稿	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AEED8	0	8cc388c9969c97a2	古伊万里	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AEF04	0	8eaa8a4794a0	蒔絵箱	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AEF30	0	91e590b993b082cc835e8343838b	大聖堂のタイル	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AEF5C	0	8f6482a290ce8d7094c2	重い石膏板	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AEF88	0	928690a282cc96bc89e6	中世の名画	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AEFB4	0	926e8b858b56	地球儀	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AEFE0	0	89698b7682cc969c89d88bbe	永久の万華鏡	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AF00C	0	83688341836d8375	ドアノブ	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AF038	0	8bf382ab89c682cc83688341836d8375	空き家のドアノブ	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AF064	0	8a43976d965d89938bbe	海洋望遠鏡	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AF090	0	8375838a834c82cc82a882e082bf82e1	ブリキのおもちゃ	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AF0BC	0	8cc382a28d8190859572	古い香水瓶	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AF0E8	0	90af8c5e8347839383578393	星型エンジン	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AF114	0	8cc391e3837d836e838d82cc90ce967b	古代マハロの石本	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AF140	0	83728385	ビュ	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AF14A	0	834a83748346	カフェ	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AF16C	0	8d4b895e82cc92fb9353	幸運の蹄鉄	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AF198	0	914482cc83538393834f	船のゴング	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AF1C4	0	82a282a982e8	いかり	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AF1F0	0	836e838b834e8343839382cc8fe0	ハルクインの鐘	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AF21C	0	83898393835e8393	ランタン	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AF274	0	8cb682cc83658366834283788341	幻のテディベア	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AF2A0	0	8dbb8e9e8c76	砂時計	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AF2CC	0	918091c797d6	操舵輪	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AF2F8	0	8341838b837d834383678d7a90ce	アルマイト鉱石	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AF324	0	8bad895e82cc835483438352838d	強運のサイコロ	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AF350	0	8341838983578393838983938376	アラジンランプ	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AF37C	0	837c836783898372	ポトラビ	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AF3A8	0	97bf979d92b783748389834383708393	料理長フライパン	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AF3D4	0	8cc3914b	古銭	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AF400	0	89f992868e9e8c76	懐中時計	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AF42C	0	837683898360836989f2	プラチナ塊	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AF458	0	82c882c282a982b582a28ee88e86	なつかしい手紙	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AF484	0	8e7782ca82ab	指ぬき	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AF4B0	0	95738e768b6382c896f2	不思議な薬	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AF4DC	0	916395ea82cc8be290488aed	祖母の銀食器	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AF508	0	837d836e835283698367	マハコナト	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AF514	0	83658380	テム	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AF534	0	8376838a8393835a83588356	プリンセスシ	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AF560	0	93f882cc9650	虹の鳳	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AF58C	0	82e682ad82ed82a982e782c882a28eed	よくわからない種	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AF5B8	0	8384834a8393	ヤカン	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AF5E4	0	90859286834a83818389	水中カメラ	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AF610	0	8be289dd	銀貨	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AF63C	0	97da979e82cc8ef09572	瑠璃の酒瓶	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AF668	0	95738e768b6382c890858fbb8bca	不思議な水晶玉	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AF694	0	8cc391e382cc88f38fcd	古代の印章	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AF6C0	0	93569489	天秤	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AF6EC	0	8cc382a283418343838d8393	古いアイロン	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AF718	0	8374834a8371838c	フカヒレ	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AF744	0	8368838a838b	ドリル	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AF770	0	908592869364904d8b40	水中電信機	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AF79C	0	9254926d8b40	探知機	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AF7C8	0	837b8367838b838c835e	ボトルレタ	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AF7F4	0	92e98d918f918ac8	帝国書簡	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AF820	0	837d836e838d82cc905f82b382dc	マハロの神さま	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AF84C	0	8343838b834a82cc919c	イルカの像	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AF878	0	838f835e838b82cc837483428393	ワタルのフィン	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AF8A8	0	839382cc93fa8b4c	ンの日記	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AF8D0	0	838a8385	リュ	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AF8D6	0	8357838c837c	ジレポ	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AF8FC	0	8f8388a482cc83608387	純愛のチョ	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AF928	0	837c8367838982cc8ef18ffc82e8	ポトラの首飾り	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AF954	0	838f83438384	ワイヤ	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AF980	0	957394ad9265	不発弾	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AF9AC	0	8343838b834a82cc90ce919c	イルカの石像	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AF9D8	0	8343838b834a82cc90ce919c	イルカの石像	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AFA04	0	8ee88e86	手紙	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AFA5C	0	8e5f9166837b83938378	酸素ボンベ	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AFA88	0	8e5f9166837b83938378	酸素ボンベ	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AFAB4	0	8e5f9166837b83938378	酸素ボンベ	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AFAE0	0	8e5f9166837b83938378	酸素ボンベ	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AFB0C	0	8be089dd82cc91dc	金貨の袋	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AFB38	0	8bba94978ff3	脅迫状	item records keep their old name field (stats follow it); the game reads names from the table in KANJI.OUT
+happy	800AFF64	0	838f835e838b82cc82dd	ワタルのみ	party record labels, no reader found (docs/re/english.md)
+happy	800AFF72	0	837d838a8369	マリナ	party record labels, no reader found (docs/re/english.md)
+happy	800AFF80	0	838983698343	ラナイ	party record labels, no reader found (docs/re/english.md)
+happy	800AFF8E	0	837e83898393835f	ミランダ	party record labels, no reader found (docs/re/english.md)
+happy	800AFF9C	0	838d835683668342	ロシディ	party record labels, no reader found (docs/re/english.md)
+happy	800AFFAA	0	8347838a83628354	エリッサ	party record labels, no reader found (docs/re/english.md)
+happy	800AFFC6	0	8341838b837d	アルマ	party record labels, no reader found (docs/re/english.md)
+happy	800AFFD4	0	8370836983568346	パナシェ	party record labels, no reader found (docs/re/english.md)
+happy	800B6F83	0	82af82be82cd82dc82eb	けだはまろ	not text: code or table bytes that happen to decode as 5 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	800B6F97	0	834683558364837483838392	ェザヅフャヲ	not text: code or table bytes that happen to decode as 6 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	800B6FE4	0	8b859b85	球寉	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	800B7004	0	83869386	ユ宕	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	800B7593	0	82af82be82cd82dc82eb	けだはまろ	not text: code or table bytes that happen to decode as 5 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	800B75A7	0	834683558364837483838392	ェザヅフャヲ	not text: code or table bytes that happen to decode as 6 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	800B75F4	0	8b859b85	球寉	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	800B7614	0	83869386	ユ宕	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	800B7ACB	0	e77582e3	輹ゅ	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+happy	800B7B10	0	8a7d9295	笠瀦	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+otakara	80010495	0	8381836683428341	メディア	disabled staff records, never drawn (docs/re/otakara.md)
+otakara	800104A3	0	834e8358	クス	disabled staff records, never drawn (docs/re/otakara.md)
+otakara	800104B1	0	8376838d83668385	プロデュ	disabled staff records, never drawn (docs/re/otakara.md)
+otakara	800104C5	0	8face056	小澤	disabled staff records, never drawn (docs/re/otakara.md)
+otakara	800104CB	0	95b69546	文彦	disabled staff records, never drawn (docs/re/otakara.md)
+otakara	800104E2	0	90bb8dec	製作	disabled staff records, never drawn (docs/re/otakara.md)
+otakara	800104F8	0	93fa967b83818366834283418376838d834f8389837e8393834f	日本メディアプログラミング	disabled staff records, never drawn (docs/re/otakara.md)
+otakara	80010529	0	835a834a83938368834783438357	セカンドエイジ	disabled staff records, never drawn (docs/re/otakara.md)
+otakara	80010541	0	8376838d83668385	プロデュ	disabled staff records, never drawn (docs/re/otakara.md)
+otakara	80010555	0	967196ec	牧野	disabled staff records, never drawn (docs/re/otakara.md)
+otakara	80010565	0	83668342838c834e835e	ディレクタ	disabled staff records, never drawn (docs/re/otakara.md)
+otakara	8001057F	0	8d6b88ea	耕一	disabled staff records, never drawn (docs/re/otakara.md)
+otakara	80010589	0	8376838d834f8389837d	プログラマ	disabled staff records, never drawn (docs/re/otakara.md)
+otakara	800105A3	0	8d6b88ea	耕一	disabled staff records, never drawn (docs/re/otakara.md)
+otakara	800105AD	0	834f8389837483428362834a	グラフィッカ	disabled staff records, never drawn (docs/re/otakara.md)
+otakara	800105C1	0	92869387	中島	disabled staff records, never drawn (docs/re/otakara.md)
+otakara	800105D9	0	95cf8ab7	変換	disabled staff records, never drawn (docs/re/otakara.md)
+otakara	800105E5	0	92869387	中島	disabled staff records, never drawn (docs/re/otakara.md)
+otakara	800105F5	0	96ca8366	面デ	disabled staff records, never drawn (docs/re/otakara.md)
+otakara	800105FB	0	835e90bb8dec	タ製作	disabled staff records, never drawn (docs/re/otakara.md)
+otakara	8001060F	0	8d6b88ea	耕一	disabled staff records, never drawn (docs/re/otakara.md)
+otakara	8001062D	0	914f8bb4	前橋	disabled staff records, never drawn (docs/re/otakara.md)
+otakara	80010633	0	95718d73	敏行	disabled staff records, never drawn (docs/re/otakara.md)
+otakara	8001063D	0	838283558343834e837d8358835e	モザイクマスタ	disabled staff records, never drawn (docs/re/otakara.md)
+otakara	80010651	0	93a191f2	藤沢	disabled staff records, never drawn (docs/re/otakara.md)
+otakara	80010657	0	934f836a	徹ニ	disabled staff records, never drawn (docs/re/otakara.md)
+otakara	80010661	0	8365835883678376838c8343	テストプレイ	disabled staff records, never drawn (docs/re/otakara.md)
+otakara	8001067B	0	8d6b88ea	耕一	disabled staff records, never drawn (docs/re/otakara.md)
+otakara	80010699	0	93a191f2	藤沢	disabled staff records, never drawn (docs/re/otakara.md)
+otakara	8001069F	0	934f836a	徹ニ	disabled staff records, never drawn (docs/re/otakara.md)
+otakara	800106BD	0	92869387	中島	disabled staff records, never drawn (docs/re/otakara.md)
+otakara	800106D8	0	8366836f8362834f	デバッグ	disabled staff records, never drawn (docs/re/otakara.md)
+otakara	800106F8	0	838b836783448345834283938a948eae89ef8ed0	ルトゥウィン株式会社	disabled staff records, never drawn (docs/re/otakara.md)
+otakara	80010724	0	8d468d4c	孝広	disabled staff records, never drawn (docs/re/otakara.md)
+otakara	80010742	0	928696ec	中野	disabled staff records, never drawn (docs/re/otakara.md)
+otakara	80010748	0	8fcb91be984e	祥太朗	disabled staff records, never drawn (docs/re/otakara.md)
+otakara	80010767	0	90ce88e4	石井	disabled staff records, never drawn (docs/re/otakara.md)
+otakara	8001076D	0	97c79754	良裕	disabled staff records, never drawn (docs/re/otakara.md)
+otakara	80010784	0	82e682ad82b182f182c882c682b18ca982c282af82dc82b782cb	よくこんなとこ見つけますね	disabled staff records, never drawn (docs/re/otakara.md)
+otakara	800107A4	0	8da189f182cd8ec08ebf	今回は実質	disabled staff records, never drawn (docs/re/otakara.md)
+otakara	800107B0	0	8f548ad482c58dec90ac82b582dc82b582bd	週間で作成しました	disabled staff records, never drawn (docs/re/otakara.md)
+otakara	800107C8	0	82bb82cc8a8482c982cd8c8b8d5c82e682ad8f6f978882bd82a982c882c6	その割には結構よく出来たかなと	disabled staff records, never drawn (docs/re/otakara.md)
+otakara	800107EC	0	8ca982c282af82bd906c82cd9841978d8cee82a4	見つけた人は連絡乞う	disabled staff records, never drawn (docs/re/otakara.md)
+otakara	80010816	0	96be94fc	明美	disabled staff records, never drawn (docs/re/otakara.md)
+otakara	8001081E	0	88a482b582c482e982e6	愛してるよ	disabled staff records, never drawn (docs/re/otakara.md)
+otakara	8001087E	0	8da193fa82cd9163958382cc88ea8efc8af5	今日は祖父の一周忌	disabled staff records, never drawn (docs/re/otakara.md)
+otakara	800108B8	0	89ef8ed082c982c4	会社にて	disabled staff records, never drawn (docs/re/otakara.md)
+otakara	80021FF8	0	e86a9486	鑠陪	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+otakara	80030C16	0	e78c91c7	迪舵	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+otakara	8003C362	0	e2ace1f0	筮碣	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+otakara	8003C652	0	82ac9ef1	ぎ橢	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+otakara	8003F509	0	e1428c82	瓧撃	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+otakara	8003F6B9	0	e0428ce8	滷瑚	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+otakara	8003F6E9	0	e0428ce8	滷瑚	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+otakara	8003F719	0	e0428ce8	滷瑚	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+otakara	8003F77D	0	e0428ce8	滷瑚	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+otakara	8003F7AD	0	e0428ce8	滷瑚	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+otakara	8003F7DD	0	e0428ce8	滷瑚	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+otakara	8003F8E9	0	e0638ca5	瀋硯	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+otakara	8003F8F9	0	e0848c4f	焙薫	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+otakara	8003FCA5	0	e1848c77	痲詣	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+otakara	8003FDD1	0	e1428ce0	瓧呉	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+otakara	8003FEE5	0	e1428cd0	瓧糊	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+otakara	8004097D	0	e2638c80	稍劇	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+otakara	8004098D	0	e2428c43	磽靴	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+otakara	80040F51	0	e2428c43	磽靴	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+otakara	80041519	0	e2e78c80	粡劇	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+otakara	80041DB5	0	e2428cc8	磽己	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+otakara	8004236D	0	e5638c80	蘢劇	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+otakara	800427AD	0	e5428cd8	蕋鈷	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+otakara	80042A51	0	e2b58e80	箏死	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+otakara	80042B8D	0	e2948e80	笏死	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+otakara	80042CC9	0	e2b58e80	箏死	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+otakara	8004FCB9	0	e2428cb0	磽顕	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+otakara	800573D0	0	8e748c95	師剣	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+otakara	8005CF1B	0	82af82be82cd82dc82eb	けだはまろ	not text: code or table bytes that happen to decode as 5 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+otakara	8005CF2F	0	834683558364837483838392	ェザヅフャヲ	not text: code or table bytes that happen to decode as 6 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+otakara	8005CF7C	0	8b859b85	球寉	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+otakara	8005CF9C	0	83869386	ユ宕	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+otakara	800610B8	0	e6fb89f0e0fb8af0	踴解瓔嬉	not text: code or table bytes that happen to decode as 4 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+otakara	800610E6	0	9bf09dfb9df097fb9ff091fb	幤暾晰練溟蛸	not text: code or table bytes that happen to decode as 6 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+otakara	80061506	0	92f3e8f596f3e3f59af3	汀頷訳脉奕	not text: code or table bytes that happen to decode as 5 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+otakara	80061554	0	8df5e2f388f5e7f3	索糒員銛	not text: code or table bytes that happen to decode as 4 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+otakara	800616D0	0	e7f388f5e2f38df5	銛員糒索	not text: code or table bytes that happen to decode as 4 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+otakara	8006171C	0	9af3e3f596f3e8f592f3	奕脉訳頷汀	not text: code or table bytes that happen to decode as 5 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+otakara	80061B3A	0	91fb9ff097fb9df09dfb9bf0	蛸溟練晰暾幤	not text: code or table bytes that happen to decode as 6 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+otakara	80061B6C	0	8af0e0fb89f0e6fb	嬉瓔解踴	not text: code or table bytes that happen to decode as 4 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+otakara	80063B3F	0	e77582e3	輹ゅ	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+otakara	80063B84	0	8a7d9295	笠瀦	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+otakara	80064C6F	0	82af82be82cd82dc82eb	けだはまろ	not text: code or table bytes that happen to decode as 5 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+otakara	80064C83	0	834683558364837483838392	ェザヅフャヲ	not text: code or table bytes that happen to decode as 6 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+otakara	80064CD0	0	8b859b85	球寉	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+otakara	80064CF0	0	83869386	ユ宕	not text: code or table bytes that happen to decode as 2 Shift-JIS characters; no pointer word or lui/addiu pair forms this address
+otakara	8001050E	18	8393408347838d8371964283	塔ァエロ牧ィ	disabled staff records, never drawn (docs/re/otakara.md)
+otakara	80010520	4	40835b8345834a8368834383	ァゼウカドイ	disabled staff records, never drawn (docs/re/otakara.md)
+otakara	80010530	18	6883768346966683468f7683468f4f834692	ドプ芳デ洲プ洲グ巽	disabled staff records, never drawn (docs/re/otakara.md)
+otakara	8001055A	18	408f4e83408d8983408d4283	宗ク后ラ后ィ	disabled staff records, never drawn (docs/re/otakara.md)
+happy	word	0	81698db69286816a	（左中）	stage label before the quote (position or face); unquoted tokens are never drawn (docs/re/happy-text.md)
+happy	word	0	816989459286816a	（右中）	stage label before the quote (position or face); unquoted tokens are never drawn (docs/re/happy-text.md)
+happy	0030.TXT:76	0	5345545f434841524120837d838a83698358834a815b836781698bc182ab816a2081698db69286816a20	SET_CHARA マリナスカート（驚き） （左中） 	speaker and face written without a space; unquoted tokens are never drawn (docs/re/happy-text.md)
+happy	0037.TXT:138	0	53455f504c4159208e9e8ad48c6f89df89b9	SE_PLAY 時間経過音	sound or item asset name a command matches by bytes, never drawn
+happy	0037.TXT:149	0	5345545f434841524120222281698db69286816a20	SET_CHARA ""（左中） 	position label after a quoted picture name, never drawn (tools/extract.py skips this command)
+happy	0037.TXT:246	0	5345545f434841524120838b815b838a815b816989459286816a20	SET_CHARA ルーリー（右中） 	speaker and face written without a space; unquoted tokens are never drawn (docs/re/happy-text.md)
+happy	word	0	816996da95c282b6816a	（目閉じ）	stage label before the quote (position or face); unquoted tokens are never drawn (docs/re/happy-text.md)
+happy	word	0	81698cfb95c282b6816a	（口閉じ）	stage label before the quote (position or face); unquoted tokens are never drawn (docs/re/happy-text.md)
+happy	word	0	816994df82b582a229	（悲しい)	stage label before the quote (position or face); unquoted tokens are never drawn (docs/re/happy-text.md)
+happy	word	0	81698db6816a	（左）	stage label before the quote (position or face); unquoted tokens are never drawn (docs/re/happy-text.md)
+happy	word	0	81699286816a	（中）	stage label before the quote (position or face); unquoted tokens are never drawn (docs/re/happy-text.md)
+happy	word	0	81698945816a	（右）	stage label before the quote (position or face); unquoted tokens are never drawn (docs/re/happy-text.md)
+happy	word	0	81698fc682ea29	（照れ)	stage label before the quote (position or face); unquoted tokens are never drawn (docs/re/happy-text.md)
+happy	word	0	816990d496ca29	（赤面)	stage label before the quote (position or face); unquoted tokens are never drawn (docs/re/happy-text.md)
+happy	10022.TXT:1	0	3920222220222220228350838b8376837c83438393836781458356815b83598341834322	9 "" "" "ケルプポイント・シーズアイ"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:2	0	3139202222202222202291e693f182cc8356815b8359834183438bdf95d322	19 "" "" "第二のシーズアイ近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:3	0	3239202222202222202290b691a7926e957396be22	29 "" "" "生息地不明"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:4	0	3133202222202222202290b9837483898393834e838a83938d868bdf95d322	13 "" "" "聖フランクリン号近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:5	0	302022222022222022836e838b834e834383938bdf95d322	0 "" "" "ハルクイン近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:6	0	3131202222202222202290b9837483898393834e838a83938d868bdf95d322	11 "" "" "聖フランクリン号近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:7	0	3120222220222220228370815b834c836283678bdf95d322	1 "" "" "パーキット近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:8	0	313620222220222220228a4392ea93b48c8a8bdf95d322	16 "" "" "海底洞穴近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:9	0	3520222220222220228370834383688f9493878bdf95d322	5 "" "" "パイド諸島近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:10	0	3920222220222220228350838b8376837c8343839383678bdf95d322	9 "" "" "ケルプポイント近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:11	0	3233202222202222202289698b7682cc93878bdf95d322	23 "" "" "永久の島近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:12	0	3234202222202222202289698b7682cc93878bdf95d322	24 "" "" "永久の島近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:13	0	3120222220222220228370815b834c836283678bdf95d322	1 "" "" "パーキット近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:14	0	3138202222202222202291e58a4390ed8cc390ed8fea95748bdf22	18 "" "" "大海戦古戦場付近"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:15	0	3231202222202222202291e58a4390ed8cc390ed8fea95748bdf22	21 "" "" "大海戦古戦場付近"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:16	0	3320222220222220228370834383688f9493878bdf95d322	3 "" "" "パイド諸島近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:17	0	3235202222202222202289698b7682cc93878bdf95d322	25 "" "" "永久の島近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:18	0	3520222220222220228370834383688f9493878bdf95d322	5 "" "" "パイド諸島近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:19	0	3138202222202222202296b682cc8a438bdf95d322	18 "" "" "霧の海近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:20	0	3235202222202222202289698b7682cc93878bdf95d322	25 "" "" "永久の島近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:21	0	302022222022222022836e838b834e834383938bdf95d322	0 "" "" "ハルクイン近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:22	0	3235202222202222202289698b7682cc93878bdf95d322	25 "" "" "永久の島近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:23	0	3233202222202222202289698b7682cc93878bdf95d322	23 "" "" "永久の島近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:24	0	3131202222202222202290b9837483898393834e838a83938d868bdf95d322	11 "" "" "聖フランクリン号近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:25	0	313720222220222220228a4392ea93b48c8a8bdf95d322	17 "" "" "海底洞穴近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:26	0	3120222220222220228370815b834c836283678bdf95d322	1 "" "" "パーキット近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:27	0	3330202222202222202290b691a7926e957396be22	30 "" "" "生息地不明"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:28	0	32372022222022222022835683838352834b834382cc905822	27 "" "" "シャコガイの森"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:29	0	302022222022222022836e838b834e834383938bdf95d322	0 "" "" "ハルクイン近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:30	0	3620222220222220228370834383688f9493878bdf95d322	6 "" "" "パイド諸島近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:31	0	3236202222202222202289698b7682cc93878bdf95d322	26 "" "" "永久の島近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:32	0	3120222220222220228370815b834c836283678bdf95d322	1 "" "" "パーキット近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:33	0	3232202222202222202289698b7682cc93878bdf95d322	22 "" "" "永久の島近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:34	0	302022222022222022836e838b834e834383938bdf95d322	0 "" "" "ハルクイン近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:35	0	32372022222022222022835683838352834b834382cc90588bdf95d322	27 "" "" "シャコガイの森近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:36	0	313920222220222220228a4392ea88e290d58bdf8a4322	19 "" "" "海底遺跡近海"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:37	0	32372022222022222022835683838352834b834382cc90588bdf95d322	27 "" "" "シャコガイの森近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:38	0	3235202222202222202289698b7682cc93878bdf95d322	25 "" "" "永久の島近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:39	0	302022222022222022836e838b834e834383938bdf95d322	0 "" "" "ハルクイン近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:40	0	302022222022222022836e838b834e834383938bdf95d322	0 "" "" "ハルクイン近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:41	0	3320222220222220228370834383688f9493878bdf95d322	3 "" "" "パイド諸島近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:42	0	3120222220222220228370815b834c836283678bdf95d322	1 "" "" "パーキット近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:43	0	3233202222202222202289698b7682cc93878bdf95d322	23 "" "" "永久の島近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:44	0	3120222220222220228370815b834c836283678bdf95d322	1 "" "" "パーキット近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:45	0	3233202222202222202289698b7682cc93878bdf95d322	23 "" "" "永久の島近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:46	0	3220222220222220228370834383688f9493878bdf95d322	2 "" "" "パイド諸島近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:47	0	313620222220222220228370834383688f9493878bdf95d322	16 "" "" "パイド諸島近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:48	0	3235202222202222202289698b7682cc93878bdf95d322	25 "" "" "永久の島近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:49	0	3233202222202222202289698b7682cc93878bdf95d322	23 "" "" "永久の島近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:50	0	302022222022222022836e838b834e834383938bdf95d322	0 "" "" "ハルクイン近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:51	0	3120222220222220228370815b834c836283678bdf95d322	1 "" "" "パーキット近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:52	0	3420222220222220228370834383688f9493878bdf95d322	4 "" "" "パイド諸島近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:53	0	313920222220222220228a4392ea88e290d58bdf8a4322	19 "" "" "海底遺跡近海"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:54	0	3320222220222220228370834383688f9493878bdf95d322	3 "" "" "パイド諸島近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:55	0	302022222022222022836e838b834e834383938bdf95d322	0 "" "" "ハルクイン近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:56	0	302022222022222022836e838b834e834383938bdf95d322	0 "" "" "ハルクイン近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:57	0	3234202222202222202289698b7682cc93878bdf95d322	24 "" "" "永久の島近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:58	0	372022222022222022837d8393835e836f838c815b95748bdf22	7 "" "" "マンタバレー付近"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:59	0	393920222220222220228dbb956c82cc82a082e98a438add22	99 "" "" "砂浜のある海岸"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:60	0	302022222022222022836e838b834e834383938bdf95d322	0 "" "" "ハルクイン近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:61	0	32372022222022222022835683838352834b834382cc905822	27 "" "" "シャコガイの森"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:62	0	3120222220222220228370815b834c836283678bdf95d322	1 "" "" "パーキット近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:63	0	302022222022222022836e838b834e834383938bdf95d322	0 "" "" "ハルクイン近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:64	0	302022222022222022836e838b834e834383938bdf95d322	0 "" "" "ハルクイン近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:65	0	3120222220222220228370815b834c836283678bdf95d322	1 "" "" "パーキット近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:66	0	3220222220222220228370834383688f9493878bdf95d322	2 "" "" "パイド諸島近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:67	0	3131202222202222202290b9837483898393834e838a83938d868bdf95d322	11 "" "" "聖フランクリン号近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:68	0	3120222220222220228370815b834c836283678bdf95d322	1 "" "" "パーキット近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:69	0	3233202222202222202289698b7682cc93878bdf95d322	23 "" "" "永久の島近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:70	0	372022222022222022837d8393835e836f838c815b95748bdf22	7 "" "" "マンタバレー付近"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:71	0	313920222220222220228a4392ea88e290d58bdf8a4322	19 "" "" "海底遺跡近海"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:72	0	302022222022222022836e838b834e834383938bdf95d322	0 "" "" "ハルクイン近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:73	0	323020222220222220228a4392ea88e290d58bdf8a4322	20 "" "" "海底遺跡近海"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:74	0	3120222220222220228370815b834c836283678bdf95d322	1 "" "" "パーキット近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:75	0	3120222220222220228370815b834c836283678bdf95d322	1 "" "" "パーキット近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:76	0	3134202222202222202290b9837483898393834e838a83938d868bdf95d322	14 "" "" "聖フランクリン号近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:77	0	3132202222202222202290b9837483898393834e838a83938d868bdf95d322	12 "" "" "聖フランクリン号近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:78	0	302022222022222022836e838b834e834383938bdf95d322	0 "" "" "ハルクイン近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:79	0	3138202222202222202296b682cc8a438efc95d322	18 "" "" "霧の海周辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:80	0	3231202222202222202291e58a4390ed8cc390ed8fea8bdf95d322	21 "" "" "大海戦古戦場近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:81	0	3232202222202222202289698b7682cc93878bdf95d322	22 "" "" "永久の島近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:82	0	3138202222202222202296b682cc8a438efc95d322	18 "" "" "霧の海周辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:83	0	3231202222202222202291e58a4390ed8cc390ed8fea8bdf95d322	21 "" "" "大海戦古戦場近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:84	0	302022222022222022836e838b834e834383938bdf95d322	0 "" "" "ハルクイン近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:85	0	3236202222202222202289698b7682cc93878bdf95d322	26 "" "" "永久の島近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:86	0	3120222220222220228370815b834c836283678bdf95d322	1 "" "" "パーキット近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:87	0	3020222220222220228370815b834c836283678bdf95d322	0 "" "" "パーキット近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:88	0	3020222220222220228370815b834c836283678bdf95d322	0 "" "" "パーキット近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:89	0	3920222220222220228350838b8376837c83438393836722	9 "" "" "ケルプポイント"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:90	0	323820222220222220228a4392ea83738389837e8362836822	28 "" "" "海底ピラミッド"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:91	0	313020222220222220228350838b8376837c83438393836722	10 "" "" "ケルプポイント"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:92	0	313020222220222220228350838b8376837c83438393836722	10 "" "" "ケルプポイント"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:93	0	3220222220222220228370834383688f9493878bdf95d322	2 "" "" "パイド諸島近辺"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:94	0	32372022222022222022835683838352834b834382cc905822	27 "" "" "シャコガイの森"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:95	0	3135202222202222202290b9837483898393834e838a83938d8693e022	15 "" "" "聖フランクリン号内"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:96	0	382022222022222022837d8393835e836f838c815b95748bdf22	8 "" "" "マンタバレー付近"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:97	0	382022222022222022837d8393835e836f838c815b95748bdf22	8 "" "" "マンタバレー付近"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	10022.TXT:98	0	333120222220222220228a4392ea83738389837e8362836822	31 "" "" "海底ピラミッド"	the encyclopedia's habitat string, never drawn (docs/re/english.md)
+happy	1080.TXT:20	0	5241574d53475f44524157203838203030464e463030312e74696d204d53475f4452415720838f835e838b2081698fc682ea816a2022224d53475f4452415720838f835e838b2081698fc682ea816a208250202222	RAWMSG_DRAW 88 00FNF001.tim MSG_DRAW ワタル （照れ） ""MSG_DRAW ワタル （照れ） １ ""	original commands run together on one line: command operands, never drawn (quotes are translated)
+happy	word	0	288db6928629	(左中)	stage label before the quote (position or face); unquoted tokens are never drawn (docs/re/happy-text.md)
+happy	word	0	288945928629	(右中)	stage label before the quote (position or face); unquoted tokens are never drawn (docs/re/happy-text.md)
+happy	word	0	2892ca8fed29	(通常)	stage label before the quote (position or face); unquoted tokens are never drawn (docs/re/happy-text.md)
+happy	15222.TXT:111	0	52415743484152415f4452415720353637203332353820333236312032313431203138544e433030342e74696d2043484152415f44524157208357838383932081698fce8ae7816a2022224d53475f4452415720838f835e838b2081698da282e9816a202222	RAWCHARA_DRAW 567 3258 3261 2141 18TNC004.tim CHARA_DRAW ジャン （笑顔） ""MSG_DRAW ワタル （困る） ""	original commands run together on one line: command operands, never drawn (quotes are translated)
+happy	word	0	81698ae18bbe82c882b5816a	（眼鏡なし）	stage label before the quote (position or face); unquoted tokens are never drawn (docs/re/happy-text.md)
+happy	word	0	816992c38fe3816a	（津上）	stage label before the quote (position or face); unquoted tokens are never drawn (docs/re/happy-text.md)
+happy	15511.TXT:34	0	53455f504c41592083748346815b8368834183458367	SE_PLAY フェードアウト	sound or item asset name a command matches by bytes, never drawn
+happy	15511.TXT:53	0	53455f504c41592083748346815b8368834183458367	SE_PLAY フェードアウト	sound or item asset name a command matches by bytes, never drawn
+happy	15621.TXT:2	0	814081608f5592b782cc89c682c98d7382c182bd8fea8d878142	　～酋長の家に行った場合。	a comment that lost its //: no command word, never drawn
+happy	16152.TXT:23	0	0953455f504c41592083568385838b83568385838b816988df8e4382ea82cc89b9816a	 SE_PLAY シュルシュル（衣擦れの音）	sound or item asset name a command matches by bytes, never drawn
+happy	16161.TXT:47	0	5241574d53475f44524157203832203030464e453030302e74696d204d53475f4452415720838f835e838b2081698bc182ab816a2022224020816982c782a482b582e682a48148814082c682c482e082b282dc82a982b982e940814095b588cd8b4382b682e182c882a282bc81608149816a22	RAWMSG_DRAW 82 00FNE000.tim MSG_DRAW ワタル （驚き） ""@ （どうしよう？　とてもごまかせる@　雰囲気じゃないぞ～！）"	stray text behind a third quote; the engine stops at the second (tools/extract.py TAILS)
+happy	word	0	288bc182ab816a	(驚き）	stage label before the quote (position or face); unquoted tokens are never drawn (docs/re/happy-text.md)
+happy	2810.TXT:49	0	53455f504c4159208e9e8ad48c6f89df89b9	SE_PLAY 時間経過音	sound or item asset name a command matches by bytes, never drawn
+happy	word	0	8169958192ca816a	（普通）	stage label before the quote (position or face); unquoted tokens are never drawn (docs/re/happy-text.md)
+happy	word	0	2894f78fce816a	(微笑）	stage label before the quote (position or face); unquoted tokens are never drawn (docs/re/happy-text.md)
+happy	word	0	81698d6c82a682e9816a81699286816a	（考える）（中）	stage label before the quote (position or face); unquoted tokens are never drawn (docs/re/happy-text.md)
+happy	4710.TXT:92	0	4954454d5f434c4f53452095738e768b6382c896f2	ITEM_CLOSE 不思議な薬	sound or item asset name a command matches by bytes, never drawn
+happy	4712.TXT:30	0	4954454d5f434c4f53452095738e768b6382c896f2	ITEM_CLOSE 不思議な薬	sound or item asset name a command matches by bytes, never drawn
+happy	4713.TXT:33	0	4954454d5f434c4f53452095738e768b6382c896f2	ITEM_CLOSE 不思議な薬	sound or item asset name a command matches by bytes, never drawn
+happy	6240.TXT:23	0	5241574d53475f44524157203834203030464e453031302e74696d204d53475f4452415720838f835e838b2081698bc182ab816a20816990d496ca816a2022224020816982c782a482b582e682a4814840814082b182ea82a982e782c782a482b582bd82e78163816a22	RAWMSG_DRAW 84 00FNE010.tim MSG_DRAW ワタル （驚き） （赤面） ""@ （どうしよう？@　これからどうしたら…）"	stray text behind a third quote; the engine stops at the second (tools/extract.py TAILS)
+happy	6480.TXT:28	0	53455f504c4159208e9e8ad48c6f89df89b9	SE_PLAY 時間経過音	sound or item asset name a command matches by bytes, never drawn
+happy	word	0	816992ca8fed	（通常	stage label before the quote (position or face); unquoted tokens are never drawn (docs/re/happy-text.md)
+happy	7121.TXT:20	0	52415743484152415f4452415720353739203333333020333333332032313533203230544e423030342e74696d2043484152415f445241572092b7985620816994f78fce816a2081412222	RAWCHARA_DRAW 579 3330 3333 2153 20TNB004.tim CHARA_DRAW 長老 （微笑） 、""	a stray comma before the quote, outside the drawn text
+happy	7151.TXT:29	0	53455f504c4159208abd90ba	SE_PLAY 歓声	sound or item asset name a command matches by bytes, never drawn
+happy	7433.TXT:17	0	52415743484152415f4452415720313731203736322037363520383835203033544e423030342e74696d2043484152415f4452415720838d8356836683422081698fce8ae7816a2022224d53475f4452415720838f835e838b20816994f78fce816a202222	RAWCHARA_DRAW 171 762 765 885 03TNB004.tim CHARA_DRAW ロシディ （笑顔） ""MSG_DRAW ワタル （微笑） ""	original commands run together on one line: command operands, never drawn (quotes are translated)
+happy	word	0	81699d5882cb82e9816a	（拗ねる）	stage label before the quote (position or face); unquoted tokens are never drawn (docs/re/happy-text.md)
+happy	9999.TXT	0	a5840fc0279cdecff38876cb9a9c408ab3275f84	sha1 of the chunk	the developers' syntax template, never run (docs/re/happy-text.md)
