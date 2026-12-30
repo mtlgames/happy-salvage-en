@@ -1,0 +1,15 @@
+# Redrawn pictures whose exact pixels no tour frame holds: key, reason and where they were read. Read by tools/gfxcover.py.
+irai2	never drawn: no code sets up a sprite with its place in video memory (595,436) and no packet for it exists in RAM during a dive
+kirikae	never drawn: its packet (no. 8 of the salvage HUD, before the vibration badge) is set up at 80078570 and never linked; SELECT opens the status page
+st_04	read in dive_free s002 ("Salvaged"), darkened by the status page
+m137_sp03	never drawn: no record in SPDT6100.TBL; the options screen has one voice row
+m137_sp10	never drawn: no record in SPDT6100.TBL; the OFF of the options screen is another picture, Latin already
+m137_sp21	never drawn: no record in SPDT6100.TBL; the options screen has one voice row
+m191_sp00	never drawn: no record in SPDT6401.TBL to SPDT6409.TBL
+m192_sp06	read in voice_2 s001, see-through over the page
+m193_sp06	read in voice_3 s001, see-through over the page
+m194_sp06	read in voice_4 s001, see-through over the page
+m197_sp06	read in voice_7 s001, see-through over the page
+m198_sp06	read in voice_8 s001, see-through over the page
+m119_sp06	read in map_6002 s028: the game puts the plate across the right edge, so "Opaline / Cove" is all that shows (the original is cut there too)
+m122_sp02	read in map_6005 s023: the plate's right end is off the screen, as in the original

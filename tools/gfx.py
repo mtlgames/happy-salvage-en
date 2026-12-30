@@ -91,7 +91,11 @@ class Tim:
             table = rgba(self.palette()).astype(int)
             colours, back = np.unique(new[changed], axis=0, return_inverse=True)
             weight = np.array([3, 4, 2, 12])
-            best = [int((((table - c) ** 2) * weight).sum(1).argmin()) for c in colours]
+            # Twin colours differ in the see-through bit: take the entry the original uses most.
+            cost = -np.bincount(stored.reshape(-1), minlength=len(table)) / stored.size / 2
+            if self.palette()[0] and not (stored == 0).any():  # the Otakara Disc blanks entry 0 when it loads a picture
+                cost[0] = np.inf
+            best = [int((((table - c) ** 2 * weight).sum(1) + cost).argmin()) for c in colours]
             if best:
                 stored[changed] = np.array(best, dtype=stored.dtype)[back.reshape(-1)]
             packed = (stored[:, ::2] | stored[:, 1::2] << 4 if self.mode == 0 else stored).astype(np.uint8).tobytes()

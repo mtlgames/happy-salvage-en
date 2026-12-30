@@ -44,7 +44,7 @@ Per **D5**: translate all graphics text; the original Japanese title logo stays 
 ### Verified English / No-Text Graphics on `happy`
 - `T/G/7LOGO.TIM`, `MW.TIM`, `SC.TIM`, `SOUND.TIM`, `FRAME.TIM`, `CURSOR.TIM`, `T/I/BOOK3.TIM`
 - `T/B/444.TIM` (`GAME OVER`), `T/B/803.TIM` (English handwritten note), `T/B/999.TIM` (world map with English island names `Halquin`, `Parkland`, `Mallaha`, `Lackport`, `Grandburg`, `Micellia`, `Jaspar`), and all remaining 210 `T/B/*.TIM` scenes.
-- `D/KYOU/TANBG.P/NEWBG.TIM` (`MAP VIEW`, `ITEMS`, `CREATURE`, `LV1..5`), `UMIJYOU.TP3/PRETO.TIM` (`Knife..Other`), `LVUP.TIM` (`LEVEL UP`), `BIVE_ON/OFF.TIM`, `FONT671.TIM` (`A-Z 0-9 ?`), `D/NEW/JYOU0.P` (16 item icon strips), `D/P/MAP.P` (sprites/BGs/map data only).
+- `D/KYOU/TANBG.P/NEWBG.TIM` (`MAP VIEW`, `ITEMS`, `CREATURE`, `LV1..5`), `UMIJYOU.TP3/PRETO.TIM` (`Knife..Other`), `LVUP.TIM` (`LEVEL UP`), `BIVE_ON/OFF.TIM` (`振動 ON/OFF`, Japanese but never drawn: HUD packet 9 at `8018CC20` is set up at `80078574` and never linked, like `KIRIKAE` beside it), `FONT671.TIM` (`A-Z 0-9 ?`), `D/NEW/JYOU0.P` (16 item icon strips), `D/P/MAP.P` (sprites/BGs/map data only).
 
 ### Disc 1 FMVs (15 fps; checked in Phase 6, English in `gfx/movies/`, drawn by `tools/movies.py`)
 - `OP.STR` (104.5 s, 320×240): only text is the title logo, kept as on the title screen. Theme song, no lyrics on screen.

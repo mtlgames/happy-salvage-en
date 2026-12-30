@@ -171,12 +171,12 @@ exe:800180CC	status		%s－－	%s{2}-{7}-{5}	SLPS_028.21	0	0088CC	6	8
 exe:800180D4	status		サルベージャーとして有名　	Salvager of Renown	SLPS_028.21	0	0088D4	26	28
 exe:800180F0	status		次の称号までに必要な経験値	Experience to rank up:	SLPS_028.21	0	0088F0	26	28
 exe:8001810C	status		　　　　　　%sｐ	{12}{12}{12}{12}{12}{12}%sp{6}	SLPS_028.21	0	00890C	16	20
-exe:80018120	status		潜った回数：ボンベ有り%s回	Tank dives:{28}%s	SLPS_028.21	0	008920	26	28
-exe:8001813C	status		　　　　　：素潜り　　%s回	Free dives:{30}%s	SLPS_028.21	0	00893C	26	28
-exe:80018158	status		おぼれた回数　　　　　%s回	Drownings:{32}%s	SLPS_028.21	0	008958	26	28
-exe:80018174	status		生物につかまった回数　%s回	Rides hitched:{15}%s	SLPS_028.21	0	008974	26	28
-exe:80018190	status		落とした宝の数　　　　%s個	Items dropped:{9}%s	SLPS_028.21	0	008990	26	28
-exe:800181AC	status		サルベージした宝の総数%s個	Salvaged:{36}%s	SLPS_028.21	0	0089AC	26	28
+exe:80018120	status		潜った回数：ボンベ有り%s回	Tank dives:{76}%s	SLPS_028.21	0	008920	26	28
+exe:8001813C	status		　　　　　：素潜り　　%s回	Free dives:{78}%s	SLPS_028.21	0	00893C	26	28
+exe:80018158	status		おぼれた回数　　　　　%s回	Drownings:{80}%s	SLPS_028.21	0	008958	26	28
+exe:80018174	status		生物につかまった回数　%s回	Rides hitched:{63}%s	SLPS_028.21	0	008974	26	28
+exe:80018190	status		落とした宝の数　　　　%s個	Items dropped:{57}%s	SLPS_028.21	0	008990	26	28
+exe:800181AC	status		サルベージした宝の総数%s個	Salvaged:{84}%s	SLPS_028.21	0	0089AC	26	28
 exe:800181C8	status		%s　技術　　　　	%s{12}Skill{52}	SLPS_028.21	0	0089C8	16	20
 exe:800181DC	status		パートナー：%s　	Partner:{32}%s{12}	SLPS_028.21	0	0089DC	16	20
 exe:800181F0	status		%s%s回	%s%sx{6}	SLPS_028.21	0	0089F0	6	8

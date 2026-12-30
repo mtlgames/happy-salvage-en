@@ -4,6 +4,13 @@
 --
 --   emu.py build/happy_en.cue --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='prologue'" --frames 3600 --debugger --sheet
 --   options: --var GOD=1 (pin salvage oxygen=1000), --var FAST=1 (max money, tools, encyclopedia)
+--   --var SIGNS=1 shows every sprite of the current map, also the name plates that wait for the player to stand near
+--   (SIGNS=2: one sprite at a time, for the world map, whose plates share one place; SIGNS=3: also on the maps whose
+--   records are not numbered in order, backgrounds included)
+--   --var FLAGS=1 sets every FLAG_ON flag (bonus pages open); --var MAP=6002 opens that map where the event opens another
+--   --var POKE={{address,value},..} writes 32-bit words once the game has started (FLAG_ON <word> <bit>: 0x800ED3B8 + 4 * word)
+--   --var PARTNER=1..6 is who the salvage results are for
+--   tools/tour.py sets STEPS={{wait,"button"},..} and STEP_SHOTS=1: a shot before each press ("-" only shoots), then stop
 --   scene_states.py regen passes SCENE_FLAG / SCENE_VAL (RAM byte proving the scene is reached).
 
 local function peek(a) return PCSX.getMemPtr()[a % 0x200000] end
@@ -131,6 +138,18 @@ local function cheats()
   if FAST then
     poke32(0x800DCDC8, 9999999)
   end
+  if MAP and MAP > 6400 and MAP < 6410 then
+    poke16(0x800F2D12, 1)  -- a voice page has no air to breathe: keeps the drowning routine 0x8006E060 off
+  end
+  if PARTNER and peek16(0x800DFB5E) == 7000 then  -- the dive's area decides whose name the results show
+    poke16(0x800DFB60, 0x4F + PARTNER)  -- 1..6
+  end
+  if POKE and L.frame > 60 and L.frame < 500 then
+    for _, p in ipairs(POKE) do poke32(p[1], p[2]) end
+  end
+  if FLAGS and L.frame > 200 and L.frame < 500 then  -- then stop: some of them lock the menus
+    for i = 0, FLAGS > 1 and FLAGS or 45 do poke32(0x800ED3B8 + 4 * i, 0xFFFFFFFF) end -- FLAG_ON <word> <bit>, read by 0x80041BE4
+  end
 end
 
 local warped = SCENE == nil or SCENE == ""
@@ -164,6 +183,14 @@ if DEBUGGER and spec and spec.kind == "event" then
         poke(0x800F4238, 99)
         for i = 0, 5 do poke32(0x800DFD98 + 4*i, 1) end
       end
+      if RICH == 2 then  -- the widest numbers: 99 of every item, 9999 in every count of the status pages, top rank
+        for i = 0, 127 do
+          local at = 0x800DCBC8 + 4 * i + 3
+          if peek(at) > 0 then poke(at, 99) end
+        end
+        for at = 0x800DFD6C, 0x800DFDC8, 4 do poke32(at, 9999) end
+        poke32(0x800DCDCC, 14)
+      end
       r.GPR.n.a0 = spec.event
       ev_hooked = true
       L.log(string.format("WARP_HOOK %s event=%d frame=%d", SCENE, spec.event, L.frame))
@@ -177,6 +204,37 @@ local title_step = 0
 local post_idx = 1
 local post_ready_frame = nil
 local status3_done = false
+
+if SIGNS then
+  L.on_exec(0x8008D7BC, function()  -- the routine that queues them; the game hides far plates again every frame
+    local record = peek32(0x800F38AC)  -- the map's sprites, 66 bytes each up to number 9999; +0x16 hides one
+    if record < 0x80010000 or record > 0x801F0000 then return end
+    for i = 0, 150 do
+      local number = peek16(record + 66 * i)
+      if number == 9999 or number ~= i and SIGNS ~= 3 then break end
+      local flag = record + 66 * i + 0x16
+      if SIGNS >= 2 then  -- one sprite after another, 20 frames each
+        poke16(flag, math.floor(L.frame / 20) % 60 == i and 0 or 1)
+      elseif peek16(flag) == 1 then
+        poke16(flag, 0)
+      end
+    end
+  end)
+end
+
+if MAP then  -- the event's SET_MAP lines (four digits) open this map instead
+  L.on_exec(0x80030aa0, function()
+    local m, at = PCSX.getMemPtr(), peek32(0x800DE7C4) % 0x200000
+    local text = ffi.string(m + at, 0x8000)
+    local from = 1
+    while true do
+      local a, b = text:find("SET_MAP %d%d%d%d", from)
+      if not a then break end
+      for i = 1, 4 do m[at + b - 5 + i] = tostring(MAP):byte(i) end
+      from = b
+    end
+  end)
+end
 
 L.on_frame(function(n)
   cheats()
@@ -232,14 +290,17 @@ L.on_frame(function(n)
       end
     end
   elseif spec and spec.steps and post_idx <= #spec.steps then
+    post_ready_frame = post_ready_frame or n
     if spec.wait_stage and peek16(0x800DFB5E) ~= spec.wait_stage then
       post_ready_frame = n
     else
       local st = spec.steps[post_idx]
+      if STEP_SHOTS and n == post_ready_frame + st[1] - 1 then L.shot(string.format("s%03d.png", post_idx)) end
       if n >= (post_ready_frame or n) + st[1] then
-        L.press(st[2], 6)
+        if st[2] ~= "-" then L.press(st[2], st[3] or 6) end
         post_ready_frame = n
         post_idx = post_idx + 1
+        if STEP_SHOTS and post_idx > #spec.steps then L.log("STEPS_DONE"); L.stop() end
       end
     end
   end

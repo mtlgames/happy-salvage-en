@@ -92,6 +92,13 @@ local warped = SCENE == nil or SCENE == ""
 local spec = not warped and SCENES[SCENE] or nil
 if not warped and not spec then error("warp_otakara.lua: no scene " .. tostring(SCENE)) end
 
+-- tools/tour.py: STEPS={{wait,"button",hold},..} follow the scene's own steps, with STEP_SHOTS=1 a shot before each
+-- press ("-" only shoots) and a stop after the last.
+local extra = spec and #spec.steps + 1
+if spec and STEPS then
+  for _, st in ipairs(STEPS) do spec.steps[#spec.steps + 1] = st end
+end
+
 local ready_frame = nil
 local step_idx = 1
 local step_wait_start = nil
@@ -118,10 +125,13 @@ L.on_frame(function(n)
         step_idx = step_idx + 1
       end
     else
+      local shoot = STEP_SHOTS and step_idx >= extra
+      if shoot and n == step_wait_start + cond - 1 then L.shot(string.format("s%03d.png", step_idx - extra + 1)) end
       if n >= step_wait_start + cond then
-        L.press(key, 6)
+        if key ~= "-" then L.press(key, st[3] or 6) end
         step_wait_start = n
         step_idx = step_idx + 1
+        if shoot and step_idx > #spec.steps then L.log("STEPS_DONE"); L.stop() end
       end
     end
   end

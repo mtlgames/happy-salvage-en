@@ -171,7 +171,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | ジーンの日記 | Gene's Diary | | | |
 | 毒ウツボ | Venomous Moray | | | |
 | ベニワカメ | Red Wakame | | | |
-| ワカメ | Wakame / Seaweed | | Seaweed only in Ruly's song | |
+| ワカメ | Wakame | | also in the salvager's song (50030:2), a hint to cut it | Seaweed |
 | グレートケルプ | Great Kelp | | | |
 | ブラックヒドラ | Black Hydra | | | |
 

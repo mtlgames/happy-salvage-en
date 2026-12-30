@@ -47,7 +47,7 @@ promotion	px	156	work/qa/markers/town/f003740.png	1	Promotion and experience row
 level	px	84	work/qa/markers/town/f003740.png	1	Seven distinct 12 px level sprites sampled from one strip.
 funds	px	168	work/qa/markers/rich/f003740.png	1	Money, tank count and level sampled separately at 108, 36 and 24 px.
 totals	px	240	work/qa/markers/rich/final.png	1	Appended item count fields, largest composite strip.
-stats	px	156	work/qa/markers/rich/f003930.png	1	Six stat rows including 72 px count.
+stats	px	216	work/qa/markers/rich/f003930.png	1	Six stat rows including 72 px count, as wide as the Japanese rows (18 cells) so the counts end in the partners' column.
 partner	px	132	work/qa/markers/rich/f003930.png	1	Name and skill label at start of compound row.
 partner_name	px	48	work/qa/markers/rich/f003930.png	1	Four cells inside partner strip.
 summary_name	px	48	work/qa/markers/rich/final.png	1	Four cells before personal treasure count.

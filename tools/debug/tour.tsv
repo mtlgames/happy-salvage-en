@@ -1,0 +1,121 @@
+# Menu scenes for tools/tour.py; "-" is an empty cell.
+# warp: a scene of warp.lua. steps: "wait button*times;..", a shot before each press, button "-" only shoots.
+#   vars: more --var values, "|" between them. card: memory card file.
+# warp "viewer": viewer.lua shows the string ids listed under steps, in the window "x,y,columns,rows,type" of vars.
+scene	warp	card	vars	steps
+options	options	-	-	600 down;30 down;30 down;30 down;30 -
+options_set	options	-	-	600 right;30 left;30 down;30 left;30 down;30 left*5;30 -
+title	title_menu	-	-	100 down;30 down;30 down;30 -
+omake	omake	-	-	600 down;30 -
+menu_town	ingame_menu	-	-	240 down;35 down;35 down;35 -
+books_locked	ingame_menu	-	-	240 circle;140 circle;140 right;90 cross;140 cross;140 down;35 circle;140 circle;140 right;90 -
+treasure_1	encyclopedia_toc	-	-	240 circle;140 circle;140 right*16;90 -
+treasure_2	encyclopedia_toc	-	-	240 circle;140 down;30 circle;140 right*20;90 -
+treasure_3	encyclopedia_toc	-	-	240 circle;140 down*2;30 circle;140 right*20;90 -
+treasure_4	encyclopedia_toc	-	-	240 circle;140 down*3;30 circle;140 right*20;90 -
+treasure_5	encyclopedia_toc	-	-	240 circle;140 down*4;30 circle;140 right*20;90 -
+treasure_6	encyclopedia_toc	-	-	240 circle;140 down*5;30 circle;140 right*20;90 -
+treasure_7	encyclopedia_toc	-	-	240 circle;140 down*6;30 circle;140 right*20;90 -
+treasure_8	encyclopedia_toc	-	-	240 circle;140 down*7;30 circle;140 right*20;90 -
+treasure_9	encyclopedia_toc	-	-	240 circle;140 down*8;30 circle;140 right*20;90 -
+creature_1	encyclopedia_toc	-	-	240 down;35 circle;140 circle;140 right*30;90 -
+creature_2	encyclopedia_toc	-	-	240 down;35 circle;140 down;30 circle;140 right*30;90 -
+creature_3	encyclopedia_toc	-	-	240 down;35 circle;140 down*2;30 circle;140 right*36;90 -
+creature_4	encyclopedia_toc	-	-	240 down;35 circle;140 down*3;30 circle;140 right*30;90 -
+shop_thomas	shop_thomas	-	-	240 circle;120 circle;60 up;40 circle;60 circle;100 circle;100 circle;100 circle;100 cross;100 -
+shop_thomas_sell	shop_thomas	-	-	240 down;40 circle;120 circle;60 up;40 circle;100 circle;100 circle;100 circle;100 cross;100 -
+shop_muller	shop_muller	-	-	240 circle;120 circle;60 up;40 circle;100 circle;100 circle;100 circle;100 cross;100 cross;100 -
+shop_alma	shop_alma	-	-	240 circle;120 circle;60 up;40 circle;100 circle;100 circle;100 circle;100 cross;100 cross;100 -
+status_empty	town_hub	-	-	850 select*3;180 -
+status_rich	town_hub	-	RICH=1	850 select*3;180 -
+stress_status	town_hub	-	RICH=2	850 select;180 down*3;20 select;180 select;180 -
+stress_sell	shop_muller	-	RICH=2	240 circle;120 circle;60 down;20 circle;100 -
+stress_buy	shop_thomas	-	RICH=2	240 circle;120 circle;60 circle;100 circle;100 -
+stress_load	load_menu	work/saves/stress_full.mcd	-	200 circle;250 -
+save_new	save_screen	-	-	240 down;35 down;35 circle;170 circle;200 circle;200 circle;200 circle;200 circle;300 circle;300 -
+load	load_menu	work/saves/test_rich.mcd	-	200 circle;250 circle;300 circle;300 -
+dive_ring	salvage_tool_ring	-	GOD=1	220 triangle;125 left*18;60 -
+dive_status	salvage_status	-	GOD=1	220 select;180 select*3;180 -
+map_6001	prologue	-	EVENT_ID=102|COMMAND_LINE=17|SIGNS=2	709 -;19 -*64
+map_world	prologue	-	EVENT_ID=102|COMMAND_LINE=17	500 up:40;80 right:40;80 -
+map_6002	prologue	-	EVENT_ID=730|COMMAND_LINE=77|MAP=6002|SIGNS=2	709 -;19 -*59
+map_6003	prologue	-	EVENT_ID=730|COMMAND_LINE=77|SIGNS=2	709 -;19 -*59
+map_6004	prologue	-	EVENT_ID=1400|COMMAND_LINE=272|SIGNS=2	709 -;19 -*59
+map_6004_all	prologue	-	EVENT_ID=1400|COMMAND_LINE=272|SIGNS=1	720 left:120;20 -;100 -;100 -
+map_6005	prologue	-	EVENT_ID=1101|COMMAND_LINE=56|SIGNS=2	709 -;19 -*59
+map_6006	prologue	-	EVENT_ID=14280|COMMAND_LINE=8|SIGNS=2	709 -;19 -*59
+map_6007	prologue	-	EVENT_ID=14230|COMMAND_LINE=7|SIGNS=2	709 -;19 -*59
+map_6007_all	prologue	-	EVENT_ID=14230|COMMAND_LINE=7|SIGNS=1	720 left:120;20 -;20 down:120;20 -
+map_6008	prologue	-	EVENT_ID=12000|COMMAND_LINE=167|SIGNS=2	709 -;19 -*59
+map_6009	prologue	-	EVENT_ID=16060|COMMAND_LINE=12|SIGNS=2	709 -;19 -*59
+map_6010	prologue	-	EVENT_ID=16140|COMMAND_LINE=11|SIGNS=2	709 -;19 -*59
+map_6011	prologue	-	EVENT_ID=970|COMMAND_LINE=67|SIGNS=2	709 -;19 -*59
+boarding	prologue	-	EVENT_ID=10010|COMMAND_LINE=105|POKE={{0x800ED458,0xFFFFFFFF},{0x800ED45C,0xFFFFFFFF},{0x800ED460,0xFFFFFFFF},{0x800ED464,0xFFFFFFFF},{0x800ED468,0xFFFFFFFF}}	600 right;60 down*4;60 circle;60 -
+invite	prologue	-	EVENT_ID=6530|COMMAND_LINE=18	500 circle;80 circle*3;150 right;60 right*8;60 -
+outfit	prologue	-	EVENT_ID=3312|COMMAND_LINE=49	500 right*3;60 -
+gallery	prologue	-	EVENT_ID=40251|COMMAND_LINE=16	500 right;60 -
+results	prologue	-	EVENT_ID=19000|COMMAND_LINE=4	500 -;200 circle;200 circle;200 -
+bonus_menu	prologue	-	EVENT_ID=9|COMMAND_LINE=9|SIGNS=1|MAP=6500	600 -
+bonus_sound	prologue	-	EVENT_ID=9|COMMAND_LINE=9|SIGNS=1|MAP=6301	600 down;30 down;30 -
+bonus_voice	prologue	-	EVENT_ID=9|COMMAND_LINE=9|SIGNS=1|MAP=6400	600 -
+bonus_gallery	prologue	-	EVENT_ID=9|COMMAND_LINE=9|SIGNS=1|MAP=6201	600 -
+bonus_gallery_page	prologue	-	EVENT_ID=9|COMMAND_LINE=9|SIGNS=1|MAP=6202	600 -
+dive_start	prologue	-	EVENT_ID=9|COMMAND_LINE=9|SIGNS=1|MAP=6012	600 -
+stay_behind	prologue	-	EVENT_ID=9|COMMAND_LINE=9|SIGNS=1|MAP=6019	600 right;60 right*6;60 -
+shop_sign	prologue	-	EVENT_ID=9|COMMAND_LINE=9|SIGNS=1|MAP=6022	600 right;60 -
+pyramid	prologue	-	EVENT_ID=9|COMMAND_LINE=9|SIGNS=1|MAP=6017	600 -
+boarding_small	prologue	-	EVENT_ID=10010|COMMAND_LINE=130|POKE={{0x800ED458,0xFFFFFFFF},{0x800ED45C,0xFFFFFFFF},{0x800ED460,0xFFFFFFFF},{0x800ED464,0xFFFFFFFF},{0x800ED468,0xFFFFFFFF}}	600 right;60 down*4;60 circle;60 -
+parts_6015	prologue	-	EVENT_ID=10010|COMMAND_LINE=105|SIGNS=3	709 -;19 -*64
+parts_6017	prologue	-	EVENT_ID=9|COMMAND_LINE=9|MAP=6017|SIGNS=3	709 -;19 -*64
+parts_7000	prologue	-	EVENT_ID=19000|COMMAND_LINE=4|PARTNER=1|SIGNS=3	709 -;19 -*64
+boarding_alone	prologue	-	EVENT_ID=10010|COMMAND_LINE=105	500 right;60 -
+dive_with	prologue	-	EVENT_ID=9|COMMAND_LINE=9|MAP=6012|POKE={{0x800ED408,0x800}}	600 -
+dive_free	salvage_tool_ring	-	GOD=1|POKE={{0x800DCDF4,0},{0x800F3B00,1},{0x800F3AA4,1},{0x800F4238,99}}	620 select;100 -;100 select;100 -
+results_1	prologue	-	EVENT_ID=19000|COMMAND_LINE=4|PARTNER=1	600 -
+results_2	prologue	-	EVENT_ID=19000|COMMAND_LINE=4|PARTNER=2	600 -
+results_3	prologue	-	EVENT_ID=19000|COMMAND_LINE=4|PARTNER=3	600 -
+results_4	prologue	-	EVENT_ID=19000|COMMAND_LINE=4|PARTNER=4	600 -
+results_5	prologue	-	EVENT_ID=19000|COMMAND_LINE=4|PARTNER=5	600 -
+results_6	prologue	-	EVENT_ID=19000|COMMAND_LINE=4|PARTNER=6	600 -
+voice_1	prologue	-	EVENT_ID=9|COMMAND_LINE=9|MAP=6401	600 -
+voice_2	prologue	-	EVENT_ID=9|COMMAND_LINE=9|MAP=6402	600 -
+voice_3	prologue	-	EVENT_ID=9|COMMAND_LINE=9|MAP=6403	600 -
+voice_4	prologue	-	EVENT_ID=9|COMMAND_LINE=9|MAP=6404	600 -
+voice_5	prologue	-	EVENT_ID=9|COMMAND_LINE=9|MAP=6405	600 -
+voice_6	prologue	-	EVENT_ID=9|COMMAND_LINE=9|MAP=6406	600 -
+voice_7	prologue	-	EVENT_ID=9|COMMAND_LINE=9|MAP=6407	600 -
+voice_8	prologue	-	EVENT_ID=9|COMMAND_LINE=9|MAP=6408	600 -
+voice_9	prologue	-	EVENT_ID=9|COMMAND_LINE=9|MAP=6409	600 -
+ship_pod	blueprint_pod	-	-	150 circle;60 -
+ship_medium	blueprint_med	-	-	150 circle;60 -
+ship_large	blueprint_large	-	COMMAND_LINE=42	150 circle;60 -
+sand_near	cg_sand_closeup	-	COMMAND_LINE=114	150 circle;60 circle;60 circle;60 -
+sand_far	prologue	-	EVENT_ID=15340|COMMAND_LINE=7	300 circle;60 -
+view_book	viewer	-	54,110,17,5,2	10021:37 10021:39 10021:40 10021:117 10022:270 10022:271 10022:273 10022:274 10022:276 10022:277 10022:279 10022:280 10022:283 10022:285 10022:286 10022:289 10022:291 10022:292
+view_rank	viewer	-	8,30,5,1,2	exe:80011680 exe:8001168C exe:80011698 exe:800116A4 exe:800116B0 exe:800116BC exe:800116C8 exe:800116D4
+view_save	viewer	-	12,160,22,3,0	exe:80011710 exe:80011788 exe:800119B4 exe:800120EC exe:80012100 exe:80012124 exe:80012148 exe:8001218C exe:800121AC exe:800121C8 exe:80012200 exe:8001221C exe:80012250 exe:80012288 exe:80012348 exe:80012390 exe:800123BC exe:800123F0 exe:80012448 exe:80012484 exe:800124C0 exe:800124FC exe:80012558 exe:800172A8
+view_shop	viewer	-	12,160,22,3,0	exe:80011A64 exe:80011C00 exe:80011C40 exe:80011CAC exe:80011E00 exe:80011F40 exe:80011FB4 exe:80011FD8
+view_shop_menu	viewer	-	100,86,5,2,5	exe:80011AC4
+view_quantity	viewer	-	120,86,5,1,2	exe:80011F34
+view_notice	viewer	-	50,190,19,1,2	exe:8001720C exe:80017248 exe:80017354 exe:80017374 exe:80017398 exe:800173C4 exe:800173E8 exe:80017410 exe:80017434 exe:8001801C exe:80018038
+view_surface	viewer	-	206,145,6,2,5	exe:80017230 exe:8001723C
+view_action	viewer	-	160,100,12,1,2	exe:80017850 exe:80017858 exe:80017860 exe:800182FC exe:8001830C exe:8001831C exe:8001832C exe:80018338 exe:80018348 exe:80018358 exe:80018364 exe:80018370 exe:8001837C exe:8001838C exe:8001839C exe:800183A8 exe:800183B4 exe:800183C0 exe:800183CC exe:800183DC exe:800183E8 exe:800183F4 exe:80018400 exe:80018410 exe:8001841C exe:80018428 exe:80018438 exe:80018448 exe:80018454 exe:80018460 exe:80018474 exe:80018488
+view_confirm	viewer	-	100,80,6,2,2	exe:800126D4 exe:800126EC
+view_item	viewer	-	50,190,19,1,2	item:12 item:13 item:20 item:37 item:38 item:39 item:40 item:104 item:106 item:117 item:120 item:121 item:122 item:123 item:124 item:125 item:126 item:127
+view_evaluation	viewer	-	8,30,13,1,2	exe:800B3E24 exe:800B3E5A exe:800B3E75 exe:800B3E90 exe:800B3EAB exe:800B3EC6 exe:800B3EE1 exe:800B3EFC exe:800B3F17 exe:800B3F32 exe:800B3F4D exe:800B3F68 exe:800B3F83 exe:800B3F9E
+o_main	main_menu	-	-	200 down;60 down;60 -
+o_sp_menu	sp_menu	-	-	200 down;60 down;60 down;60 circle;250 -
+o_sp_gallery	sp_gallery	-	-	200 circle*6;200 -
+o_yk_menu	yk_menu	-	-	200 down*5;60 circle;250 -
+o_yk_intro	yk_intro	-	-	200 circle*5;200 -
+o_yk_auto	yk_auto	-	-	200 -;600 -;600 circle;300 -
+o_yk_voice	yk_voice	-	-	200 down;60 down;60 down;60 down;60 down;60 down;60 down;60 circle;150 down;60 down;60 -
+o_yk_breakout	yk_breakout_help	-	-	200 circle;200 circle;300 -;600 -;600 start;100 -
+o_hs_menu	hs_menu	-	-	200 down;60 down;60 circle;200 -
+o_sp_cards1	sp_profile	-	-	250 cross;120 circle;260 right;160 right;160 cross;120 right;120 circle;260 right;160 right;160 cross;120 right;120 circle;260 right;160 right;160 cross;120 right;120 circle;260 right;160 right;160 cross;100 -
+o_sp_cards2	sp_profile	-	-	250 cross;120 right*4;120 circle;260 right;160 right;160 cross;120 right;120 circle;260 right;160 right;160 cross;120 right;120 circle;260 right;160 right;160 cross;120 right;120 circle;260 right;160 right;160 cross;100 -
+o_sp_cards3	sp_profile	-	-	250 cross;120 right*8;120 circle;260 right;160 right;160 cross;120 right;120 circle;260 right;160 right;160 cross;120 right;120 circle;260 right;160 right;160 cross;120 right;120 circle;260 right;160 right;160 cross;100 -
+o_yk_cards1	yk_profile	-	-	250 cross;120 circle;260 right;160 cross;120 right;120 circle;260 right;160 cross;120 right;120 circle;260 right;160 cross;120 right;120 circle;260 right;160 cross;120 right;120 circle;260 right;160 cross;120 right;120 circle;260 right;160 cross;120 right;120 circle;260 right;160 cross;120 right;120 circle;260 right;160 cross;100 -
+o_yk_cards2	yk_profile	-	-	250 cross;120 right*8;120 circle;260 right;160 cross;120 right;120 circle;260 right;160 cross;120 right;120 circle;260 right;160 cross;120 right;120 circle;260 right;160 cross;120 right;120 circle;260 right;160 cross;120 right;120 circle;260 right;160 cross;120 right;120 circle;260 right;160 cross;120 right;120 circle;260 right;160 cross;100 -
+o_yk_cards3	yk_profile	-	-	250 cross;120 right*16;120 circle;260 right;160 cross;120 right;120 circle;260 right;160 cross;120 right;120 circle;260 right;160 cross;120 right;120 circle;260 right;160 cross;120 right;120 circle;260 right;160 cross;120 right;120 circle;260 right;160 cross;120 right;120 circle;260 right;160 cross;120 right;120 circle;260 right;160 cross;100 -
+o_yk_cards4	yk_profile	-	-	250 cross;120 right*24;120 circle;260 right;160 cross;120 right;120 circle;260 right;160 cross;120 right;120 circle;260 right;160 cross;120 right;120 circle;260 right;160 cross;120 right;120 circle;260 right;160 cross;120 right;120 circle;260 right;160 cross;120 right;120 circle;260 right;160 cross;120 right;120 circle;260 right;160 cross;100 -

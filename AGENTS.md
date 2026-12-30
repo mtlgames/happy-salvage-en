@@ -10,6 +10,9 @@ Two discs: `happy` (the game, SLPS-02821) and `otakara` (Otakara Disc, SLPS-0282
 - Smoke:    `python -X utf8 tools/smoke.py [happy|otakara]`  (cold boot of the built discs to the title screen)
 - States:   `python -X utf8 tools/skill.py scene_states.py regen tools/debug/scenes.tsv --rom build/happy_en.cue --warp tools/debug/warp.lua --out work/states/happy --jobs 4 --debugger --var GOD=1` (`scenes_otakara.tsv` + `warp_otakara.lua` for `otakara`)
 - Viewer:   `python -X utf8 tools/debug/viewer.py --rom build/happy_en.cue --out work/qa/viewer --ids 10:0,exe:80011710,item:1 --sheet`  (English build's strings; `--original` for the Japanese)
+- Tour:     `python -X utf8 tools/tour.py [SCENE..] [--jp] [--jobs 6]`  (both discs, every event line and menu -> `work/qa/tour`, `--jp` the original beside it; only scenes whose text, pictures or scripts changed run again; scenes: `tools/debug/tour.tsv`)
+- Coverage: `python -X utf8 tools/skill.py textcover.py work/qa/tour work/qa/strings.tsv --waive docs/text_unshown.tsv` and `python -X utf8 tools/gfxcover.py`  (every string and redrawn picture was on screen)
+- Verdicts: `qa_gate.py init` and `todo` on `work/qa/tour`, then `vqa.py codex CHUNK.. --verdicts work/qa/verdicts --jp work/qa/tour_jp`
 - Saves:    `python -X utf8 tools/debug/save.py edit work/saves/base.mcd DST.mcd --money 9999999 --all-items 99 --all-encyclopedia`
 - Release:  `python -X utf8 tools/release.py --version X.Y` (written in phase 9; patch + verify; never publish without the user)
 - Clean:    `python -X utf8 tools/skill.py clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)

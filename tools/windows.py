@@ -173,16 +173,22 @@ def blank(px):
 
 
 def wrap(text, px):
+    """The fewest lines that fit, as even as they get, so no word ends up alone on the last one."""
     out = []
     for paragraph in text.split("\n"):
-        line = ""
-        for word in paragraph.split(" "):
-            if line and latin.width(line + " " + word) > px:
-                out.append(line)
-                line = word
-            else:
-                line = line + " " + word if line else word
-        out.append(line)
+        words = re.split(r" (?!F\$)", paragraph)  # "10,000 F$" stays on one line
+        best = [(0, 0, [])]  # (lines, squared slack, the lines) of each tail of the paragraph, shortest tail first
+        for i in reversed(range(len(words))):
+            fits = []
+            for j in range(i + 1, len(words) + 1):
+                line = " ".join(words[i:j])
+                slack = px - latin.width(line)
+                if slack < 0 and j > i + 1:
+                    break
+                lines, cost, rest = best[len(words) - j]
+                fits.append((lines + 1, cost + slack * slack, [line, *rest]))
+            best.append(min(fits))
+        out += best[-1][2]
     return "\n".join(out)
 
 

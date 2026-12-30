@@ -209,24 +209,29 @@ def draw_label(image, row, styles, original):
         return image
     box = tuple(map(int, o["box"].split(","))) if "box" in o else rects[0]
     mask, x, y = text_mask(row["text"], box, o, row["key"])
-    full = Image.new("L", image.size)
-    full.paste(mask, (x, y))
+    pad = 16  # a letter cut by the picture's edge (a label split over two pictures) still throws its outline inside
+    full = Image.new("L", (image.width + 2 * pad, image.height + 2 * pad))
+    full.paste(mask, (x + pad, y + pad))
+
+    def inside(m):
+        return m.crop((pad, pad, pad + image.width, pad + image.height))
+
     strokes = [(int(n), c) for n, c in (s.split(",") for s in o.get("stroke", "").split(";") if s)]
     reach = sum(n for n, _ in strokes)
     outer = grow(full, reach) if reach else full
     if "glow" in o:
         radius, code = o["glow"].split(",")
         halo = grow(outer, max(1, int(radius) // 2)).filter(ImageFilter.GaussianBlur(int(radius) / 2))
-        paint(image, halo, code)
+        paint(image, inside(halo), code)
     if "shadow" in o:
         dx, dy, code = o["shadow"].split(",")
-        moved = Image.new("L", image.size)
+        moved = Image.new("L", full.size)
         moved.paste(outer, (int(dx), int(dy)))
-        paint(image, moved, code)
+        paint(image, inside(moved), code)
     for n, code in reversed(strokes):
-        paint(image, grow(full, reach), code)
+        paint(image, inside(grow(full, reach)), code)
         reach -= n
-    paint(image, full, o.get("fill", "#ffffff"))
+    paint(image, inside(full), o.get("fill", "#ffffff"))
     return image
 
 

@@ -8958,7 +8958,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 5003:0	dialogue	エリッサパイロット	「ダメですぅ！　ワタルさ～ん！」	"You mustn't! Wataru-saaan!"	5003.TXT	3	23486E	32	0
 50030:0	dialogue	ドッグ屋店主	「う～ん、ロット爺さんに船を造って{br}　欲しいんだが、やはりムリかな～？{br}　いつも機嫌がわるいし…う～む…」	"Hmm, I'd like Old Man Rott to build me a boat, but no chance, eh~? He's always so grumpy..."	50030.TXT	5	235063	104	0
 50030:1	dialogue	男の子Ｂ	「僕は海を見つめてるんじゃない！{br}　海の向こうを見つめてるんだ…」	"I'm not gazing at the sea! I'm gazing at what lies beyond it..."	50030.TXT	10	235121	65	0
-50030:2	dialogue	新米ポール	「ワカメすぱすぱお宝ゲット！{br}　貝をドカドカお宝ゲット！」	"Seaweed goes swish-swish, treasure get! Shells go bam-bam, treasure get!"	50030.TXT	16	2351BC	57	0
+50030:2	dialogue	新米ポール	「ワカメすぱすぱお宝ゲット！{br}　貝をドカドカお宝ゲット！」	"Wakame goes swish-swish, treasure get! Shells go bam-bam, treasure get!"	50030.TXT	16	2351BC	57	0
 50030:3	dialogue	新米ポール	「この島の子供なら、みんな知ってる{br}　サルベージャーの歌さ…」	"It's the salvager's song. Every kid on this island knows it..."	50030.TXT	17	23522B	61	0
 50030:4	dialogue	新米ポール	「あれ？　続きはなんだったっけ…」	"Huh? How did the rest of it go...?"	50030.TXT	18	23529E	34	0
 5004:0	dialogue	エリッサパイロット	「ど、どうして！{br}　なぜ、サブちゃんが…」	"Wh-Why! What's wrong with Sub-chan...?"	5004.TXT	3	23586C	41	0
