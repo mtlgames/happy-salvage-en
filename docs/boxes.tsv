@@ -4,7 +4,7 @@ narration	px	240	work/qa/markers/intro/final.png	3	No portrait. Text from x21. R
 choice	px	204	work/qa/markers/choice/final.png	1	x70..273 after a 12 px cursor. Eight rows per prompt.
 treasure	px	204	work/qa/markers/treasure/final.png	5	x63..266 below thumbnail. Last row starts at y200.
 description	px	204	work/qa/markers/marine/final.png	5	Same book frame and page arrow.
-creature	px	132	work/qa/markers/marine/final.png	1	Name follows the heading and three digit number.
+creature	px	143	work/qa/markers/marine/final.png	1	Name follows the heading and three digit number. Phase 7: budget raised (tools/english_full.asm widens the window where needed).
 heading	px	204	work/qa/markers/marine/final.png	1	Includes number and name at top of page.
 details	px	84	work/qa/markers/treasure/final.png	4	x181..264 to right of thumbnail, level on row four.
 category	px	84	work/qa/markers/marine/final.png	2	Within details. Two lines only for multi-line creature class.
@@ -27,20 +27,20 @@ answer	px	48	work/qa/markers/samples/v_0007_answer.png	1	Short shop response aft
 quantity	px	60	work/qa/markers/samples/v_0009_quantity.png	1	Center row between up and down arrows.
 inventory	px	168	work/qa/markers/rich/f003740.png	1	Eight rows, two icon cells at left, 48 px for spacer and count at right.
 sale	px	180	work/qa/markers/sell/final.png	1	Six rows, three icon cells and 48 px count area.
-inventory_name	px	96	work/qa/markers/rich/f003740.png	1	x41..136 before count area.
-sale_name	px	96	work/qa/markers/sell/final.png	1	x103..198 between icon and count area.
-stock_name	px	96	work/qa/markers/order/f003040.png	1	x189..284 after icon. Four visible items.
-purchase_name	px	108	work/qa/markers/order/final.png	1	Two leading cells before selected item.
+inventory_name	px	114	work/qa/markers/rich/f003740.png	1	x41..136 before count area. Phase 7: budget raised (tools/english_full.asm widens the window where needed).
+sale_name	px	114	work/qa/markers/sell/final.png	1	x103..198 between icon and count area. Phase 7: budget raised (tools/english_full.asm widens the window where needed).
+stock_name	px	120	work/qa/markers/order/f003040.png	1	x189..284 after icon. Four visible items. Phase 7: budget raised (tools/english_full.asm widens the window where needed).
+purchase_name	px	120	work/qa/markers/order/final.png	1	Two leading cells before selected item. Phase 7: budget raised (tools/english_full.asm widens the window where needed).
 book_name	px	132	work/qa/markers/treasure/final.png	1	Header after No. and three digits.
-notice_name	px	96	work/qa/markers/samples/v_0001_notice.png	1	Reserve remainder for pickup or drop message.
-request_name	px	96	work/qa/markers/rich/final.png	1	Reserve label and quantity on last row.
+notice_name	px	114	work/qa/markers/samples/v_0001_notice.png	1	Reserve remainder for pickup or drop message. Phase 7: budget raised (tools/english_full.asm widens the window where needed).
+request_name	px	114	work/qa/markers/rich/final.png	1	Reserve label and quantity on last row. Phase 7: budget raised (tools/english_full.asm widens the window where needed).
 surface	px	60	work/qa/markers/samples/v_0002_surface.png	1	One of two rows after cursor.
 earned	px	120	work/qa/markers/samples/v_0003_earned.png	2	Small result window x174 y172.
 crew	px	132	work/qa/markers/samples/v_0004_crew.png	2	Boarding prompt x12 y172.
 notice	px	228	work/qa/markers/samples/v_0001_notice.png	1	Dive alerts and pickup/drop strip x59..286.
-tool	px	120	work/qa/markers/ring/f004220.png	1	Upper tool window x173..292.
-action	px	120	work/qa/markers/ring/f004220.png	1	Lower ability window x173..292.
-tool_use	px	120	work/qa/markers/ring/final.png	1	Lower window alternate when unavailable.
+tool	px	144	work/qa/markers/ring/f004220.png	1	Upper tool window x173..292. Phase 7: budget raised (tools/english_full.asm widens the window where needed).
+action	px	144	work/qa/markers/ring/f004220.png	1	Lower ability window x173..292. Phase 7: budget raised (tools/english_full.asm widens the window where needed).
+tool_use	px	144	work/qa/markers/ring/final.png	1	Lower window alternate when unavailable. Phase 7: budget raised (tools/english_full.asm widens the window where needed).
 rank	px	48	work/qa/markers/rich/f003740.png	1	Four cells after rank graphic.
 evaluation	px	156	work/qa/markers/rich/f003740.png	1	Rank nine evaluation, x16..171.
 promotion	px	156	work/qa/markers/town/f003740.png	1	Promotion and experience rows x16..171.

@@ -1,58 +1,60 @@
-key	frame	end	rect	style	options	speaker	jp	en
-c01	97	113	14,30,292,164	movie_red	size=46		TVドラマになった！	Now a|TV Drama!
-c02	247	262	248,0,69,224	movie_role	rotate=-90 clear=col:314		七海マリナ	Marina Nanami
-c02	247	262	4,166,242,56	movie_actor			中島礼香	Reika Nakajima
-c03	277	322	4,0,62,224	movie_role	rotate=90 clear=col:7		相馬里美	Satomi Soma
-c03	277	322	68,166,248,56	movie_actor			宮川由起子	Yukiko Miyagawa
-c04	337	352	244,0,73,224	movie_role	rotate=-90 clear=col:314		吉野ミキ	Miki Yoshino
-c04	337	352	4,166,238,56	movie_actor			伊藤絵理香	Erika Ito
-c05	367	412	4,0,64,224	movie_role	rotate=90 clear=col:7		高原あみ	Ami Takahara
-c05	367	412	70,166,246,56	movie_actor			佐藤江梨子	Eriko Sato
-c06	427	442	248,0,69,224	movie_role	rotate=-90 clear=col:314		七海ワタル	Wataru Nanami
-c06	427	442	4,166,242,56	movie_actor			大山健	Ken Oyama
-c07	457	472	4,0,64,224	movie_role	rotate=90 clear=col:7		小暮冴子	Saeko Kogure
-c07	457	472	70,166,246,56	movie_actor			高梨もと子	Motoko Takanashi
-c08	487	502	244,0,73,224	movie_role	rotate=-90 clear=col:314		北川マイ	Mai Kitagawa
-c08	487	502	4,166,238,56	movie_actor			乙葉	Otoha
-c09	517	562	4,148,313,26	movie_role	size=13		近藤ルミ　田中エリ　太田洋子	Rumi Kondo   Eri Tanaka   Yoko Ota
-c09	517	562	4,178,313,44	movie_actor	size=13		川村亜紀　宮川美香　坂井優美	Aki Kawamura   Mika Miyagawa   Yumi Sakai
-c10	577	592	248,0,69,224	movie_role	rotate=-90 clear=col:314		ロシディ・スギヤマ	Rosidy Sugiyama
-c10	577	592	4,166,242,56	movie_actor			林真奈美	Manami Hayashi
-c11	607	622	4,0,66,224	movie_role	rotate=90 clear=col:7		大野純	Jun Ono
-c11	607	622	72,166,244,56	movie_actor			杉山彩子	Ayako Sugiyama
-c12	637	655	14,30,292,164	movie_red	size=24 box=14,56,292,44		原作：大倉らいた	Original Story: Raita Okura
-c12	637	655	14,112,292,30	movie_red	size=15		「ハッピィサルベージ」（電撃文庫刊）	"Happy Salvage" (Dengeki Bunko)
-c13	697	714	10,34,300,156	movie_red	size=34 clear=#dc1e3f		オーストラリアロケーション敢行	Shot on Location|in Australia!
-c14	805	814	14,30,292,164	movie_red	size=34		熱演	Passionate|Performances!
-c15	1028	1031	14,30,292,164	movie_red	size=46		遂に	At Last...
-c16	1040	1050	14,30,292,164	movie_red	size=34		ビデオ＆DVDで	On Video|& DVD!
-c17	1052	1056	14,30,292,164	movie_red	size=46		発売決定	Coming|Soon!
-c18	1080	1098	14,30,292,164	movie_red	size=34		ビデオ＆DVDで発売決定	Coming Soon on|Video & DVD!
-c19	1100	1114	14,30,292,164	movie_red	size=40		なんと	What's More...
-c20	1136	1165	14,30,292,164	movie_red	size=34		映像特典付	With Bonus|Footage!
-s01	1248	1317	10,180,300,40	movie_sub		Miki	これがミキのメガネ。いい子に見えますか？	Here are Miki's glasses!|Do I look like a good girl?
-s01b	1333	1347	10,180,300,40	movie_sub		off camera ?	すごいね	You sure do!
-s02	1348	1378	10,180,300,40	movie_sub		Miki	超正統派に見えますか？（?）	Do I look|prim and proper?
-s03	1385	1465	10,180,300,40	movie_sub		Miki	よかった。がんばるね	Oh, good!|I'll do my best!
-c21	1507	1585	76,164,130,38	movie_cam	clear=inpaint:#c040b0,100;#401838,70 grow=3		里美カメラ	Satomi Cam
-s04	1475	1499	10,8,300,36	movie_sub	valign=t	Satomi	今、私、里美が撮ってる	I'm Satomi, and I'm filming!
-s05	1500	1530	10,8,300,36	movie_sub	valign=t	Satomi	マリナちゃん、大好き	Marina-chan, I love you!
-s06	1620	1650	10,180,300,40	movie_sub		Satomi	かわいいですね	Isn't she cute?
-s07	1680	1707	10,180,300,40	movie_sub		Satomi	お、ドアップ	Ooh, extreme close-up!
-s08	1708	1740	10,180,300,40	movie_sub		Marina / Satomi ?	わっ！（?）　びっくりした	- Whoa!|- You scared me!
-s09	1755	1784	10,180,300,40	movie_sub		Satomi	ドアップです	It's an extreme close-up!
-s10	1785	1822	10,180,300,40	movie_sub		Satomi / Marina ?	おはよう　おはよう	- Morning!|- Good morning!
-s11	1823	1849	10,180,300,40	movie_sub		Satomi	里美でした	Satomi, signing off!
-c22	2317	2355	14,30,292,164	movie_red	size=34		この続きはビデオ＆DVDで…！！	See the Rest on|Video & DVD...!!
-c23	2497	2625	36,113,58,16	movie_small	fill=#ffffff clear=inpaint:#ffffff,24;#a08890,40 size=11 stroke=1,#806070		TVドラマ	TV Drama
-c23	2497	2625	34,182,124,22	movie_small	fill=#c03060 size=15 stroke=1,#ffffff clear=inpaint:#c03060,90;#ffffff,24		発売＆レンタル	Sale & Rental
-c23	2497	2625	160,158,112,20	movie_small	fill=#2f8f50 size=15 stroke=1,#ffffff clear=inpaint:#40a060,90;#ffffff,24		ビデオ全4巻	4 Videos
-c23	2497	2625	160,177,112,16	movie_small	fill=#3870b0 size=15 stroke=1,#ffffff clear=inpaint:#4080c0,90;#ffffff,24		DVD全2枚	2 DVDs
-c23	2497	2625	186,192,90,15	movie_small	fill=#404040 size=12 stroke=1,#ffffff clear=inpaint:#404040,100;#ffffff,24		（映像特典付）	(with extras)
-c24	2677	2695	14,30,292,164	movie_red	size=40 fill=#e0e8ff-#6080d0 stroke=1,#404060		乞う、御期待	Stay Tuned!
-c25	2737	2767	50,180,220,24	movie_small	clear=#0a0a0a size=11		©2000 スタジオコミックス・メディアワークス　©2000 テレビ朝日／読売エージェンシー	(C)2000 Studio Comix / MediaWorks|(C)2000 TV Asahi / Yomiuri Agency
-s00	755	795	10,180,300,40	movie_sub		off camera ?	あ、ワタルちゃんだ（?）	Oh, it's Wataru-chan!
-s12	1850	1880	10,180,300,40	movie_sub		Ami ?	あ、でも水だと重い、重い	Oh, it's so heavy|in the water!
-s13	1905	1935	10,180,300,40	movie_sub		Ami ?	水じゃなかったら重たくないもんね	It's light|out of the water.
-s14	1950	1980	10,180,300,40	movie_sub		Ami ?	あ、あるんですけどね、ほんと（?）	Well, it does weigh|something!
-s15	2380	2460	10,180,300,40	movie_sub		All	恋と冒険で、ビーハッピー！	With love and adventure,|be happy!
+key	frame	end	rect	style	options	speaker	jp	en	start
+c00	78	85	14,30,292,164	movie_red	size=46		が	Is Now	71
+c01	97	115	14,30,292,164	movie_red	size=46		TVドラマになった！	a TV|Drama!	86
+c02	247	266	248,0,69,224	movie_role	rotate=-90 clear=col:314		七海マリナ	Marina Nanami	228
+c02	247	266	4,166,242,56	movie_actor			中島礼香	Reika Nakajima	228
+c03	277	310	4,0,62,224	movie_role	rotate=90 clear=col:7		相馬里美	Satomi Soma	270
+c03	277	310	68,166,248,56	movie_actor			宮川由起子	Yukiko Miyagawa	270
+c04	337	355	244,0,73,224	movie_role	rotate=-90 clear=col:314		吉野ミキ	Miki Yoshino	318
+c04	337	355	4,166,238,56	movie_actor			伊藤絵理香	Erika Ito	318
+c05	367	402	4,0,64,224	movie_role	rotate=90 clear=col:7		高原あみ	Ami Takahara	361
+c05	367	402	70,166,246,56	movie_actor			佐藤江梨子	Eriko Sato	361
+c05b	408	415	14,30,292,164	movie_red	size=46		そして	And Then...	403
+c06	427	446	248,0,69,224	movie_role	rotate=-90 clear=col:314		七海ワタル	Wataru Nanami	416
+c06	427	446	4,166,242,56	movie_actor			大山健	Ken Oyama	416
+c07	457	475	4,0,64,224	movie_role	rotate=90 clear=col:7		小暮冴子	Saeko Kogure	448
+c07	457	475	70,166,246,56	movie_actor			高梨もと子	Motoko Takanashi	448
+c08	487	506	244,0,73,224	movie_role	rotate=-90 clear=col:314		北川マイ	Mai Kitagawa	476
+c08	487	506	4,166,238,56	movie_actor			乙葉	Otoha	476
+c09	517	551	4,148,313,26	movie_role	size=13		近藤ルミ　田中エリ　太田洋子	Rumi Kondo   Eri Tanaka   Yoko Ota	507
+c09	517	551	4,178,313,44	movie_actor	size=13		川村亜紀　宮川美香　坂井優美	Aki Kawamura   Mika Miyagawa   Yumi Sakai	507
+c10	577	581	248,0,69,224	movie_role	rotate=-90 clear=col:314		ロシディ・スギヤマ	Rosidy Sugiyama	552
+c10	577	581	4,166,242,56	movie_actor			林真奈美	Manami Hayashi	552
+c11	607	611	4,0,66,224	movie_role	rotate=90 clear=col:7		大野純	Jun Ono	582
+c11	607	611	72,166,244,56	movie_actor			杉山彩子	Ayako Sugiyama	582
+c12	637	641	14,30,292,164	movie_red	size=24 box=14,56,292,44		原作：大倉らいた	Original Story: Raita Okura	612
+c12	637	641	14,112,292,30	movie_red	size=15		「ハッピィサルベージ」（電撃文庫刊）	"Happy Salvage" (Dengeki Bunko)	612
+c13	697	713	10,34,300,156	movie_red	size=34 clear=#dc1e3f		オーストラリアロケーション敢行	Shot on Location|in Australia!	680
+c14	805	815	14,30,292,164	movie_red	size=34		熱演	Passionate|Performances!	800
+c15	1028	1031	14,30,292,164	movie_red	size=46		遂に	At Last...	1023
+c16	1040	1047	14,30,292,164	movie_red	size=34		ビデオ＆DVDで	On Video|& DVD!	1032
+c17	1052	1053	14,30,292,164	movie_red	size=46		発売決定	Coming|Soon!	1048
+c18	1080	1097	14,30,292,164	movie_red	size=34		ビデオ＆DVDで発売決定	Coming Soon on|Video & DVD!	1054
+c19	1100	1113	14,30,292,164	movie_red	size=40		なんと	What's More...	1098
+c20	1136	1157	14,30,292,164	movie_red	size=34		映像特典付	With Bonus|Footage!	1114
+s01	1248	1317	10,180,300,40	movie_sub		Miki	これがミキのメガネ。いい子に見えますか？	Here are Miki's glasses!|Do I look like a good girl?	
+s01b	1333	1347	10,180,300,40	movie_sub		off camera ?	すごいね	You sure do!	
+s02	1348	1378	10,180,300,40	movie_sub		Miki	超正統派に見えますか？（?）	Do I look|prim and proper?	
+s03	1385	1465	10,180,300,40	movie_sub		Miki	よかった。がんばるね	Oh, good!|I'll do my best!	
+c21	1507	1587	76,164,130,38	movie_cam	clear=inpaint:#c040b0,100;#401838,70 grow=3		里美カメラ	Satomi Cam	1478
+s04	1475	1499	10,8,300,36	movie_sub	valign=t	Satomi	今、私、里美が撮ってる	I'm Satomi, and I'm filming!	
+s05	1500	1530	10,8,300,36	movie_sub	valign=t	Satomi	マリナちゃん、大好き	Marina-chan, I love you!	
+s06	1620	1650	10,180,300,40	movie_sub		Satomi	かわいいですね	Isn't she cute?	
+s07	1680	1707	10,180,300,40	movie_sub		Satomi	お、ドアップ	Ooh, extreme close-up!	
+s08	1708	1740	10,180,300,40	movie_sub		Marina / Satomi ?	わっ！（?）　びっくりした	- Whoa!|- You scared me!	
+s09	1755	1784	10,180,300,40	movie_sub		Satomi	ドアップです	It's an extreme close-up!	
+s10	1785	1822	10,180,300,40	movie_sub		Satomi / Marina ?	おはよう　おはよう	- Morning!|- Good morning!	
+s11	1823	1849	10,180,300,40	movie_sub		Satomi	里美でした	Satomi, signing off!	
+c22	2317	2353	14,30,292,164	movie_red	size=34		この続きはビデオ＆DVDで…！！	See the Rest on|Video & DVD...!!	2293
+c23	2497	2639	36,113,58,16	movie_small	fill=#ffffff clear=inpaint:#ffffff,24;#a08890,40 size=11 stroke=1,#806070		TVドラマ	TV Drama	2478
+c23	2497	2639	34,182,124,22	movie_small	fill=#c03060 size=15 stroke=1,#ffffff clear=inpaint:#c03060,90;#ffffff,24		発売＆レンタル	Sale & Rental	2478
+c23	2497	2639	160,158,112,20	movie_small	fill=#2f8f50 size=15 stroke=1,#ffffff clear=inpaint:#40a060,90;#ffffff,24		ビデオ全4巻	4 Videos	2478
+c23	2497	2639	160,177,112,16	movie_small	fill=#3870b0 size=15 stroke=1,#ffffff clear=inpaint:#4080c0,90;#ffffff,24		DVD全2枚	2 DVDs	2478
+c23	2497	2639	186,192,90,15	movie_small	fill=#404040 size=12 stroke=1,#ffffff clear=inpaint:#404040,100;#ffffff,24		（映像特典付）	(with extras)	2478
+c24	2677	2693	14,30,292,164	movie_red	size=40 fill=#e0e8ff-#6080d0 stroke=1,#404060		乞う、御期待	Stay Tuned!	2653
+c25	2737	2759	50,180,220,24	movie_small	clear=#0a0a0a size=11		©2000 スタジオコミックス・メディアワークス　©2000 テレビ朝日／読売エージェンシー	(C)2000 Studio Comix / MediaWorks|(C)2000 TV Asahi / Yomiuri Agency	2696
+s00	755	795	10,180,300,40	movie_sub		off camera ?	あ、ワタルちゃんだ（?）	Oh, it's Wataru-chan!	
+s12	1850	1880	10,180,300,40	movie_sub		Ami ?	あ、でも水だと重い、重い	Oh, it's so heavy|in the water!	
+s13	1905	1935	10,180,300,40	movie_sub		Ami ?	水じゃなかったら重たくないもんね	It's light|out of the water.	
+s14	1950	1980	10,180,300,40	movie_sub		Ami ?	あ、あるんですけどね、ほんと（?）	Well, it does weigh|something!	
+s15	2380	2460	10,180,300,40	movie_sub		All	恋と冒険で、ビーハッピー！	With love and adventure,|be happy!	

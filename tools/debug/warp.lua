@@ -70,13 +70,13 @@ local SCENES = {
   -- In-game menu, encyclopedia (both books with entries opened!), save screen
   ingame_menu        = { kind = "event", event = 10020 },
   encyclopedia_toc   = { kind = "event", event = 10020, setup = unlock_all_items,
-                         steps = { {90, "circle"} } },
+                         steps = { {240, "circle"} } },
   encyclopedia_entry = { kind = "event", event = 10020, setup = unlock_all_items,
-                         steps = { {90, "circle"}, {140, "circle"} } },
+                         steps = { {240, "circle"}, {140, "circle"} } },
   creature_entry     = { kind = "event", event = 10020, setup = unlock_all_items,
-                         steps = { {90, "down"}, {35, "circle"}, {140, "circle"} } },
+                         steps = { {240, "down"}, {35, "circle"}, {140, "circle"} } },
   save_screen        = { kind = "event", event = 10020,
-                         steps = { {90, "down"}, {35, "down"}, {35, "circle"}, {150, "circle"} } },
+                         steps = { {240, "down"}, {35, "down"}, {35, "circle"}, {150, "circle"} } },
 
   -- All 3 shops (Mode 2000)
   shop_thomas = { kind = "event", event = 10001, status3 = true,

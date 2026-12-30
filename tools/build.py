@@ -67,14 +67,19 @@ def repack(disc, destination):
 
 
 def build(disc, markers=False):
+    unpack(disc)
+    image = ROOT / "build" / f"{disc}_en.bin"
+    cue = image.with_suffix(".cue")
     if markers and disc == "happy":
         from markers import stage
-        unpack(disc)
-        image = ROOT / "build/happy_en.bin"
-        cue = image.with_suffix(".cue")
-        run("mkpsxiso.exe", "-y", "-q", "-o", image, "-c", cue, stage())
-        return cue.relative_to(ROOT)
-    return repack(disc, ROOT / "build").relative_to(ROOT)
+        layout = stage()
+    else:
+        from insert import stage
+        layout = stage(disc)
+    run("mkpsxiso.exe", "-y", "-q", "-o", image, "-c", cue, layout)
+    if disc == "otakara":
+        restore_otakara_pvd(image)
+    return cue.relative_to(ROOT)
 
 
 if __name__ == "__main__":

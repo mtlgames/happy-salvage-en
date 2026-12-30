@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check. Phase 6 (Translate) passed 2026-12-29. Nothing of phase 6 is in a build yet: the local Happy build still holds test markers and Otakara is unchanged.
+- **Phase:** 8. QA in the emulator. Phase 7 (Insert, fit, check) passed 2026-12-30: `python -X utf8 tools/check_insert.py`. `tools/build.py` now builds both English discs.
 - **Done:**
   - Phase 0: repo wired; emulator, BIOS and disc tools fetched; `emu.py --selfcheck` and cold-boot smoke pass on both discs.
   - Phase 1: full recon of both discs documented in `docs/re/` (`README.md`, `happy-overview.md`, `happy-text.md`, `otakara.md`, `graphics.md`).
@@ -18,13 +18,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Phase 6: `python -X utf8 tools/check_translation.py` (15 s, all parts in parallel) passes. Script: 15,333 entries in `script/{events,exe}.tsv`, 0 lint problems; Codex reviewed every batch and all 20 story chapters, findings fixed or ruled. Every Critical and Important batch finding has its record in `docs/review-findings.tsv`, tied to the reviewed text (`tools/check_reviews.py`); a kept line that is edited later needs its row updated. Story pass: `tools/story_review.py run` has Codex read every chapter whose text changed (4 at a time, about 4 min for all 20) and writes the verdicts; each report in `work/review/story/` starts with the sha1 of the text it read, and `check` fails on any other text. So after any script edit in phase 7, run it again. `docs/polish.md` fully ticked. Rows left without English on purpose: habitat, party and number records (never drawn, `docs/re/english.md`) and blank padding.
   - Phase 6 graphics: 9 groups, 311 pictures in `gfx/out/<group>/` from `gfx/<group>.tsv` + `gfx/styles.tsv`. `tools/gfx_draw.py [GROUP]` redraws and hands over to `tools/gfx_<group>.py` where a group has its own script; `tools/gfx.py check GROUP` compares with the originals.
   - Phase 6 movies: English for the staff roll (`LAST`), the commercial (`HAPPY1`) and the drama promo (`HAPPY2`) in `gfx/movies/*.tsv`, drawn on real frames by `tools/movies.py draw`. `OP`, `HOUKAI` and `Z3202243` need nothing.
-- **Next (phase 7):**
-  - Full names (D12): the 14 rows of `docs/wide.tsv` need a longer slot or a wider window. `batches.py` accepts them only while their shortfall is exactly the one listed. Item names: 17-byte field with stats behind it, so move them to a table of their own. Phase 7 is not done until the file has no rows; make its check say so.
-  - Text: make the default `tools/build.py happy` write the English from `script/*.tsv` through the phase 5 renderer (`tools/english.asm`, `tools/latin.py`, `tools/windows.py`); today only `--markers` does. Relocate where byte slots are too tight.
-  - Graphics: re-import `gfx/out/` with `gfx.Tim.replace` into every path `gfx/images.tsv` lists (HUD plates sit in 3 `.P` archives, buttons in 2 PAKs). Check in game that the options-screen highlights (`m137_*`) line up with the new background. The other 11 px styles (`happy_screens_spec`, `happy_menus_rname`, `happy_menus_rlabel`) are still antialiased: judge them in game, `aa=0` if they blur.
-  - Movies: re-encode only the blocks the text touches, within the 16 MB carry limit (D10). Caption times in `happy1.tsv` / `happy2.tsv` are good to half a second: find exact cuts first (s07-s11 of `happy2` are matched to the sound).
-  - Put one command in `docs/status.json` for the phase: `batches.py lint`, control codes, `romdiff.py`, `check_translation.py`.
-  - Verify a newly written memory card after giving the BIOS title sufficient space. Recheck viewer-only prompts on real routes in phase 8.
+  - Phase 7: `tools/insert.py` (text, relocated strings and item table), `gfx.insert`, `tools/movies.py`/`mdec.py` (only touched macroblocks re-encoded). `docs/wide.tsv` is empty. Patch carry: happy 15.0 MB, Otakara 15.4 MB (limit 16, `patchaudit.py` ok). 28 tests and both cold-boot smokes pass. 26/26 scenes on the English build; options highlights aligned with the original; a save written in game carries the full card title.
+- **Next (phase 8):**
+  - QA tour and visual QA per SKILL.md; recheck viewer-only prompts on real routes.
+  - Judge the antialiased 11 px styles in game (`happy_screens_spec`, `happy_menus_rname`, `happy_menus_rlabel`); `aa=0` if they blur.
+  - Look at spaced full-width digits (shop funds and prices, play time) and the movies played on the built discs.
+  - Regenerate the Otakara scene states on the English build (not done in phase 7).
 - **Open bugs:** none.
 - **Waiting on the user (not blocking):**
   - Keyboard input in the emulator window (`tools/pcsx/`) is not tested: it needs window focus. `--selfcheck` proves pad input only.

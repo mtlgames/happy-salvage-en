@@ -12,14 +12,14 @@ m131_sp11	5,3,114,14	Crew		happy_menus_blue
 m131_sp12	5,3,114,14	Standby		happy_menus_blue
 m131_sp13	5,3,114,14	Crew of 3   Set Sail		happy_menus_blue
 m132_sp13	5,3,114,14	Crew of 5   Set Sail		happy_menus_blue
-m137_sp00	0,0,40,16	Vibration		happy_menus_opt
-m137_sp01	0,0,52,16	Sound		happy_menus_opt
-m137_sp02	0,0,52,16	Voice		happy_menus_opt
-m137_sp03	0,0,44,16	Voice Volume	box=-1,0,46,16 size=9	happy_menus_opt
-m137_sp08	0,0,56,16	Mono		happy_menus_opt
-m137_sp09	0,0,28,16	On		happy_menus_opt
-m137_sp10	0,0,28,16	Off		happy_menus_opt
-m137_sp17	0,0,52,16	Stereo		happy_menus_opt
+m137_sp00	0,0,40,16	Vibration	box=0,-2,40,16	happy_menus_opt
+m137_sp01	0,0,52,16	Sound	box=0,-2,52,16	happy_menus_opt
+m137_sp02	0,0,52,16	Voice	box=0,-2,52,16	happy_menus_opt
+m137_sp03	0,0,44,16	Voice Volume	box=-1,-2,46,16 size=9	happy_menus_opt
+m137_sp08	0,0,56,16	Mono	box=0,-2,56,16	happy_menus_opt
+m137_sp09	0,0,28,16	On	box=0,-2,28,16	happy_menus_opt
+m137_sp10	0,0,28,16	Off	box=0,-2,28,16	happy_menus_opt
+m137_sp17	0,0,52,16	Stereo	box=0,-2,52,16	happy_menus_opt
 m137_sp18	4,1,56,15	Vibration	box=10,1,40,15	happy_menus_optrow
 m137_sp19	4,2,60,13	Sound	box=7,1,52,15	happy_menus_optrow
 m137_sp19	72,2,58,13	Mono	box=72,1,56,15	happy_menus_optrow

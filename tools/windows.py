@@ -92,7 +92,15 @@ def expand(e, text):
 
 
 LIMITS = limits()
-FIXED = {"item": 96, "rank": 48, "heroine": 48}  # name cells the game follows with a count or price
+FIXED = {"item": 114, "rank": 48, "heroine": 48}  # name cells the game follows with a count or price
+# tools/insert.py moves these out of their original slots: item names into 32-byte rows, the rest behind the glyph code.
+RELOCATED = {"exe:80011664", "exe:8001188C", "exe:80017850", "exe:800182FC", "exe:8001841C"}
+
+
+def room(e):
+    if not e.slot:
+        return 254
+    return 31 if e.box == "item" else 99 if e.id in RELOCATED else e.slot - 1
 
 
 def budget(e):
@@ -149,7 +157,7 @@ def layout(e, en):
     text = plain(en)
     if not e.slot:
         return wrap(text, budget(e)[0])
-    return pad(text, FIXED[e.box], e.slot - 1) if e.box in FIXED else text
+    return pad(text, FIXED[e.box], room(e)) if e.box in FIXED else text
 
 
 def problems(e, en):
@@ -167,8 +175,8 @@ def problems(e, en):
         out.append(f"wraps to {len(shown)} lines, the window has {rows}: cut about "
                    f"{sum(map(len, shown[rows:]))} letters")
     size = len(latin.encode(text, not e.slot))
-    if size > (e.slot - 1 if e.slot else 254):
-        out.append(f"{size} bytes, room for {e.slot - 1 if e.slot else 254}")
+    if size > room(e):
+        out.append(f"{size} bytes, room for {room(e)}")
     return out
 
 

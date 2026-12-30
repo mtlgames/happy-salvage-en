@@ -3,6 +3,7 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 sys.path.append(str(Path(__file__).resolve().parents[1] / "tools"))
 import batches
@@ -53,7 +54,8 @@ class TestTranslationGates(unittest.TestCase):
         entries = batches.index()
         entry = entries["item:61"]
         self.assertEqual(batches.width_problems(entry, entry["en"]), [])
-        self.assertIn("docs/wide.tsv", batches.width_problems(entry, "Fits")[0])  # a stale flag
+        with mock.patch.dict(batches.WIDE, {"item:61": "20 bytes, room for 17"}):
+            self.assertIn("docs/wide.tsv", batches.width_problems(entry, "Fits")[0])  # a stale flag
         self.assertTrue(batches.width_problems(entries["item:3"], "A name far too long for its cell"))
 
     def test_subtitles_on_screen_together_must_not_overlap(self):

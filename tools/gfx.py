@@ -142,7 +142,7 @@ def walk(name, data, steps, change=None):
     result = walk(step, entry.data, rest, change)
     if not change:
         return result
-    if len(result) != len(entry.data):
+    if len(result) != len(entry.data) and repack is not archives.pack_nfp:  # NFP members are whole sectors
         raise ValueError(f"{name}>{step} changed size")
     entry.data = result
     return repack(entries)
@@ -164,6 +164,40 @@ def load(row):
         slot = archives.unpack_maps(data, source("happy", extract.EXE))[int(steps[0][1:])]
         return Tim(walk("slot.P", slot, steps[1:]), clut)
     return Tim(walk(name, data, steps), clut)
+
+
+def insert(disc, files):
+    """Every redraw of one disc put back into its containers: {path: bytes}. `files` holds already-patched ones."""
+    out = dict(files)
+    for row in rows(GFX / "images.tsv"):
+        path = GFX / "out" / row["group"] / f"{row['key']}.png"
+        if row["disc"] != disc or not path.exists():
+            continue  # no PNG: a "keep" row, which problems() checks
+        name, *steps = row["path"].split(">")
+        clut = int(steps.pop()[4:]) if steps and steps[-1].startswith("clut") else 0
+        data = out[name] if name in out else source(disc, name)
+        picture = Image.open(path)
+
+        def change(old):
+            return Tim(old, clut).replace(picture)
+
+        if name.endswith("MAP.P"):
+            exe = out.get(extract.EXE) or source("happy", extract.EXE)
+            slots = archives.unpack_maps(data, source("happy", extract.EXE))
+            slot = int(steps[0][1:])
+            slots[slot] = walk("slot.P", slots[slot], steps[1:], change)
+            out[name], table = archives.pack_maps(slots)
+            if table != exe[archives.MAP_INDEX:archives.MAP_INDEX + len(table)]:
+                raise ValueError(f"{row['key']}: MAP.P slots moved")
+        else:
+            out[name] = walk(name, data, steps, change)
+    for name in out:
+        if name.endswith(".NFP"):  # English compresses differently; keep every file where the disc has it
+            size = len(source(disc, name))
+            if len(out[name]) > size:
+                raise ValueError(f"{name} grew by {len(out[name]) - size} bytes")
+            out[name] = out[name].ljust(size, b"\0")
+    return {name: data for name, data in out.items() if name in files or data != source(disc, name)}
 
 
 def export():

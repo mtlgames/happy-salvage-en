@@ -7,7 +7,10 @@ own movie frame (footage: never committed), so phase 7 can put the rects back in
 Columns: key, frame (one that shows the text), rect x,y,w,h, jp, en; optional style + options as in gfx_draw.py.
 Rows without a style are credits: "*" starts a role line, an empty line is a gap, all centred on black.
 Style movie_sub is a subtitle of speech, drawn over the picture; its `end` column is the last frame and `speaker` says
-who talks ("?" = not certain). A picture shows every row that is on screen in its frame."""
+who talks ("?" = not certain). A picture shows every row that is on screen in its frame. The build draws a row on frames
+`start` (default `frame`) to `end`; a row without a style is on screen as long as the card in its preview frame."""
+import hashlib
+import os
 import re
 import subprocess
 import sys
@@ -18,6 +21,7 @@ from PIL import Image
 
 import gfx
 import gfx_draw
+import mdec
 
 MOVIES = {"last": "work/happy/tree/LAST.STR", "happy1": "work/otakara/tree/VOICE/HAPPY1.STR",
           "happy2": "work/otakara/tree/VOICE/HAPPY2.STR"}
@@ -122,6 +126,121 @@ def draw(movie):
         sheet.save(gfx.ROOT / f"work/gfx/movies_{movie}.png")
     print(f"{movie}: {len(pairs)} drawn, {bad} failed")
     return bad
+
+
+def pictures(movie):
+    """Every frame of the movie in order, RGB."""
+    raw = FRAMES / f"{movie}.{os.getpid()}.2352"  # two runs may decode at once
+    FRAMES.mkdir(parents=True, exist_ok=True)
+    subprocess.run([sys.executable, "-X", "utf8", "tools/skill.py", "str2352.py", MOVIES[movie], str(raw)],
+                   cwd=gfx.ROOT, check=True, stdout=subprocess.DEVNULL)
+    width, height = (320, 240) if movie == "last" else (320, 224)
+    size = width * height * 3
+    with subprocess.Popen(["ffmpeg", "-v", "error", "-f", "psxstr", "-i", str(raw), "-an", "-f", "rawvideo",
+                           "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE) as p:
+        while len(data := p.stdout.read(size)) == size:
+            yield np.frombuffer(data, np.uint8).reshape(height, width, 3)
+    if p.returncode:
+        sys.exit(f"ffmpeg failed on {movie}")
+    raw.unlink()
+
+
+def fades(movie, cards):
+    """{frame: [(key, strength)]} of the staff roll cards: white on black, faded in and out. A card is on screen as
+    long as its first rect keeps the shape it has in its preview frame."""
+    boxes, refs = {}, {}
+    numbers = {int(rows[0]["frame"]) for rows in cards.values()}
+    every = []
+    for n, frame in enumerate(pictures(movie)):
+        every.append(np.clip(frame[..., 1].astype(np.int16) - 16, 0, None).astype(np.uint8))
+        if n in numbers:
+            for key, rows in cards.items():
+                if int(rows[0]["frame"]) == n:
+                    x, y, w, h = boxes[key] = tuple(map(int, rows[0]["rect"].split(",")))
+                    refs[key] = every[n][y:y + h, x:x + w].astype(float)
+    out = {}
+    for key, (x, y, w, h) in boxes.items():
+        ref = refs[key]
+        norm = (ref ** 2).sum()
+
+        def strength(n):
+            part = every[n][y:y + h, x:x + w].astype(float)
+            dot = (part * ref).sum()
+            return dot / norm if dot / np.sqrt(norm * (part ** 2).sum() + 1e-9) > 0.85 else 0.0
+
+        n = int(cards[key][0]["frame"])
+        for step in (-1, 1):
+            at = n if step < 0 else n + 1
+            while 0 <= at < len(every) and (alpha := strength(at)) > 0.04:
+                out.setdefault(at, []).append((key, min(1.0, alpha)))
+                at += step
+    return out
+
+
+def patched(movie):
+    """The movie with its English drawn into the STR, as bytes. Cached: it takes minutes."""
+    tsv = SOURCE / f"{movie}.tsv"
+    original = (gfx.ROOT / MOVIES[movie]).read_bytes()
+    stamp = hashlib.sha1(original[:1 << 20] + b"".join(
+        p.read_bytes() for p in (tsv, gfx.GFX / "styles.tsv", Path(__file__), Path(mdec.__file__),
+                                 Path(gfx_draw.__file__)))).hexdigest()[:16]
+    cache = gfx.ROOT / f"work/fmv/built/{movie}_{stamp}.str"
+    if cache.is_file():
+        return cache.read_bytes()
+
+    styles = {r["name"]: r["options"] for r in gfx.rows(gfx.GFX / "styles.tsv")}
+    rows = gfx.rows(tsv)
+    cards = {}
+    for row in rows:
+        cards.setdefault(row["key"], []).append(row)
+    if movie == "last":
+        plates = {}
+        for key, group in cards.items():
+            plate = Image.new("RGBA", (320, 240), (0, 0, 0, 255))
+            for row in group:
+                plate = credit(plate, row)
+            plates[key] = np.array(plate.convert("RGB"))
+        active = fades(movie, cards)
+    else:
+        active = {}
+        for row in rows:
+            for n in range(int(row.get("start") or row["frame"]), int(row["end"]) + 1):
+                active.setdefault(n, []).append(row)
+
+    stream = mdec.Str(original)
+    for n, jp in enumerate(pictures(movie)):
+        if n not in active:
+            continue
+        if movie == "last":
+            en = jp.copy()
+            for key, alpha in active[n]:
+                for row in cards[key]:
+                    x, y, w, h = map(int, row["rect"].split(","))
+                    en[y:y + h, x:x + w] = np.round(plates[key][y:y + h, x:x + w] * alpha)
+        else:
+            base = Image.fromarray(jp).convert("RGBA")
+            image = base.copy()
+            for row in active[n]:
+                image = gfx_draw.draw_label(image, dict(row, rects=row["rect"], text=row["en"]), styles,
+                                            np.array(base))
+            en = np.array(image.convert("RGB"))
+        height, width = jp.shape[:2]
+        down = (height + 15) // 16
+        differs = np.zeros((down * 16, width), bool)
+        # A release patch carries every re-encoded block: leave those whose pixels barely change, and spend fewer
+        # bits on the rest (the staff roll is white on black and takes it best).
+        differs[:height] = np.abs(en.astype(int) - jp).max(2) > 32
+        blocks = differs.reshape(down, 16, width // 16, 16).any((1, 3))
+        changed = [c * down + r for r, c in zip(*np.nonzero(blocks))]
+        if changed:
+            try:
+                floors = (9, 12, 16, 22, 30) if movie == "last" else (5, 7, 9, 12)
+                stream.put(n + 1, mdec.replace(stream.frame(n + 1), en, changed, stream.capacity(n + 1), floors))
+            except ValueError as error:
+                raise ValueError(f"{movie} frame {n}, {len(changed)} blocks: {error}") from error
+    cache.parent.mkdir(parents=True, exist_ok=True)
+    cache.write_bytes(stream.data)
+    return bytes(stream.data)
 
 
 def check():

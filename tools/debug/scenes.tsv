@@ -12,10 +12,10 @@ omake	800DFB5E=64	3400
 
 # In-game menu, encyclopedia (with unlocked entries opened) & 3-slot save screen
 ingame_menu	800BF012=ED	3100
-encyclopedia_toc	800BEFDA=01	3300
-encyclopedia_entry	800BEFDA=03	3600
-creature_entry	800BEFDA=04	3600
-save_screen	800BF012=EE	3800
+encyclopedia_toc	800BEFDA=01	3500
+encyclopedia_entry	800BEFDA=03	3800
+creature_entry	800BEFDA=04	3800
+save_screen	800BF012=EE	4000
 
 # All 3 shops
 shop_thomas	800BF012=D0	3200
