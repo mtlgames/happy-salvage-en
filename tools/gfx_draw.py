@@ -10,7 +10,7 @@ gfx/<group>.tsv: key, rects, text, style, options. One row per label; several ro
   style    a row of gfx/styles.tsv: name, options
   options  "name=value .." over the style's own (values hold no spaces):
     clear   #rrggbb | alpha | none | row (each pixel row's commonest colour) | col:N (each row's colour at image column N)
-            | inpaint:#rrggbb,DIST;.. (pixels within DIST of those colours, grown 2, filled from around them; grow=N)
+            | edges (blended from the lines just outside the rect: soft backgrounds) | inpaint:#rrggbb,DIST;.. (pixels within DIST of those colours, grown 2, filled from around them; grow=N)
     font    game (tools/latin.py, size = whole zoom, space = word gap) or a file in fonts/;  size  pixels;  aa=0 hard edges
     fill    #rrggbb or #top-#bottom gradient
     stroke  "width,#rrggbb;width,#rrggbb" from the text outwards;  shadow  dx,dy,#rrggbb;  glow  radius,#rrggbb
@@ -83,6 +83,9 @@ def wrap(text, width, o):
                 line = word
             else:
                 line = longer
+        head, _, last = out[-1].rpartition(" ") if out else ("", "", "")
+        if line and " " not in line and head and line_mask(f"{last} {line}", o).width <= width:
+            out[-1], line = head, f"{last} {line}"  # no word alone on the last line
         out.append(line)
     return out
 
@@ -194,6 +197,11 @@ def clear(image, rect, o, original):
             pixels[fresh] = total[fresh] / near[fresh][:, None]
             known |= fresh
         part[:] = pixels.round()
+    elif how == "edges":
+        across, down = np.arange(1.0, w + 1)[None, :, None], np.arange(1.0, h + 1)[:, None, None]
+        sides = ((a[y:y + h, x - 1][:, None], across), (a[y:y + h, x + w][:, None], w + 1 - across),
+                 (a[y - 1, x:x + w][None], down), (a[y + h, x:x + w][None], h + 1 - down))
+        part[:] = (sum(line / far for line, far in sides) / sum(1 / far for _, far in sides)).round()
     else:
         part[:] = (*colour(how), 255)
     return Image.fromarray(a)

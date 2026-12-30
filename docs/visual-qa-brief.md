@@ -36,4 +36,18 @@ Standing non-bugs, `ok`:
 - an empty button in the bonus menu, voice or gallery screens: locked until the game is finished;
 - Otakara Disc: the logos シスター・プリンセス and 悠久組曲, and Japanese inside a screenshot of another game: they stay;
 - the old map's place names and the handwriting on the right-hand page of the book: English in the original;
-- the font's comma is a dot with a one-pixel tail: read it as a comma where the sentence wants one.
+- the font's comma is a dot with a one-pixel tail: read it as a comma where the sentence wants one;
+- a choice list starts beside its cursor at the left, in a box of the original's size: room left over on the right is
+  fine;
+- repeated letters ("eeelse", "iiit", "maintenaaance") are a character's drawl, from ですぅ and the like;
+- the nine labels under "Total by Type" on the status page are narrow: their cells are 24 px wide;
+- a gull or the player's figure passing over a name plate; the see-through name at the top of a voice page;
+- "Happy Salvage" in spaced capitals and letters is the memory card's own wide title text;
+- "No. 141B, from Parkland Holiday" where the original repeats 141A: a misprint put right; and 16021:49 ("a day of
+  sunbathing"), 990:8, 1416:8 ("what a figure") and 1101:12 ("missing him": the fiance is revealed later) are ruled
+  wordings;
+- the Sister Princess cards speak with a sister's fondness only: "outing" for デート is decision D11;
+- the Otakara Disc's two movies (o_hs_commercial, o_hs_making): the English already in the original ("In Island...",
+  "Be Happy!", logos, KING RECORDS, REC) stays; video blocks and blur are in the original footage; a subtitle shows only
+  while someone speaks, so the Japanese shot has none to compare with;
+- the panel behind the three labels of the Otakara Disc's Happy Salvage menu.

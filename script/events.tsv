@@ -742,7 +742,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 500:15	dialogue	ラナイ	「ワタル、なにする人？　ラナイは{br}　こう見えても酋長の孫娘！」	"What Wataru do? Ranai may not look it, but she is Chief's granddaughter!"	0500.TXT	27	02AFBB	61	0
 500:16	dialogue	ラナイ	「こうして、{br}　ときどき物を交換にくる…」	"Sometimes Ranai come here like this, trade things..."	0500.TXT	29	02B05B	41	0
 500:17	dialogue	ワタル	「物？」	"Things?"	0500.TXT	30	02B0BD	8	0
-500:18	dialogue	ラナイ	「そう！　貝とかポトラとか、{br}　マハロ酒とかマハロの神さま彫った{br}　木彫りの人形とか…」	"Yes! Shells, Potra, Mahalo liquor, wooden dolls carved like Mahalo gods..."	0500.TXT	32	02B128	86	0
+500:18	dialogue	ラナイ	「そう！　貝とかポトラとか、{br}　マハロ酒とかマハロの神さま彫った{br}　木彫りの人形とか…」	"Yes! Shells, Potra, Mahalo liquor, wooden dolls carved like Mahalo God..."	0500.TXT	32	02B128	86	0
 500:19	dialogue	ラナイ	「たくさんたくさん！」	"Many, many things!"	0500.TXT	34	02B1E0	22	0
 500:20	dialogue	ワタル	「ふ～ん…あっ、僕は一応サルベージ{br}　をやってるんだ…」	"Hmm... Oh, I'm a salvager, sort of..."	0500.TXT	35	02B22F	55	0
 500:21	dialogue	ラナイ	「…サルベージャー…」	"...Salvager..."	0500.TXT	38	02B2D5	22	0
@@ -1362,7 +1362,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 970:13	dialogue	ワタル	「そうなんですか？{br}　それで上手くいきました？」	"Is that so? Did it go well, then?"	0970.TXT	36	05B02F	47	0
 970:14	dialogue	ロシディ	「大失敗！{br}　あんまりしつこく聞くものだから{br}　嫌われちゃったわ！」	"A complete failure! I was so persistent with my questions that he's taken a dislike to me!"	0970.TXT	38	05B0CC	66	0
 970:15	dialogue	ラナイ	「う～ん、お爺ちゃん、頑固だから{br}　ね～」	"Hmm, Grandpa very stubborn~"	0970.TXT	40	05B17B	41	0
-970:16	dialogue	ラナイ	「マハロの神さまの話は、{br}　信じられる者にしか教えないん{br}　だって！」	"Grandpa say he only tell story of Mahalo gods to people he can trust!"	0970.TXT	42	05B211	68	0
+970:16	dialogue	ラナイ	「マハロの神さまの話は、{br}　信じられる者にしか教えないん{br}　だって！」	"Grandpa say he only tell story of Mahalo God to people he can trust!"	0970.TXT	42	05B211	68	0
 970:17	dialogue	ワタル	「ふ～ん…」	"Hmm..."	0970.TXT	43	05B28E	12	0
 970:18	dialogue	ラナイ	「先生は信頼できるのになあ～」	"But Sensei is person he can trust~"	0970.TXT	45	05B307	30	0
 970:19	dialogue	ロシディ	「ウフフッ、ありがとう…」	"Hehe, thank you..."	0970.TXT	47	05B391	26	0
@@ -1405,7 +1405,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 990:5	dialogue	ワタルメット無し	「まあね…　本当は僕が未熟で{br}　いろいろ迷惑かけちゃたんだけど」	"Pretty much... Though really, I was so green that I caused her all kinds of trouble."	0990.TXT	13	05E38A	63	0
 990:6	dialogue	マリナメット無し	「そう…{br}　なんだかワケありみたいだね…」	"Oh... Sounds like there's a story there..."	0990.TXT	15	05E432	41	0
 990:7	dialogue	ロシディメット無し	「ウフフッ…　七海くんは立派な助手だったわよ…」	"Hehe... You were a splendid assistant, Nanami-kun..."	0990.TXT	18	05E4C2	48	0
-990:8	dialogue	マリナメット無し	「うわあああ、すごいスタイル…」	"Whoaaa, she's got such style..."	0990.TXT	22	05E59E	32	0
+990:8	dialogue	マリナメット無し	「うわあああ、すごいスタイル…」	"Whoaaa, what a figure..."	0990.TXT	22	05E59E	32	0
 990:9	dialogue	ルーリー	「ルーリー負けちゃったみゅう…」	"Ruly can't beat that, myu..."	0990.TXT	25	05E637	32	0
 990:10	dialogue	ワタルメット無し	「で、でも先生、シーズアイの場所を{br}　どうやって特定したんですか？」	"B-But Sensei, how did you pinpoint the location of the Sea's Eye?"	0990.TXT	26	05E69B	67	0
 990:11	dialogue	ワタルメット無し	「確か不思議な磁場で、コンパスが{br}　使えなかったはずじゃ…」	"I thought there was a strange magnetic field that made compasses useless..."	0990.TXT	27	05E722	59	0
@@ -2217,7 +2217,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 1101:9	dialogue	ワタル	「あのことがなかったら、{br}　今みたいに無事サルベージを{br}　続けられていたかどうか…」	"If it hadn't, I don't know if I'd still be salvaging safely like I am now..."	1101.TXT	33	0865AE	82	0
 1101:10	dialogue	ワタル	「本当に先生には、いろいろな事を{br}　教えてもらってばかりですね…」	"I'm really always learning all kinds of things from you, Sensei..."	1101.TXT	34	086639	65	0
 1101:11	dialogue	ロシディ	「そんなこともないでしょう？{br}　私も七海くんには、いろいろ{br}　教わってるわよ…」	"Oh, I wouldn't say that. I learn all sorts of things from you too, Nanami-kun..."	1101.TXT	36	0866DD	78	0
-1101:12	dialogue	ロシディ	「婚約者の事を思い出して落ち込んで{br}　いた私を、励ましてくれたのも七海{br}　くんだったし…」	"When I felt low thinking of him, you cheered me up, Nanami-kun..."	1101.TXT	38	08678E	88	0
+1101:12	dialogue	ロシディ	「婚約者の事を思い出して落ち込んで{br}　いた私を、励ましてくれたのも七海{br}　くんだったし…」	"You were the one who cheered me up when I was missing him, Nanami-kun..."	1101.TXT	38	08678E	88	0
 1101:13	dialogue	ロシディ	「今だって、七海くんに助けて{br}　もらっているんだもの！」	"And even now, here you are helping me, Nanami-kun!"	1101.TXT	40	086849	55	0
 1101:14	dialogue	ワタル	「そんな…」	"Oh, I hardly did anything..."	1101.TXT	41	0868C2	12	0
 1101:15	dialogue	ロシディ	「これからもよろしくね、{br}　素敵なパートナーの七海くん！」	"Let's keep working together, Nanami-kun, my wonderful partner!"	1101.TXT	43	086931	57	0
@@ -3445,7 +3445,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 1416:5	dialogue	ワタルメット無し	「まあね…　本当は僕が未熟で{br}　いろいろ迷惑かけちゃったん{br}　だけど」	"Pretty much... Though really, I was so green that I caused her all kinds of trouble."	1416.TXT	16	0C83C3	68	0
 1416:6	dialogue	マリナメット無し	「そう…{br}　なんだかワケありみたいだね…」	"Oh... Sounds like there's a story there..."	1416.TXT	18	0C8470	41	0
 1416:7	dialogue	ロシディメット無し	「ウフフッ…{br}　七海くんは立派な助手だったわよ…」	"Hehe... You were a splendid assistant, Nanami-kun..."	1416.TXT	20	0C8506	49	0
-1416:8	dialogue	マリナメット無し	「うわあああ、すごいスタイル…」	"Whoaaa, she's got such style..."	1416.TXT	22	0C85A0	32	0
+1416:8	dialogue	マリナメット無し	「うわあああ、すごいスタイル…」	"Whoaaa, what a figure..."	1416.TXT	22	0C85A0	32	0
 1416:9	dialogue	ルーリー水着	「ルーリー負けちゃったみゅう…」	"Ruly can't beat that, myu..."	1416.TXT	27	0C8667	32	0
 1416:10	dialogue	ワタルメット無し	「で、でも先生、シーズアイの場所を{br}　どうやって特定したんですか？」	"B-But Sensei, how did you pinpoint the location of the Sea's Eye?"	1416.TXT	31	0C86FC	67	0
 1416:11	dialogue	ワタルメット無し	「確か不思議な磁場で、コンパスが{br}　使えなかったはずじゃ…」	"I thought there was a strange magnetic field that made compasses useless..."	1416.TXT	32	0C8783	59	0
@@ -7089,7 +7089,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 2810:19	dialogue	ワタル	「うん、ありがとう…マリナ…」	"Yeah, thanks... Marina..."	2810.TXT	41	190967	30	0
 2810:20	dialogue	ワタル	「なんだか今日のマリナ、すごく{br}　カワイク思えたなあ～」	"Marina seemed really cute today, somehow..."	2810.TXT	46	190A08	55	0
 2810:21	dialogue	ワタル	「う～ん、なぜなんだろう…」	"Hmmm, I wonder why..."	2810.TXT	47	190A78	28	0
-2951:0	dialogue	ワタル	「なるほど…じゃあ、この海域に{br}　第二のシーズアイがあると？」	"I see... So you think the second Sea's Eye is in these waters?"	2951.TXT	4	191096	61	0
+2951:0	dialogue	ワタル	「なるほど…じゃあ、この海域に{br}　第二のシーズアイがあると？」	"I see... So you think the Second Sea's Eye is in these waters?"	2951.TXT	4	191096	61	0
 2951:1	dialogue	ロシディ	「ええ、おそらくね…」	"Yes, most likely..."	2951.TXT	7	191132	22	0
 2951:2	dialogue	ロシディ	「七海くん、今度のサルベージには{br}　私も同行するわ…{br}　さっそく行ってみましょう！」	"Nanami-kun, I'm coming along on this salvage... Let's go there right away!"	2951.TXT	12	1911C2	82	0
 2952:0	dialogue	マリナメット無し	「ワタルちゃん！{br}　ほら、水の色が変わってるよ！」	"Wataru-chan! Look, the water's changed color!"	2952.TXT	10	1918DE	49	0
@@ -9628,7 +9628,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 55105:15	dialogue	マリナ	「そう…{br}　無理しないでがんばってね！」	"Okay... Don't push yourself too hard, but good luck out there!"	55105.TXT	74	26BA8F	39	0
 5520:0	dialogue	ロシディメット無し	「私がいくわ…{br}　いいわね、七海くん」	"I'll go... Is that all right, Nanami-kun?"	5520.TXT	7	26C0B1	37	0
 5520:1	dialogue	ワタルメット無し	「はい、もちろんです！」	"Yes, of course!"	5520.TXT	8	26C11A	24	0
-5530:0	dialogue	ロシディメット	「ここまでは第二のシーズアイと{br}　同じね…」	"So far, it's the same as the second Sea's Eye..."	5530.TXT	3	26C867	43	0
+5530:0	dialogue	ロシディメット	「ここまでは第二のシーズアイと{br}　同じね…」	"So far, it's the same as the Second Sea's Eye..."	5530.TXT	3	26C867	43	0
 5530:1	dialogue	ワタルメット	「はい…」	"Yes..."	5530.TXT	4	26C8D1	10	0
 55303:0	dialogue	ロットワイラー	「ム、ちょうどいい…{br}　これを持っていけ」	"Hm, good timin'... Here, take this with ya."	55303.TXT	4	26D891	41	0
 55303:1	dialogue	ワタル	「えっ、これは…」	"Huh? What's this..."	55303.TXT	5	26D8F3	18	0
@@ -10016,7 +10016,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 55701:4	choice		そうですね…	I guess so...	55701.TXT	14	280A9E	12	0
 55701:5	choice		いいえ、全然！	No, not at all!	55701.TXT	14	280AAD	14	0
 55701:6	dialogue	ワタル	「そうですね…　正直、なんだか{br}　やっぱり少し怖い気がします」	"I guess so... To be honest, I do feel a little scared, after all."	55701.TXT	18	280B24	61	0
-55701:7	dialogue	ワタル	「三つ目のシーズアイに行く前、{br}　先生にあんな事を言ったクセに…{br}　おかしいですよね？」	"And after what I said to you before the third Sea's Eye, Sensei... Funny, isn't it?"	55701.TXT	19	280B9A	86	0
+55701:7	dialogue	ワタル	「三つ目のシーズアイに行く前、{br}　先生にあんな事を言ったクセに…{br}　おかしいですよね？」	"And after what I said to you before the Third Sea's Eye, Sensei... Funny, isn't it?"	55701.TXT	19	280B9A	86	0
 55701:8	dialogue	ロシディ	「そんなことないわよ…{br}　私も、なんだか怖いもの…{br}　でも、私が怖いのはね…」	"Not at all... I'm a bit scared myself... But what scares me is..."	55701.TXT	22	280C5E	76	0
 55701:9	dialogue	ロシディ	「たどり着いてしまうこと…{br}　…全てが終わってしまうんじゃ{br}　ないかっていうことなの…」	"Actually getting there... ...That everything might come to an end..."	55701.TXT	24	280D0F	86	0
 55701:10	dialogue	ワタル	「先生…やっぱり、まだ…」	"Sensei... So you're still..."	55701.TXT	25	280DA0	26	0
@@ -10105,7 +10105,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 5590:7	dialogue	ロシディ	「ええ、まとめておこうと思ってね…」	"Yes, I thought I'd put it in order..."	5590.TXT	23	2843FB	36	0
 5590:8	dialogue	ロシディ	「それに少し調べてみたんだけど、{br}　最後の海底ピラミッドを調査する{br}　にも、かなり役立ちそうなのよ」	"And from what I've seen so far, it should be quite a help when we finally explore the Undersea Pyramid."	5590.TXT	25	284484	98	0
 5590:9	dialogue	ワタル	「なるほど…」	"I see..."	5590.TXT	26	28451F	14	0
-5590:10	dialogue	ロシディ	「いい？　七海くん、約束して！{br}　最後のピラミッドに行くときは{br}　必ず私に声をかけてね？」	"Now, Nanami-kun, promise me! When you go to the Undersea Pyramid, be sure to let me know, all right?"	5590.TXT	28	284590	88	0
+5590:10	dialogue	ロシディ	「いい？　七海くん、約束して！{br}　最後のピラミッドに行くときは{br}　必ず私に声をかけてね？」	"Now, Nanami-kun, promise me! When you go to the last pyramid, be sure to let me know, all right?"	5590.TXT	28	284590	88	0
 5590:11	dialogue	ワタル	「はい…もちろんです…{br}　でも、先生？」	"Yes... Of course I will... But, Sensei?"	5590.TXT	29	284621	39	0
 5590:12	dialogue	ロシディ	「なあに？」	"What is it?"	5590.TXT	31	2846AB	12	0
 5590:13	dialogue	ワタル	「その…{br}　本当にもう大丈夫なんですか？」	"Um... Are you really all right now?"	5590.TXT	32	2846F2	41	0
@@ -12386,7 +12386,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 7151:24	dialogue	ワタル	「先生、まだ、リュージさんのことを{br}　忘れられないんだ…」	"Sensei still can't forget Ryuji-san..."	7151.TXT	46	30E550	57	0
 7151:25	dialogue	おじさんＢ	「オノ教授といえば…」	"Speaking of Professor Ono..."	7151.TXT	47	30E5BF	22	0
 7151:26	dialogue	おじさんＢ	「数年前に海底遺跡調査中に行方を{br}　絶った、先生と同じくマハロ遺跡{br}　研究の第一人者ですね…」	"He was a leading expert on Mahalo ruins, like yourself, who vanished on an undersea survey years ago..."	7151.TXT	48	30E60B	92	0
-7151:27	dialogue	ロシディおめかし	「はい…この著書の半分は、私が第三{br}　のシーズアイで見つけた、彼のレポ{br}　ートが下敷きになっています…」	"Yes... Half of this book is based on his report, which I found in the third Sea's Eye..."	7151.TXT	52	30E71B	102	0
+7151:27	dialogue	ロシディおめかし	「はい…この著書の半分は、私が第三{br}　のシーズアイで見つけた、彼のレポ{br}　ートが下敷きになっています…」	"Yes... Half of this book is based on his report, which I found in the Third Sea's Eye..."	7151.TXT	52	30E71B	102	0
 7151:28	dialogue	おじさんＢ	「なるほど…そうだったんですか…」	"I see... So that's how it was..."	7151.TXT	53	30E7B7	34	0
 7151:29	dialogue	ロシディおめかし	「それと、もう一人…{br}　大切なパートナーに…{br}　この喜びを伝えたいと思います！」	"And there is one more person... an important partner... I'd like to share this joy with!"	7151.TXT	55	30E834	78	0
 7151:30	dialogue	ロシディおめかし	「私の優秀な助手で、{br}　名サルベージャーの{br}　七海ワタルくんです！」	"My brilliant assistant and a great salvager, Wataru Nanami-kun!"	7151.TXT	60	30E935	66	0
@@ -12974,7 +12974,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 7436:0	dialogue	ミランダメット無し	「これは…　しまった！」	"This is... Damn!"	7436.TXT	20	32916C	24	0
 7436:1	dialogue	ワタルメット無し	「うわっ、あ、あれはなんだ！？」	"Whoa! Wh-What is that!?"	7436.TXT	21	3291C8	32	0
 7436:2	dialogue	マリナメット無し	「た、たいへん！　大きな渦が…」	"Oh no! A huge whirlpool..."	7436.TXT	24	32924D	32	0
-7436:3	dialogue	エリッサパイロット	「吸い込まれます！{br}　このままでは航行不可能ですぅ」	"We're being sucked in! We can't steer the ship like thiiis!"	7436.TXT	26	3292CB	51	0
+7436:3	dialogue	エリッサパイロット	「吸い込まれます！{br}　このままでは航行不可能ですぅ」	"We're being sucked in! At this rate, we'll lose controool!"	7436.TXT	26	3292CB	51	0
 7436:4	dialogue	ワタルメット無し	「急いで！　取り舵いっぱい！」	"Hurry! Hard to port!"	7436.TXT	27	329342	30	0
 7436:5	dialogue	エリッサパイロット	「ダメですぅ！　舵がききません…」	"It's no uuuse! The helm won't answer..."	7436.TXT	29	3293BE	34	0
 7436:6	dialogue	ルーリー水着	「きゃああああああ！{br}　吸い込まれるみゅう！」	"Eeeeeeeek! It's sucking us in, myu!"	7436.TXT	32	329440	45	0
@@ -13123,7 +13123,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 7440:42	dialogue	アルマ	「あの島の主はワタルオーナー…{br}　だから、もうアルマは必要ないかも{br}　しれない…だけど…」	"The master of that island is Owner Wataru... So Alma may not be needed now... But..."	7440.TXT	96	32E614	88	0
 7440:43	dialogue	アルマ	「アルマ、とても不安…」	"Alma is very uneasy..."	7440.TXT	98	32E6DA	24	0
 7440:44	dialogue	アルマ	「ジーン博士も届かなかった場所に、{br}　今、ワタルたちは行こうとしている{br}　……」	"Wataru and the others are going where even Dr. Gene could not reach......"	7440.TXT	100	32E760	78	0
-7440:45	dialogue	アルマ	「じっとしていると、アルマ、胸が…{br}　壊れてしまいそう」	"If Alma stays still... it feels as if her chest will break."	7440.TXT	102	32E81C	55	0
+7440:45	dialogue	アルマ	「じっとしていると、アルマ、胸が…{br}　壊れてしまいそう」	"If Alma stays still... it feels as if her heart will break."	7440.TXT	102	32E81C	55	0
 7440:46	dialogue	パナシェ	「そ、そうです！{br}　アルマさんが壊れたら大変です！」	"Th-That is right! It would be terrible if Alma-san broke!"	7440.TXT	104	32E8CB	51	0
 7440:47	dialogue	ワタルメット無し	「…パナシェ、何を言ってるの？」	"...Panache, what are you saying?"	7440.TXT	105	32E942	32	0
 7440:48	dialogue	ミランダメット無し	「フッ、いいじゃないか…{br}　なあ、みんな」	"Heh. Why not...? Right, everyone?"	7440.TXT	112	32EA27	41	0
@@ -13461,7 +13461,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 7615:7	dialogue	ワタル	「すいません、ちょっと頭を冷やして{br}　から、考え直します…」	"I'm sorry, let me clear my head a bit and think it over again..."	7615.TXT	28	343BBE	59	0
 7615:8	dialogue	ロシディ	「そうね…わかったわ…」	"Yes... All right..."	7615.TXT	31	343C7A	24	0
 7615:9	dialogue	ロシディ	「ウフフッ、頼りにしてるわよ、{br}　七海くん！」	"Hehe, I'm counting on you, Nanami-kun!"	7615.TXT	37	343D65	45	0
-7616:0	narration		「マハロ文字」「門→誰が通る」{br}「ロシディ」「導く」	"Mahalo Script" "Dolphin" "Rosidy" "Lead"	7616.TXT	9	344074	51	0
+7616:0	narration		「マハロ文字」「門→誰が通る」{br}「ロシディ」「導く」	"Mahalo Script" "Gate -> Who Passes?" "Rosidy" "Lead"	7616.TXT	9	344074	51	0
 7616:1	dialogue	ワタル	「この組み合わせで考えると…{br}　どうでしょう？」	"What do you think of this combination...?"	7616.TXT	12	344100	47	0
 7616:2	dialogue	ロシディ	「う～ん…　でもこれだと、{br}　なんだかよくわからないわね…」	"Hmm... But like this, I can't really make sense of it..."	7616.TXT	14	344194	59	0
 7616:3	dialogue	ワタル	「そ、そうですか…{br}　そうですよね…」	"O-Oh... No, I guess not..."	7616.TXT	15	34420A	37	0

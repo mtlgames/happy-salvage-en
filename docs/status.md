@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator. Phase 7 (Insert, fit, check) passed 2026-12-30: `python -X utf8 tools/check_insert.py`. `tools/build.py` now builds both English discs.
+- **Phase:** 9. Release. Phase 8 (QA in the emulator) passed 2026-12-30: `qa_gate.py check work/qa/manifest.tsv work/qa/verdicts` exits 0.
 - **Done:**
   - Phase 0: repo wired; emulator, BIOS and disc tools fetched; `emu.py --selfcheck` and cold-boot smoke pass on both discs.
   - Phase 1: full recon of both discs documented in `docs/re/` (`README.md`, `happy-overview.md`, `happy-text.md`, `otakara.md`, `graphics.md`).
@@ -21,11 +21,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Phase 7: `tools/insert.py` (text, relocated strings and item table), `gfx.insert`, `tools/movies.py`/`mdec.py` (only touched macroblocks re-encoded). `docs/wide.tsv` is empty. Patch carry: happy 15.0 MB, Otakara 15.4 MB (limit 16, `patchaudit.py` ok). 28 tests and both cold-boot smokes pass. 26/26 scenes on the English build; options highlights aligned with the original; a save written in game carries the full card title.
   - Phase 7 review fixes (2026-12-30): sale row 180 px (lint now measures inserted names, not 12 px cells); `check.py` and phase 7 are one run (`check_insert.py`, ~3 min, also the pre-commit hook); `tools/audit.py` checks built EXE/events/font by `romdiff.py --writes`, every redraw occurrence, and Japanese left (`docs/jp_kept.tsv`), with negative tests; the string viewer shows the English build (`--original` for Japanese).
   - Phase 7 second review fixes (2026-12-30): audit compares the whole built discs with the dumps; Japanese left is matched run by run (`docs/jp_kept.tsv`, programs and event script); branches into patched code and renamed archive members fail. `check_insert.py` exits 0.
-- **Next (phase 8):**
-  - QA tour and visual QA per SKILL.md; recheck viewer-only prompts on real routes.
-  - Judge the antialiased 11 px styles in game (`happy_screens_spec`, `happy_menus_rname`, `happy_menus_rlabel`); `aa=0` if they blur.
-  - Look at spaced full-width digits (shop funds and prices, play time) and the movies played on the built discs.
-  - Regenerate the Otakara scene states on the English build (not done in phase 7).
+  - Phase 8: `tools/tour.py` plays every event line and menu of both discs (237 scenes, `--jp` for the originals). `textcover.py`: 15,147 of 15,193 strings seen, 46 waived with reasons (`docs/text_unshown.tsv`). `tools/gfxcover.py`: 300 of 311 pictures seen, 11 ruled (`docs/gfx_unshown.tsv`). Codex passed all 1,369 sheets against the originals.
+  - Phase 8 movies: both Otakara movies are tour scenes; the staff roll is played by `tools/debug/staffroll.lua` (cards 2 to 10 seen in game, the rest only as drawn previews). Fixed: broken letters in fades, ghosts on the end cards.
+  - Phase 8 boxes: the centred name plates pass `inkbox.py`; choice lists start beside their cursor as in the original, so it does not apply to them.
+- **Next (phase 9):**
+  - Write `tools/release.py` from the skill's `assets/release.py`; README, 4 page screenshots, `docs/polish.md`.
+  - `qa_gate.py init` tags only sheets newer than `build/happy_en.bin`, and every build (also the commit hook) rewrites that file. Before an init, set its time back when its SHA-1 has not changed; else run the tour again (about an hour).
 - **Open bugs:** none.
 - **Waiting on the user (not blocking):**
   - Keyboard input in the emulator window (`tools/pcsx/`) is not tested: it needs window focus. `--selfcheck` proves pad input only.

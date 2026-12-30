@@ -121,7 +121,7 @@ exe:800124C0	save		メモリーカード差込口２に{lf}メモリーカード
 exe:800124FC	save		メモリーカード差込口１の{lf}メモリーカードにハッピィサルベージの{lf}セーブデータが存在しません	The MEMORY CARD{lf}in MEMORY CARD slot 1{lf}has no Happy Salvage save data.	SLPS_028.21	0	002CFC	88	92
 exe:80012558	save		メモリーカード差込口２の{lf}メモリーカードにハッピィサルベージの{lf}セーブデータが存在しません	The MEMORY CARD{lf}in MEMORY CARD slot 2{lf}has no Happy Salvage save data.	SLPS_028.21	0	002D58	88	92
 exe:80012610	save		%s　　　　　%sＦ＄{lf}　　　　　　　　　%s：%s：%s	%s{12}{12}{12}{12}{12}%sF${lf}{12}{12}{12}{12}{12}{12}{12}{12}{12}%s{6}:{3}%s{6}:{3}%s	SLPS_028.21	0	002E10	47	48
-exe:80012640	save		　　　　データがありません	{12}{12}{12}{12}No Data	SLPS_028.21	0	002E40	26	28
+exe:80012640	save		　　　　データがありません	{12}{12}{12}{12}{12}{12}{12}{6}No Data	SLPS_028.21	0	002E40	26	28
 exe:8001265C	save		ロードするファイルを選択してください{lf}	Choose a file to load.{lf}	SLPS_028.21	0	002E5C	37	40
 exe:80012684	save		セーブするファイルを選択してください	Choose a file to save.	SLPS_028.21	0	002E84	36	40
 exe:800126AC	save		セーブするファイルを選択してください{lf}	Choose a file to save.{lf}	SLPS_028.21	0	002EAC	37	40

@@ -116,6 +116,9 @@ class Tour:
         if not jp:  # menus also show redrawn pictures
             for on in self.menu_key:
                 pictures = sorted((ROOT / "gfx/out").glob(f"{on}_*/*.png"))
+                if on == "otakara":  # its two movies are scenes
+                    pictures += sorted((ROOT / "gfx/movies").glob("happy*.tsv")) + [
+                        ROOT / p for p in ("gfx/styles.tsv", "tools/movies.py", "tools/mdec.py", "tools/gfx_draw.py")]
                 self.menu_key[on] = b"".join(hashlib.sha1(p.read_bytes()).digest() for p in pictures)
 
     def key(self, scene):
@@ -223,8 +226,10 @@ class Tour:
                 return 1
             shown = [i for i, data in self.want.items() if any(match(data, d) for d in everything)]
             missing = []
+            m = self.menus[scene]
+            paired = m["warp"] == "viewer" or "SIGNS=" in m["vars"]  # tile n shows the same thing on both discs
             sheet(out / "sheet.png", sorted(frames.glob("[sv][0-9_]*.png")), "--zoom", "2", "--cols", "2", "--max", "6",
-                  "--changed", "0.004")  # a press past the last page repeats the page
+                  *([] if paired else ["--changed", "0.004"]))  # a press past the last page repeats the page
         (out / "log.txt").write_text("".join(f"TEXT {self.numbers[i]:X}\n" for i in shown))
         if missing:
             (out / "missing.txt").write_text("\n".join(missing) + "\n")
@@ -269,6 +274,9 @@ def main():
     if args.list:
         print("\n".join(names))
         return
+    if not args.scenes and tour.out.exists():  # a scene taken off the list must not count as evidence
+        for old in {p.name for p in tour.out.iterdir() if p.is_dir()} - set(names):
+            shutil.rmtree(tour.out / old)
     QA.mkdir(parents=True, exist_ok=True)
     (QA / "strings.tsv").write_text("".join(f"{i}\t{n:X}\n" for i, n in tour.numbers.items()), encoding="utf-8")
     tour.states = {on: tour.base(on) for on in {disc(n) for n in names}}

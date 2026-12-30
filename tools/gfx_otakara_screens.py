@@ -138,6 +138,10 @@ def background(key, a, rows, images):
         out[area] = 255
     elif key.startswith("o_yg"):
         out[area] = schoolyard(images)[area]
+    elif key == "o_title20":  # a plain panel: the photo under the lettering cannot be rebuilt without smears
+        panel = Image.new("L", (640, 480))
+        ImageDraw.Draw(panel).rounded_rectangle((142, 334, 482, 452), 16, fill=255)
+        out[np.asarray(panel) > 0] = (56, 120, 200, 255)
     elif key == "o_title21":
         out[area] = a[:, 2:3].repeat(640, 1)[area]
     else:
@@ -148,8 +152,7 @@ def background(key, a, rows, images):
             avoid = ((g - r > 3) & (g - b > 3)) | (np.ptp(a[..., :3].astype(int), axis=2) > 45)
             avoid[:145] = True
         else:
-            # over the skin of title20 the outlines are much less blue
-            ink = dilate(b - r > (35 if key == "o_title20" else 75), 5)
+            ink = dilate(b - r > 75, 5)
         if key == "o_title10":
             avoid[:190] = avoid[418:] = True  # the logo and the copyright line
         patch_inpaint(out, ink & area, avoid)

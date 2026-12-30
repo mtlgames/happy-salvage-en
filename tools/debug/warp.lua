@@ -5,7 +5,7 @@
 --   emu.py build/happy_en.cue --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='prologue'" --frames 3600 --debugger --sheet
 --   options: --var GOD=1 (pin salvage oxygen=1000), --var FAST=1 (max money, tools, encyclopedia)
 --   --var SIGNS=1 shows every sprite of the current map, also the name plates that wait for the player to stand near
---   (SIGNS=2: one sprite at a time, for the world map, whose plates share one place; SIGNS=3: also on the maps whose
+--   (SIGNS=2: one sprite for each of STEPS, for the world map, whose plates share one place; SIGNS=3: also on the maps whose
 --   records are not numbered in order, backgrounds included)
 --   --var FLAGS=1 sets every FLAG_ON flag (bonus pages open); --var MAP=6002 opens that map where the event opens another
 --   --var POKE={{address,value},..} writes 32-bit words once the game has started (FLAG_ON <word> <bit>: 0x800ED3B8 + 4 * word)
@@ -213,8 +213,8 @@ if SIGNS then
       local number = peek16(record + 66 * i)
       if number == 9999 or number ~= i and SIGNS ~= 3 then break end
       local flag = record + 66 * i + 0x16
-      if SIGNS >= 2 then  -- one sprite after another, 20 frames each
-        poke16(flag, math.floor(L.frame / 20) % 60 == i and 0 or 1)
+      if SIGNS >= 2 then  -- the sprite of this step, so the shots of both discs hold the same one
+        poke16(flag, i == post_idx - 1 and 0 or 1)
       elseif peek16(flag) == 1 then
         poke16(flag, 0)
       end

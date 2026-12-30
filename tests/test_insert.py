@@ -27,6 +27,8 @@ class TestInsert(unittest.TestCase):
         self.assertEqual(windows.wrap('"Aww, I knew it was too good to be true~"', 192),
                          '"Aww, I knew it was\ntoo good to be true~"')
         self.assertEqual(windows.wrap("Short.\nTwo  spaces", 192), "Short.\nTwo  spaces")
+        self.assertEqual(windows.wrap('"Oh, I was doing Sub-chan\'s maintenaaance..."', 192),
+                         '"Oh, I was doing\nSub-chan\'s maintenaaance..."')
         self.assertIn("10,000 F$", windows.wrap("I'd plunk down 10,000 F$, just like that~", 100))
         self.assertEqual(windows.wrap("W" * 40 + " end", 192), "W" * 40 + "\nend")  # too long: lint reports it
 

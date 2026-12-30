@@ -25,8 +25,12 @@
     addiu a3,zero,12
 .org 0x80029af0
     addiu a3,zero,12
+.org 0x80060a5c
+    addiu a1,zero,156   ; diving: both windows 8 px left, for 12 cells that pass x 320 shrink the window to 130 px
 .org 0x80060a64
     addiu a3,zero,12    ; diving: ability window
+.org 0x80060a7c
+    addiu a1,zero,156
 .org 0x80060a84
     addiu a3,zero,12    ; diving: tool name window
 .close

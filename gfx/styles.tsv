@@ -4,10 +4,11 @@ happy_screens_head	font=PT_Serif-Web-Bold.ttf size=14 fill=#000000 clear=inpaint
 happy_screens_key	font=PT_Sans-Narrow-Web-Bold.ttf size=14 fill=#f7f7ef shadow=1,1,#101010 clear=inpaint:#f0f0e8,56;#101010,70
 happy_screens_spec	font=PT_Sans-Narrow-Web-Bold.ttf size=11 line=10 valign=t align=l fill=#dedede clear=inpaint:#e0e0e0,140 grow=1
 happy_screens_sand	font=PatrickHand-Regular.ttf size=22 line=22 rotate=-20 fill=#a86028 shadow=1,1,#d89850 clear=inpaint:#a86028,80
-happy_hud_save	font=hud fill=#ffffff clear=alpha
+happy_hud_save	font=game size=1 fill=#ffffff clear=alpha
 happy_hud_badge	font=hud fill=#ffffff clear=inpaint:#ffffff,60 grow=0
 happy_hud_hint	font=hud fill=#ef9cbd stroke=1,#080808 clear=alpha
 happy_hud_banner	font=hud size=2 fill=#ff0000 clear=alpha
+happy_hud_head	font=game size=1 fill=#e7efff-#8c949c stroke=1,#080808 clear=alpha
 happy_hud_plate	font=hud fill=#e7efff-#8c949c stroke=1,#080808 clear=alpha
 happy_menus_wood	font=MPLUSRounded1c-ExtraBold.ttf size=12 fill=#ffffff-#efe7ce stroke=1,#4a3110 clear=tile:m129_sp01:5,40
 happy_menus_blue	font=MPLUSRounded1c-ExtraBold.ttf size=12 fill=#ffffff-#ced6de stroke=1,#10294a clear=tile:m131_sp11:5,40
@@ -15,13 +16,13 @@ happy_menus_green	font=MPLUSRounded1c-ExtraBold.ttf size=13 fill=#ffffff-#ceefde
 happy_menus_bonus	font=MPLUSRounded1c-ExtraBold.ttf size=15 fill=#efdeef shadow=1,1,#000008 clear=#424a6b
 happy_menus_btn	font=PT_Sans-Narrow-Web-Bold.ttf size=12 fill=#ffffff-#b5cece stroke=1,#42526b clear=alpha
 happy_menus_snd	font=PT_Sans-Narrow-Web-Bold.ttf size=13 fill=#ffffff-#9c94c6 stroke=1,#292952 clear=alpha
-happy_menus_opt	font=PT_Sans-Narrow-Web-Bold.ttf size=11 aa=0 fill=#081852 stroke=1,#ffffff clear=alpha
-happy_menus_optrow	font=PT_Sans-Narrow-Web-Bold.ttf size=11 aa=0 fill=#081852 clear=#42a594
-happy_menus_optbg	font=PT_Sans-Narrow-Web-Bold.ttf size=11 aa=0 fill=#081852 clear=inpaint:#081852,110 grow=1
+happy_menus_opt	font=game size=1 fill=#081852 stroke=1,#ffffff clear=alpha
+happy_menus_optrow	font=game size=1 fill=#081852 clear=#42a594
+happy_menus_optbg	font=game size=1 fill=#081852 clear=inpaint:#081852,110 grow=1
 happy_menus_head	font=LuckiestGuy-Regular.ttf size=16 clear=alpha
 happy_menus_logo	font=LuckiestGuy-Regular.ttf size=40 stroke=1,#000810 clear=alpha
-happy_menus_rname	font=PT_Sans-Narrow-Web-Bold.ttf size=11 stroke=1,#ded6d6;1,#636363 clear=alpha
-happy_menus_rlabel	font=PT_Sans-Narrow-Web-Bold.ttf size=11 fill=#bd3131 stroke=1,#d6dede clear=alpha
+happy_menus_rname	font=game size=1 stroke=1,#ded6d6;1,#636363 clear=alpha
+happy_menus_rlabel	font=game size=1 fill=#bd3131 stroke=1,#d6dede clear=alpha
 sign	font=game size=1 fill=#ffffff shadow=1,1,#000000 clear=#522900
 sign_small	font=Silkscreen-Regular.ttf size=8 aa=0 line=7 fill=#ffffff shadow=1,1,#000000 clear=#522900
 otakara_sister_p	font=MPLUSRounded1c-Bold.ttf size=13 line=14 wrap=1 align=l valign=t fill=#ffffff stroke=1,#312100 shadow=2,2,#100800 clear=alpha

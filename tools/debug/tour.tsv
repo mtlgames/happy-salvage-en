@@ -36,20 +36,21 @@ save_new	save_screen	-	-	240 down;35 down;35 circle;170 circle;200 circle;200 ci
 load	load_menu	work/saves/test_rich.mcd	-	200 circle;250 circle;300 circle;300 -
 dive_ring	salvage_tool_ring	-	GOD=1	220 triangle;125 left*18;60 -
 dive_status	salvage_status	-	GOD=1	220 select;180 select*3;180 -
-map_6001	prologue	-	EVENT_ID=102|COMMAND_LINE=17|SIGNS=2	709 -;19 -*64
+map_6001	prologue	-	EVENT_ID=102|COMMAND_LINE=17|SIGNS=2	709 -;19 -*48
 map_world	prologue	-	EVENT_ID=102|COMMAND_LINE=17	500 up:40;80 right:40;80 -
-map_6002	prologue	-	EVENT_ID=730|COMMAND_LINE=77|MAP=6002|SIGNS=2	709 -;19 -*59
-map_6003	prologue	-	EVENT_ID=730|COMMAND_LINE=77|SIGNS=2	709 -;19 -*59
-map_6004	prologue	-	EVENT_ID=1400|COMMAND_LINE=272|SIGNS=2	709 -;19 -*59
+map_6002	prologue	-	EVENT_ID=730|COMMAND_LINE=77|MAP=6002|SIGNS=2	709 -;19 -*6
+map_6003	prologue	-	EVENT_ID=730|COMMAND_LINE=77|SIGNS=2	709 -;19 -*3
+map_6004	prologue	-	EVENT_ID=1400|COMMAND_LINE=272|SIGNS=2	709 -;19 -*2
+map_6003_all	prologue	-	EVENT_ID=730|COMMAND_LINE=77|SIGNS=1	820 -;100 -;100 -
 map_6004_all	prologue	-	EVENT_ID=1400|COMMAND_LINE=272|SIGNS=1	720 left:120;20 -;100 -;100 -
-map_6005	prologue	-	EVENT_ID=1101|COMMAND_LINE=56|SIGNS=2	709 -;19 -*59
-map_6006	prologue	-	EVENT_ID=14280|COMMAND_LINE=8|SIGNS=2	709 -;19 -*59
-map_6007	prologue	-	EVENT_ID=14230|COMMAND_LINE=7|SIGNS=2	709 -;19 -*59
+map_6005	prologue	-	EVENT_ID=1101|COMMAND_LINE=56|SIGNS=2	709 -;19 -*4
+map_6006	prologue	-	EVENT_ID=14280|COMMAND_LINE=8|SIGNS=2	709 -;19 -*3
+map_6007	prologue	-	EVENT_ID=14230|COMMAND_LINE=7|SIGNS=2	709 -;19 -*8
 map_6007_all	prologue	-	EVENT_ID=14230|COMMAND_LINE=7|SIGNS=1	720 left:120;20 -;20 down:120;20 -
-map_6008	prologue	-	EVENT_ID=12000|COMMAND_LINE=167|SIGNS=2	709 -;19 -*59
-map_6009	prologue	-	EVENT_ID=16060|COMMAND_LINE=12|SIGNS=2	709 -;19 -*59
-map_6010	prologue	-	EVENT_ID=16140|COMMAND_LINE=11|SIGNS=2	709 -;19 -*59
-map_6011	prologue	-	EVENT_ID=970|COMMAND_LINE=67|SIGNS=2	709 -;19 -*59
+map_6008	prologue	-	EVENT_ID=12000|COMMAND_LINE=167|SIGNS=2	709 -;19 -*4
+map_6009	prologue	-	EVENT_ID=16060|COMMAND_LINE=12|SIGNS=2	709 -;19 -*6
+map_6010	prologue	-	EVENT_ID=16140|COMMAND_LINE=11|SIGNS=2	709 -;19 -*2
+map_6011	prologue	-	EVENT_ID=970|COMMAND_LINE=67|SIGNS=2	709 -;19 -*2
 boarding	prologue	-	EVENT_ID=10010|COMMAND_LINE=105|POKE={{0x800ED458,0xFFFFFFFF},{0x800ED45C,0xFFFFFFFF},{0x800ED460,0xFFFFFFFF},{0x800ED464,0xFFFFFFFF},{0x800ED468,0xFFFFFFFF}}	600 right;60 down*4;60 circle;60 -
 invite	prologue	-	EVENT_ID=6530|COMMAND_LINE=18	500 circle;80 circle*3;150 right;60 right*8;60 -
 outfit	prologue	-	EVENT_ID=3312|COMMAND_LINE=49	500 right*3;60 -
@@ -65,9 +66,9 @@ stay_behind	prologue	-	EVENT_ID=9|COMMAND_LINE=9|SIGNS=1|MAP=6019	600 right;60 r
 shop_sign	prologue	-	EVENT_ID=9|COMMAND_LINE=9|SIGNS=1|MAP=6022	600 right;60 -
 pyramid	prologue	-	EVENT_ID=9|COMMAND_LINE=9|SIGNS=1|MAP=6017	600 -
 boarding_small	prologue	-	EVENT_ID=10010|COMMAND_LINE=130|POKE={{0x800ED458,0xFFFFFFFF},{0x800ED45C,0xFFFFFFFF},{0x800ED460,0xFFFFFFFF},{0x800ED464,0xFFFFFFFF},{0x800ED468,0xFFFFFFFF}}	600 right;60 down*4;60 circle;60 -
-parts_6015	prologue	-	EVENT_ID=10010|COMMAND_LINE=105|SIGNS=3	709 -;19 -*64
-parts_6017	prologue	-	EVENT_ID=9|COMMAND_LINE=9|MAP=6017|SIGNS=3	709 -;19 -*64
-parts_7000	prologue	-	EVENT_ID=19000|COMMAND_LINE=4|PARTNER=1|SIGNS=3	709 -;19 -*64
+parts_6015	prologue	-	EVENT_ID=10010|COMMAND_LINE=105|SIGNS=3	709 -;19 -*48
+parts_6017	prologue	-	EVENT_ID=9|COMMAND_LINE=9|MAP=6017|SIGNS=3	709 -;19 -*18
+parts_7000	prologue	-	EVENT_ID=19000|COMMAND_LINE=4|PARTNER=1|SIGNS=3	709 -;19 -*19
 boarding_alone	prologue	-	EVENT_ID=10010|COMMAND_LINE=105	500 right;60 -
 dive_with	prologue	-	EVENT_ID=9|COMMAND_LINE=9|MAP=6012|POKE={{0x800ED408,0x800}}	600 -
 dive_free	salvage_tool_ring	-	GOD=1|POKE={{0x800DCDF4,0},{0x800F3B00,1},{0x800F3AA4,1},{0x800F4238,99}}	620 select;100 -;100 select;100 -
@@ -98,8 +99,8 @@ view_shop	viewer	-	12,160,22,3,0	exe:80011A64 exe:80011C00 exe:80011C40 exe:8001
 view_shop_menu	viewer	-	100,86,5,2,5	exe:80011AC4
 view_quantity	viewer	-	120,86,5,1,2	exe:80011F34
 view_notice	viewer	-	50,190,19,1,2	exe:8001720C exe:80017248 exe:80017354 exe:80017374 exe:80017398 exe:800173C4 exe:800173E8 exe:80017410 exe:80017434 exe:8001801C exe:80018038
-view_surface	viewer	-	206,145,6,2,5	exe:80017230 exe:8001723C
-view_action	viewer	-	160,100,12,1,2	exe:80017850 exe:80017858 exe:80017860 exe:800182FC exe:8001830C exe:8001831C exe:8001832C exe:80018338 exe:80018348 exe:80018358 exe:80018364 exe:80018370 exe:8001837C exe:8001838C exe:8001839C exe:800183A8 exe:800183B4 exe:800183C0 exe:800183CC exe:800183DC exe:800183E8 exe:800183F4 exe:80018400 exe:80018410 exe:8001841C exe:80018428 exe:80018438 exe:80018448 exe:80018454 exe:80018460 exe:80018474 exe:80018488
+view_surface	viewer	-	206,145,6,2,2	exe:80017230 exe:8001723C
+view_action	viewer	-	156,100,12,1,2	exe:80017850 exe:80017858 exe:80017860 exe:800182FC exe:8001830C exe:8001831C exe:8001832C exe:80018338 exe:80018348 exe:80018358 exe:80018364 exe:80018370 exe:8001837C exe:8001838C exe:8001839C exe:800183A8 exe:800183B4 exe:800183C0 exe:800183CC exe:800183DC exe:800183E8 exe:800183F4 exe:80018400 exe:80018410 exe:8001841C exe:80018428 exe:80018438 exe:80018448 exe:80018454 exe:80018460 exe:80018474 exe:80018488
 view_confirm	viewer	-	100,80,6,2,2	exe:800126D4 exe:800126EC
 view_item	viewer	-	50,190,19,1,2	item:12 item:13 item:20 item:37 item:38 item:39 item:40 item:104 item:106 item:117 item:120 item:121 item:122 item:123 item:124 item:125 item:126 item:127
 view_evaluation	viewer	-	8,30,13,1,2	exe:800B3E24 exe:800B3E5A exe:800B3E75 exe:800B3E90 exe:800B3EAB exe:800B3EC6 exe:800B3EE1 exe:800B3EFC exe:800B3F17 exe:800B3F32 exe:800B3F4D exe:800B3F68 exe:800B3F83 exe:800B3F9E
@@ -111,6 +112,8 @@ o_yk_intro	yk_intro	-	-	200 circle*5;200 -
 o_yk_auto	yk_auto	-	-	200 -;600 -;600 circle;300 -
 o_yk_voice	yk_voice	-	-	200 down;60 down;60 down;60 down;60 down;60 down;60 down;60 circle;150 down;60 down;60 -
 o_yk_breakout	yk_breakout_help	-	-	200 circle;200 circle;300 -;600 -;600 start;100 -
+o_hs_commercial	hs_menu	-	-	200 down;60 circle;150 -*12
+o_hs_making	hs_menu	-	-	200 circle;300 -*36
 o_hs_menu	hs_menu	-	-	200 down;60 down;60 circle;200 -
 o_sp_cards1	sp_profile	-	-	250 cross;120 circle;260 right;160 right;160 cross;120 right;120 circle;260 right;160 right;160 cross;120 right;120 circle;260 right;160 right;160 cross;120 right;120 circle;260 right;160 right;160 cross;100 -
 o_sp_cards2	sp_profile	-	-	250 cross;120 right*4;120 circle;260 right;160 right;160 cross;120 right;120 circle;260 right;160 right;160 cross;120 right;120 circle;260 right;160 right;160 cross;120 right;120 circle;260 right;160 right;160 cross;100 -

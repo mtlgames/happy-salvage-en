@@ -232,7 +232,7 @@ Prose rulings (not checked by the tool):
 | アルマイト合金 | Alumite Alloy | | | |
 | アラマンドラ金貨 | Alamandra Gold Coin | | full item name, D12 | Alamandra Coin |
 | 皇龍碗 | Imperial Dragon Bowl | | full item name, D12 | Royal Dragon Bowl |
-| イルカの石像 | Stone Dolphin | | イルカの像 (item:110) is "Dolphin Figure" | Dolphin Statue |
+| イルカの石像 | Stone Dolphin | | イルカの像 (item:110) is "Dolphin Figure"; イルカ像 in speech and descriptions is "dolphin statue" | Dolphin Statue |
 | 沈黙の都市　初稿 | Silent City Draft 1 | | full item name, D12 | |
 | 重い石膏板 | Heavy Plaster Slab | | full item name, D12 | |
 | 中世の名画 | Medieval Masterwork | | full item name, D12 | Medieval Painting |
@@ -254,7 +254,7 @@ Prose rulings (not checked by the tool):
 | レジャーポート | Leisure Port | | | |
 | 植物園 | botanical garden / Botanical Garden | | | |
 | 鐘楼 | bell tower / Bell Tower | | | |
-| 七つ道具 | seven tools / seven of the salvager's tools | | "趣味の七つ道具" is the magazine Seven Tools Hobby | |
+| 七つ道具 | seven tools / seven of the salvager's tools | | "趣味の七つ道具" is the magazine Seven Tools Hobby; the 48 px header of the status page is "7 Tools" | |
 | 悪魔の触手 | Devil's Tentacles | | | |
 | 古代竜 | ancient dragon | | | |
 | ご神体 | sacred object | | | |
@@ -295,8 +295,9 @@ Graphics and movies (drawn text; tables in `gfx/`):
 
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
-| 乗員・待機（ボタン） | Crew, Standby | | crew screen; 定員3名 出航 "Crew of 3   Set Sail" | |
-| 振動 / 声音量 | Vibration / Voice Volume | | options | |
+| 乗員・待機（ボタン） | Crew, Standby | | crew screen; 定員3名 出航 "Max 3  Set Sail" | |
+| 振動 | Rumble / vibration | | "Rumble" is the options label | |
+| 声音量 | Voice Vol. | | options | |
 | サルベージ結果 | Salvage Results | | ダメージ数 Damage, 回避率 Evasion, ボンベ残り Tanks Left, 評価 Rating | |
 | おまけメニュー | Bonus Menu | | CG選択画面 CG Gallery, サウンド選択 Sound Select, ヴォイス選択 Voice Select, 環境音 Ambience | |
 | アクアマリンの記憶 | Memories of Aquamarine | | opening song; ending song 未来～Be Happy～ "Future ~Be Happy~" | |

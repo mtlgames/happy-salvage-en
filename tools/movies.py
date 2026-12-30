@@ -229,7 +229,10 @@ def patched(movie):
         differs = np.zeros((down * 16, width), bool)
         # A release patch carries every re-encoded block: leave those whose pixels barely change, and spend fewer
         # bits on the rest (the staff roll is white on black and takes it best).
-        differs[:height] = np.abs(en.astype(int) - jp).max(2) > 32
+        # A fading card counts as it would at full strength, or its dim frames keep pieces of the Japanese.
+        # The promos' letters reach into the next block with pale tips, and those cards fade too.
+        least = 32 * max(alpha for _, alpha in active[n]) if movie == "last" else 16 * jp.max() / 255
+        differs[:height] = np.abs(en.astype(int) - jp).max(2) > least
         blocks = differs.reshape(down, 16, width // 16, 16).any((1, 3))
         changed = [c * down + r for r, c in zip(*np.nonzero(blocks))]
         if changed:

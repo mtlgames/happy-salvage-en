@@ -186,6 +186,8 @@ def wrap(text, px):
                 if slack < 0 and j > i + 1:
                     break
                 lines, cost, rest = best[len(words) - j]
+                if 0 < i == len(words) - 1:
+                    cost += 10 * px * px  # a lone last word loses to any other break of as many lines
                 fits.append((lines + 1, cost + slack * slack, [line, *rest]))
             best.append(min(fits))
         out += best[-1][2]

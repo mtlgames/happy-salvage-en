@@ -49,7 +49,7 @@ Per **D5**: translate all graphics text; the original Japanese title logo stays 
 ### Disc 1 FMVs (15 fps; checked in Phase 6, English in `gfx/movies/`, drawn by `tools/movies.py`)
 - `OP.STR` (104.5 s, 320×240): only text is the title logo, kept as on the title screen. Theme song, no lyrics on screen.
 - `HOUKAI.STR` (26.9 s, 320×240): no text, no speech.
-- `LAST.STR` (205.0 s, 320×240, 3,075 frames): staff roll burned into the picture, 32 cards on black + `END`. Card *n* fades in at frame 795 + 67.5*n* and stands still for about 44 frames. English: `gfx/movies/last.tsv`. Re-encoding: only the text column changes; mind the `patchaudit.py` carry limit (16 MB).
+- `LAST.STR` (205.0 s, 320×240, 3,075 frames): staff roll burned into the picture, 32 cards on black + `END`. Card *n* fades in at frame 795 + 67.5*n* and stands still for about 44 frames. English: `gfx/movies/last.tsv`. Re-encoding: only the text column changes; mind the `patchaudit.py` carry limit (16 MB). To see it play without finishing the game: `tools/debug/staffroll.lua`. The two Otakara movies are tour scenes (`o_hs_commercial`, `o_hs_making`).
 
 ---
 

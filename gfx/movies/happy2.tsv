@@ -47,10 +47,10 @@ s10	1785	1822	10,180,300,40	movie_sub		Satomi / Marina ?	おはよう　おは�
 s11	1823	1849	10,180,300,40	movie_sub		Satomi	里美でした	Satomi, signing off!	
 c22	2317	2353	14,30,292,164	movie_red	size=34		この続きはビデオ＆DVDで…！！	See the Rest on|Video & DVD...!!	2293
 c23	2497	2639	36,113,58,16	movie_small	fill=#ffffff clear=inpaint:#ffffff,24;#a08890,40 size=11 stroke=1,#806070		TVドラマ	TV Drama	2478
-c23	2497	2639	34,182,124,22	movie_small	fill=#c03060 size=15 stroke=1,#ffffff clear=inpaint:#c03060,90;#ffffff,24		発売＆レンタル	Sale & Rental	2478
-c23	2497	2639	160,158,112,20	movie_small	fill=#2f8f50 size=15 stroke=1,#ffffff clear=inpaint:#40a060,90;#ffffff,24		ビデオ全4巻	4 Videos	2478
-c23	2497	2639	160,177,112,16	movie_small	fill=#3870b0 size=15 stroke=1,#ffffff clear=inpaint:#4080c0,90;#ffffff,24		DVD全2枚	2 DVDs	2478
-c23	2497	2639	186,192,90,15	movie_small	fill=#404040 size=12 stroke=1,#ffffff clear=inpaint:#404040,100;#ffffff,24		（映像特典付）	(with extras)	2478
+c23	2497	2639	38,185,126,20	movie_small	fill=#c03060 size=15 stroke=1,#ffffff clear=edges box=34,182,124,22		発売＆レンタル	Sale & Rental	2478
+c23	2497	2639	164,159,114,50	movie_small	fill=#2f8f50 size=15 stroke=1,#ffffff clear=edges box=160,158,112,20		ビデオ全4巻	4 Videos	2478
+c23	2497	2639	160,177,112,16	movie_small	fill=#3870b0 size=15 stroke=1,#ffffff clear=none		DVD全2枚	2 DVDs	2478
+c23	2497	2639	186,192,90,15	movie_small	fill=#404040 size=12 stroke=1,#ffffff clear=none		（映像特典付）	(with extras)	2478
 c24	2677	2693	14,30,292,164	movie_red	size=40 fill=#e0e8ff-#6080d0 stroke=1,#404060		乞う、御期待	Stay Tuned!	2653
 c25	2737	2759	50,180,220,24	movie_small	clear=#0a0a0a size=11		©2000 スタジオコミックス・メディアワークス　©2000 テレビ朝日／読売エージェンシー	(C)2000 Studio Comix / MediaWorks|(C)2000 TV Asahi / Yomiuri Agency	2696
 s00	755	795	10,180,300,40	movie_sub		off camera ?	あ、ワタルちゃんだ（?）	Oh, it's Wataru-chan!	
