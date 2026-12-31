@@ -24,9 +24,9 @@ Everything you need is below: run no commands, open no files. `-- ` lines in the
 not text. IF .. ENDIF blocks are mutually exclusive paths ($SELECT is the choice made at the last SELECT_WINDOW).
 IF_FLAG a b LABEL jumps to LABEL when that flag is set, IFNOT_FLAG when it is not; EXIT ends the path. Never judge
 lines of different paths, or of different EVENT_STARTs, as one running conversation.
-Every ruling in the glossary is final, also where it departs from the Japanese: never report a line for following one.
-Above all, Ruly is a child: every line to, from or about her is innocent on purpose, so never suggest an adult or
-romantic reading. The other heroines are teenagers and their romance is kept chaste and vague on purpose. A line that is right but could be worded better is Minor. End the report with a line `===FIXES===`, then one `id<TAB>new English`
+Every ruling in the glossary is final: never report a line for following one.
+Per D14, translations must be faithful to the Japanese without toning down or softening romantic, teasing, or
+suggestive lines. A line that is right but could be worded better is Minor. End the report with a line `===FIXES===`, then one `id<TAB>new English`
 line per Critical or Important finding, nothing after them.
 
 # docs/synopsis.md

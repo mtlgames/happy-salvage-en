@@ -13,7 +13,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 ## Style rules
 - Punctuation map: 「」 -> "...", （） thoughts -> (...), 『』 -> '...', ・・・ and … -> ..., ！？ -> !?, ～ stretched vowel -> ~ or repeated letters.
 - Contractions are normal, except for Alma, Panache, Müller, Lytton, the Mahalo elders and Dr. Gene.
-- An all-ages PS1 comedy: keep the slapstick as light as the Japanese and never heighten it.
+- Faithful to the Japanese (D14): match the tone, humor, romance and suggestiveness of the Japanese without toning it down or heightening it.
 
 ## Characters
 | JP | EN | max | notes | Avoid |
@@ -225,7 +225,7 @@ Prose rulings (not checked by the tool):
 - ウフフッ "Hehe"; グッンナイ (Rosidy) "Nighty-night"; （プルルルル…） "(Rrrring...)"; （プツッ） "(Click)".
 - 方角 and 方角へ in the Mahalo riddle are both "Direction".
 - 先生 alone, for Rosidy: "Sensei".
-- Ruly is 10. Any line that is suggestive about her in the Japanese is written innocent (5980:14, 30, 36, 38, 45; 9012:4), and her デート is a day out to play, his promise a big brother's (5900:11; 5960:6; 5970:9; 5980; 7003; 7111:15-28). 37:90 and 37:113 stay as they are: a small child's "when I grow up", which Marina's own childhood promise answers. Reviewers: do not restore it. Marina (17) and Ranai (16): romance stays chaste and vague (5890:12, 52).
+- Per D14, do not tone down, sanitize, or soften lines for Ruly or any other heroine; translate romantic, teasing, and suggestive lines faithfully.
 
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
@@ -313,4 +313,3 @@ Graphics and movies (drawn text; tables in `gfx/`):
 | サイトロン・アンド・アート | Scitron and Art | | record label | Sitron |
 | 電撃G'sマガジン / 電撃文庫 / 電撃ムック / 電撃攻略王 | Dengeki G's Magazine / Bunko / Mook / Koryaku-Oh | | ads | |
 - サロン aboard ship: "lounge". サルベージスーツ "salvage suit", サルベージルーム "salvage room", サルベージショップ "salvage shop".
-- Also written innocent on purpose, not to be restored: 12007 (Ruly at 17: 24, 25, 41, 42, 65-67, 72, 79, 134, 153, 165, 188, 189), 16141:28, 29, 39, 16021 (4, 11, 14, 17, 18, 36, 49), 10021:89, 55103:12.

@@ -211,10 +211,10 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 37:71	dialogue	マリナ	「私のパパのお兄さんが、ワタル{br}　ちゃんのパパなワケ…わかる？」	"See, my papa's big brother is Wataru-chan's papa... Get it?"	0037.TXT	192	00B7B6	63	0
 37:72	dialogue	ルーリー	「う～ん、ルーリー{br}　よくわかんないみゅう！{br}　でも、よかったあ～」	"Hmmm, Ruly doesn't really get it, myu! But what a relief~"	0037.TXT	195	00B859	66	0
 37:73	dialogue	ワタル	「えっ？　何が？」	"Huh? What is?"	0037.TXT	196	00B8D4	18	0
-37:74	dialogue	ルーリー	「ワタルお兄ちゃんがフリーで！{br}　えへへっ、ルーリーの好みのタイプ{br}　だもん！」	"That you're free, Big Brother Wataru! Ehehe, Ruly calls dibs on you!"	0037.TXT	199	00B94A	78	0
+37:74	dialogue	ルーリー	「ワタルお兄ちゃんがフリーで！{br}　えへへっ、ルーリーの好みのタイプ{br}　だもん！」	"That you're single, Big Brother Wataru! Ehehe, you're just Ruly's type!"	0037.TXT	199	00B94A	78	0
 37:75	dialogue	シーラ野良着	「おやおや…」	"My, my..."	0037.TXT	201	00B9FA	14	0
 37:76	dialogue	ワタル	「あははっ、そうなの？{br}　ありがとう…」	"Ahaha, is that so? Thank you..."	0037.TXT	202	00BA48	39	0
-37:77	dialogue	マリナ	「ませてるね、この娘…{br}　こっちの娘って、みんな{br}　こんなカンジなの？」	"She sure acts grown-up... Are all the girls over here like this?"	0037.TXT	205	00BAC3	70	0
+37:77	dialogue	マリナ	「ませてるね、この娘…{br}　こっちの娘って、みんな{br}　こんなカンジなの？」	"She's a precocious one... Are all the girls over here like this?"	0037.TXT	205	00BAC3	70	0
 37:78	dialogue	ワタル	「そ、そういうワケでもないけど…」	"N-No, not really..."	0037.TXT	206	00BB49	34	0
 37:79	dialogue	ルーリー	「みゅううう！　二人でひそひそ話{br}　なんてずるいずるい！」	"Myuuu! No fair, no fair! You two are whispering secrets!"	0037.TXT	210	00BBE8	57	0
 37:80	dialogue	ワタル	「ご、ごめんね…{br}　そうだ！{br}　ルーリーっていくつなの？」	"S-Sorry... Oh, I know! How old are you, Ruly?"	0037.TXT	211	00BC61	56	0
@@ -224,7 +224,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 37:84	dialogue	マリナ	「な、なによ？　何か妙に勝ち誇った{br}　顔してるけど？」	"Wh-What? Why do you look like you just won?"	0037.TXT	221	00BE87	53	0
 37:85	dialogue	ルーリー	「うん！{br}　だって、ルーリーの勝ちだもん！{br}　ねっ、ワタルお兄ちゃん！」	"Yep! 'Cause Ruly wins! Right, Big Brother Wataru?"	0037.TXT	224	00BF20	70	0
 37:86	dialogue	ワタル	「はぁ？」	"Huh?"	0037.TXT	225	00BF9F	10	0
-37:87	dialogue	ルーリー	「えへへっ、男の人って、若ければ{br}　若いほどいいんでしょう？」	"Ehehe, boys always let the youngest win, right?"	0037.TXT	228	00C00D	61	0
+37:87	dialogue	ルーリー	「えへへっ、男の人って、若ければ{br}　若いほどいいんでしょう？」	"Ehehe, men think the younger the girl, the better, right?"	0037.TXT	228	00C00D	61	0
 37:88	dialogue	ルーリー	「ルーリー、ちゃーんと{br}　知ってるみゅう！」	"Ruly knows aaall about it, myu!"	0037.TXT	231	00C0AE	43	0
 37:89	dialogue	マリナ	「ぷっ、な～んだそういうことね！{br}　よかったね、ワタルちゃん、こんな{br}　に若い子にモテて！」	"Pfft, oh, so that's what this is! Lucky you, Wataru-chan, popular with such a young lady!"	0037.TXT	234	00C12B	90	0
 37:90	dialogue	ルーリー	「ねえ、ワタルお兄ちゃん！{br}　ルーリーが大きくなったらお婿さん{br}　にしてあげるね！」	"Hey, Big Brother Wataru! When Ruly grows up, she'll make you her husband, okay?"	0037.TXT	237	00C1E9	82	0
@@ -369,7 +369,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 122:31	dialogue	ワタル	「それよりさ、マリナ？」	"More importantly, Marina?"	0122.TXT	74	0157A6	24	0
 122:32	dialogue	マリナバスタオル	「えっ？」	"Huh?"	0122.TXT	76	015825	10	0
 122:33	dialogue	ワタル	「早く着替えてよ…{br}　目のやり場に困るよ！」	"Please go get changed... I don't know where to look!"	0122.TXT	77	015872	43	0
-122:34	dialogue	マリナバスタオル	「ああああ！{br}　や、やらしいなあ、もう！」	"Aaaah! G-Geez, where do you think you're looking!?"	0122.TXT	80	015910	41	0
+122:34	dialogue	マリナバスタオル	「ああああ！{br}　や、やらしいなあ、もう！」	"Aaaah! Y-You're such a pervert, geez!"	0122.TXT	80	015910	41	0
 122:35	dialogue	マリナバスタオル	「ワタルちゃんのバカ、着替えるから{br}　早く出てってよ！」	"Wataru-chan, you dummy! I'm getting changed, so hurry up and get out!"	0122.TXT	83	0159AC	55	0
 122:36	dialogue	ワタル	「う、うん…」	"Y-Yeah..."	0122.TXT	84	015A26	14	0
 122:37	dialogue	ワタル	「ふ～う、あせったあ～{br}　なんだかまだドキドキしてるよ…」	"Phew, that was a shock~ My heart's still kind of pounding..."	0122.TXT	90	015AC5	57	0
@@ -496,7 +496,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 230:58	dialogue	ワタル	「マリナのヤツ…本気なのかな？{br}　そりゃあ、僕だって嬉しいけど…{br}　料理も本当においしかったし…」	"I wonder if Marina's serious... Sure, I'd be happy, too... And her cooking really was good..."	0230.TXT	123	01BCD6	96	0
 230:59	dialogue	マリナパジャマ	「ワタルちゃん！{br}　ワタルちゃんてば！」	"Wataru-chan! Hey, Wataru-chan!"	0230.TXT	125	01BD8E	39	0
 230:60	dialogue	ワタル	「えっ？」	"Huh?"	0230.TXT	126	01BDEE	10	0
-230:61	dialogue	マリナパジャマ	「言い忘れたけど！{br}　襲わないでね！」	"I forgot to say! No funny business, okay!"	0230.TXT	130	01BE70	37	0
+230:61	dialogue	マリナパジャマ	「言い忘れたけど！{br}　襲わないでね！」	"I forgot to say! Don't jump me, okay!"	0230.TXT	130	01BE70	37	0
 230:62	dialogue	ワタル	「ぶっ！{br}　な、何てこというんだよ！」	"Pfft! Wh-What a thing to say!"	0230.TXT	131	01BED8	37	0
 230:63	dialogue	マリナパジャマ	「信じてるけど、一応、{br}　ワタルちゃんだって男の子だもん{br}　念の為だよ…」	"I trust you, but you're still a boy, Wataru-chan. Just in case..."	0230.TXT	133	01BF55	72	0
 230:64	dialogue	ワタル	「マリナ、怒るよ！」	"Marina, I'm going to get mad!"	0230.TXT	134	01BFDF	20	0
@@ -504,7 +504,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 230:66	dialogue	ワタル	「ああ、おやすみ…」	"Yeah, good night..."	0230.TXT	137	01C0C2	20	0
 230:67	dialogue	ワタル	「ふ～う…なに言ってるんだよ、{br}　マリナのヤツ！」	"Phew... What's gotten into Marina!?"	0230.TXT	140	01C133	49	0
 230:68	dialogue	ワタル	「そんなこと言われたら、{br}　妙に意識しちゃうじゃないか！」	"When she says stuff like that, it just makes me all self-conscious!"	0230.TXT	141	01C1AD	57	0
-230:69	dialogue	ワタル	「ふ～う…いかん、{br}　このままじゃ変な妄想しそうだよ、{br}　早く寝ようっと…」	"Phew... This is no good. My mind's going to start wandering. I'd better get to sleep..."	0230.TXT	142	01C224	74	0
+230:69	dialogue	ワタル	「ふ～う…いかん、{br}　このままじゃ変な妄想しそうだよ、{br}　早く寝ようっと…」	"Phew... This is no good. I'm going to start having weird fantasies. I'd better get to sleep..."	0230.TXT	142	01C224	74	0
 230:70	dialogue	ワタル	「静かな夜だなあ～{br}　波の音を聞いてると、なんだか眠く{br}　なってくる…」	"What a quiet night~ Listening to the sound of the waves is making me kind of sleepy..."	0230.TXT	148	01C2FF	70	0
 230:71	dialogue	ワタル	「ふわぁあああ、{br}　どこか懐かしい音だなあ…{br}　まるで子守歌みたいだ…」	"Yaaawn... It's a nostalgic sound, somehow... Just like a lullaby..."	0230.TXT	149	01C38C	70	0
 230:72	dialogue	マリナパジャマ	「ワタルちゃん！{br}　ねえ、ワタルちゃん！{br}　もう寝ちゃったの？」	"Wataru-chan! Hey, Wataru-chan! Are you asleep already?"	0230.TXT	151	01C42A	62	0
@@ -1461,7 +1461,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 10021:30	treasure		金でできた太いチェーン。{br}装飾品を兼ねていて金塊よりも華やか{br}で洗練されているため、贈り物として{br}金を運ぶ時などに使用されたらしい。{br}ずっしりとした重みがある。	A thick chain made of gold. It doubles as jewelry, more showy and refined than a gold bar, so it seems it was used to carry gold as a gift. It has a solid weight to it.	10021.TXT	31	063F97	156	0
 10021:31	treasure		南洋産の巻き貝の貝殻で、特に虹色の{br}ものは珍しい。人間の若者と恋におち{br}た人魚ミラが、相手の本心を知ろうと{br}して耳に当てたのが虹色の貝殻だった{br}という伝説がある。	The shell of a South Seas conch. Rainbow ones are rare. Legend says the mermaid Mira, in love with a young human, held one to her ear to learn his true feelings.	10021.TXT	32	06403B	158	0
 10021:32	treasure		海底でたっぷりと熟成し、抜群の味を{br}醸し出すという幻のワイン。目を閉じ{br}るとブドウ園の風景が広がる風雅な香{br}りで世界中のソムリエが夢みる逸品。{br}でも、お酒は二十歳になってから。	A fabled wine, aged to perfection on the seabed. Close your eyes and its delicate scent takes you to a vineyard. Sommeliers everywhere dream of it. But no alcohol until you're 20.	10021.TXT	33	0640E1	172	0
-10021:33	treasure		南洋の王侯貴族たちの間で秘かに取り{br}引きされていたという、精力増強の香{br}りを放つ危険な香木。一般には流通し{br}ていない秘密の品物。効果は満点らし{br}いけど、もうこりごりだよ。	A dangerous incense wood with an invigorating scent, said to be traded in secret among South Seas royals and nobles. Never sold openly. It works perfectly, but never again for me.	10021.TXT	34	064195	166	0
+10021:33	treasure		南洋の王侯貴族たちの間で秘かに取り{br}引きされていたという、精力増強の香{br}りを放つ危険な香木。一般には流通し{br}ていない秘密の品物。効果は満点らし{br}いけど、もうこりごりだよ。	A dangerous incense wood with an aphrodisiac scent, said to be traded in secret among South Seas royals and nobles. Never sold openly. It works perfectly, but never again for me.	10021.TXT	34	064195	166	0
 10021:34	treasure		幽閉されていた初代フランクリン王が{br}臥薪嘗胆を夢み、日時計として使った{br}という特殊な指輪。復権かない帰国途{br}中の王の身代わりに撃沈された聖フラ{br}ンクリン号と共に沈んでいたらしい。	Franklin's first king used this ring as a sundial in prison, dreaming of revenge. As he sailed home after regaining power, the St. Franklin was sunk in his stead, ring aboard.	10021.TXT	35	064243	174	0
 10021:35	treasure		幼い頃、僕がマリナにプレゼントした{br}アクアマリンのペンダント。あの時か{br}らずっとマリナは大切にしてくれてい{br}たらしい。	The aquamarine pendant I gave Marina as a present when we were little. It seems she's treasured it ever since.	10021.TXT	36	0642F9	115	0
 10021:36	treasure		ラナイが母親からもらい、とても大切{br}にしていたオカリナ。サメとの格闘で{br}海に落としてしまっていたらしい。{br}巻貝に穴をあけた素朴な楽器で{br}やさしい音色を奏でる。	An ocarina Ranai got from her mother and treasured dearly. It seems she dropped it in the sea fighting a shark. A simple instrument, a conch with holes bored in it, with a gentle tone.	10021.TXT	37	064374	154	0
@@ -1517,7 +1517,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 10021:86	treasure		宝飾品などによく使われる金属、{br}プラチナの輸送用の塊。加工して宝飾{br}品に使われることが多く、結構な需要{br}がある。	A lump of platinum, a metal often used in jewelry, cast for shipping. It is mostly worked into jewelry, and there is quite a demand for it.	10021.TXT	87	06615A	109	0
 10021:87	treasure		郵便が大陸間を船で行き来していた時{br}代に、沈没して届くことのなかった手{br}紙。今でも、この手紙が届く事を待っ{br}ている人が、どこかにいるのかもしれ{br}ない。歴史資料としても貴重だ。	A letter lost in a shipwreck when mail crossed the oceans by ship. Somewhere, someone may still be waiting for it to arrive. A valuable historical record, too.	10021.TXT	88	0661CF	170	0
 10021:88	treasure		アンティークな指ぬき。陶製のものや{br}純金製のものなど、素材はさまざまで{br}なかには宝石をちりばめた高額なもの{br}まである。実用品というより、コレク{br}ション用なのだろう。	An antique thimble. They come in all materials, from ceramic to pure gold, and some costly ones are even studded with jewels. Probably more for collecting than for use.	10021.TXT	89	066281	160	0
-10021:89	treasure		これを飲んだルーリーが、たちまち{br}１７歳になってしまった驚異の成長促{br}進薬。でも心は１０歳のままだから{br}大胆すぎる行動にハラハラしたけど、{br}もとの姿に戻ってホッとしたよ…。	An astounding growth potion that turned Ruly 17 the moment she drank it. But she was still 10 at heart, so her reckless antics had me on edge. What a relief when she changed back...	10021.TXT	90	066329	168	0
+10021:89	treasure		これを飲んだルーリーが、たちまち{br}１７歳になってしまった驚異の成長促{br}進薬。でも心は１０歳のままだから{br}大胆すぎる行動にハラハラしたけど、{br}もとの姿に戻ってホッとしたよ…。	An astounding growth potion that turned Ruly 17 the moment she drank it. But she was still 10 at heart, so her way-too-bold behavior had me on edge. What a relief when she changed back...	10021.TXT	90	066329	168	0
 10021:90	treasure		ルーリーが探していた、シーラさんの{br}愛用品と同じ形の銀の大皿。近世の高{br}名な銀食器職人の手によるもので、ア{br}ンティークな希少品だ。	A large silver platter that Ruly was looking for, just like the one Sheila-san loves to use. An antique rarity by a renowned silversmith of the early modern era.	10021.TXT	91	0663D9	127	0
 10021:91	treasure		イルカと鳥をモチーフに作られた{br}トーテムポールで、マハロ族のシンボ{br}ル的存在。ずっと村の入り口にあって{br}マハロ族を守っていたが、台風で流さ{br}れて大騒ぎになっていたらしい。	A totem pole with dolphin and bird motifs, a symbol of the Mahalo. It always stood at the village entrance to protect them, until a typhoon washed it away and caused a huge fuss.	10021.TXT	92	066460	166	0
 10021:92	treasure		６０数年前、まだ即位前だったシーラ{br}王女（当時１７才）の美しさを称えて{br}つくられた銅像。本国から移送中、海{br}難事故にあって沈没していたもの。ど{br}ことなくルーリーに似ているかも。	A bronze statue made over 60 years ago in praise of the beauty of Princess Sheila, then 17 and not yet queen. It sank in a shipwreck on its way from the homeland. It looks a bit like Ruly.	10021.TXT	93	06650E	172	0
@@ -2460,7 +2460,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 12007:21	narration		………………………………………	........................	12007.TXT	74	095368	30	0
 12007:22	dialogue	ルーリー十七歳	「あ、あれっ？{br}　なんだか急に背が伸びたみたい…」	"H-Huh? It feels like Ruly suddenly got taller..."	12007.TXT	80	09543B	49	0
 12007:23	dialogue	ルーリー十七歳	「う、うわあああああ！{br}　こ、これが私なの～！{br}　大きくなってるみゅう！」	"W-Whoaaaaa! Th-This is me~!? Ruly got so big, myu!"	12007.TXT	82	0954C6	72	0
-12007:24	dialogue	ルーリー十七歳	「背だってこーんなに大きいし…{br}　えへへっ、胸だってこーんなに…」	"Look how taaall Ruly is... Ehehe, just like a real grown-up..."	12007.TXT	84	095568	65	0
+12007:24	dialogue	ルーリー十七歳	「背だってこーんなに大きいし…{br}　えへへっ、胸だってこーんなに…」	"Look how taaall Ruly is... Ehehe, and Ruly's chest is thiiis big too..."	12007.TXT	84	095568	65	0
 12007:25	dialogue	ルーリー十七歳	「これならワタルお兄ちゃんだって…」	"Now even Big Brother Wataru will..."	12007.TXT	86	095603	36	0
 12007:26	dialogue	ルーリー十七歳	「そうだ！　早くお兄ちゃんに{br}　見せなくちゃっ！」	"Oh yeah! Ruly has to go show Big Brother right away!"	12007.TXT	88	095681	49	0
 12007:27	dialogue	ワタル	「う～ん…{br}　なんだか妙に寝つかれないなあ～」	"Hmm... For some reason I just can't get to sleep~"	12007.TXT	91	09570F	45	0
@@ -2477,8 +2477,8 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 12007:38	dialogue	ルーリー一七歳	「……………………………………」	"....................."	12007.TXT	108	095BE3	32	0
 12007:39	dialogue	ルーリー十七歳	（えへへっ、ワタルお兄ちゃんたら、{br}　全然気づいてないみたい！）	(Ehehe, Big Brother Wataru hasn't noticed at all!)	12007.TXT	110	095C6F	63	0
 12007:40	dialogue	ワタル	「……………………………………」	"....................."	12007.TXT	111	095CEB	32	0
-12007:41	dialogue	ワタル	（それにしても何て色っぽい格好なん{br}　だ…　目の保養…い、いや、目の毒{br}　だよ…）	(But what is she wearing...? Her clothes are all torn... I don't know where to look...)	12007.TXT	112	095D4E	80	0
-12007:42	dialogue	ルーリー一七歳	「ねえ、今日ここに泊めて！{br}　一緒に添い寝していい？」	"Hey, let me stay here tonight! Can we have a sleepover?"	12007.TXT	114	095E0A	53	0
+12007:41	dialogue	ワタル	（それにしても何て色っぽい格好なん{br}　だ…　目の保養…い、いや、目の毒{br}　だよ…）	(Still, what a sexy outfit... Easy on the eyes... N-No, a little too easy on the eyes...)	12007.TXT	112	095D4E	80	0
+12007:42	dialogue	ルーリー一七歳	「ねえ、今日ここに泊めて！{br}　一緒に添い寝していい？」	"Hey, let me stay here tonight! Can I sleep beside you?"	12007.TXT	114	095E0A	53	0
 12007:43	dialogue	ワタル	「そ、そんなダメだよ…」	"N-No, we can't do that..."	12007.TXT	115	095E81	24	0
 12007:44	dialogue	ワタル	「それでなくても、こんなとこ{br}　見られただけで、充分他の娘に誤解{br}　されちゃうよ！」	"As it is, if anyone so much as saw you here, the others would be sure to get the wrong idea!"	12007.TXT	116	095EDB	82	0
 12007:45	dialogue	ルーリー一七歳	「え～っ、つまんないなあ～{br}　せっかく…」	"Whaaat, you're no fun~ And after I went to all this trouble..."	12007.TXT	118	095F9B	41	0
@@ -2502,8 +2502,8 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 12007:63	dialogue		（バタンッ）	(Slam!)	12007.TXT	153	0966E1	12	0
 12007:64	dialogue	ワタル	「じゃあ、キミは…あ、あれ？」	"So then, you're... H-Huh?"	12007.TXT	154	096726	30	0
 12007:65	dialogue	ルーリー一七歳	「えへへっ、見つからなかったね？」	"Ehehe, she didn't find me, did she?"	12007.TXT	159	0967F7	34	0
-12007:66	dialogue	ワタル	「う、うわああ、な、なんて格好を{br}　してるの！」	"W-Waaah, wh-what are you doing in that sheet!"	12007.TXT	160	09685C	47	0
-12007:67	dialogue	ルーリー一七歳	「だって男の人って、こういうのが{br}　好きなんでしょう？{br}　前になんかの映画で見たもん…」	"But this is what everybody does, isn't it? I saw it in some movie once..."	12007.TXT	162	0968EE	86	0
+12007:66	dialogue	ワタル	「う、うわああ、な、なんて格好を{br}　してるの！」	"W-Waaah, wh-what are you wearing!?"	12007.TXT	160	09685C	47	0
+12007:67	dialogue	ルーリー一七歳	「だって男の人って、こういうのが{br}　好きなんでしょう？{br}　前になんかの映画で見たもん…」	"But men like this sort of thing, don't they? I saw it in some movie once..."	12007.TXT	162	0968EE	86	0
 12007:68	dialogue	ワタル	「いや、そういうことじゃなくて…」	"No, that's not what I mean..."	12007.TXT	163	096987	34	0
 12007:69	dialogue	ワタル	「とにかく後でちゃんと話は聞くから{br}　ここから絶対出ないでね？」	"Anyway, I'll hear you out later. Whatever you do, don't leave this room, okay?"	12007.TXT	164	0969EC	63	0
 12007:70	dialogue	ルーリー一七歳	「みゅう…」	"Myu..."	12007.TXT	166	096A8D	12	0
@@ -2515,7 +2515,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 12007:76	dialogue	マリナ	「もう、ワタルちゃん何やってるの！{br}　急いでよ！」	"Geez, Wataru-chan, what are you doing! Hurry up!"	12007.TXT	176	096D06	49	0
 12007:77	dialogue	ワタル	「あ、ああ、わかった！{br}　今行くから！」	"Y-Yeah, okay! I'm coming!"	12007.TXT	177	096D70	39	0
 12007:78	dialogue		（ガチャン！）	(Clunk!)	12007.TXT	179	096DD7	14	0
-12007:79	dialogue	ルーリー一七歳	「えへへっ、大成功だみゅう！{br}　ワタルお兄ちゃんったら、{br}　カワイイ！」	"Ehehe, it was a big success, myu! Big Brother Wataru is so funny!"	12007.TXT	183	096E7B	70	0
+12007:79	dialogue	ルーリー一七歳	「えへへっ、大成功だみゅう！{br}　ワタルお兄ちゃんったら、{br}　カワイイ！」	"Ehehe, it was a big success, myu! Big Brother Wataru is so cute!"	12007.TXT	183	096E7B	70	0
 12007:80	dialogue	ルーリー十七歳	「あんなに照れちゃって…」	"He got so flustered..."	12007.TXT	185	096F35	26	0
 12007:81	dialogue	ルーリー一七歳	「ルーリーが大きくなった姿だって{br}　知ったら、きっと、驚くよね～」	"He'll be sooo surprised when he finds out that was Ruly all grown up~"	12007.TXT	187	096FC4	65	0
 12007:82	dialogue		（ガチャッ…）	(Click...)	12007.TXT	189	097045	14	0
@@ -2589,7 +2589,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 12007:150	dialogue	ワタル	「ルーリー…」	"Ruly..."	12007.TXT	354	09956B	14	0
 12007:151	dialogue	ルーリーシーツ	「何やってもダメなんだもん！{br}　お料理だって、お洗濯だって…」	"Whatever Ruly does, it goes wrong! Cooking, and laundry, and..."	12007.TXT	356	0995E8	61	0
 12007:152	dialogue	ワタル	「やっぱり…{br}　あの日のことを気にしてたんだ…」	"I knew it... That day's been bothering you all this time..."	12007.TXT	357	099660	47	0
-12007:153	dialogue	ルーリーシーツ	「それに胸だってぺたんこだし、{br}　色気だってないし…{br}　髪の毛だって短いし…」	"And Ruly's so little, and not one bit grown-up... And her hair's short, too..."	12007.TXT	359	099700	76	0
+12007:153	dialogue	ルーリーシーツ	「それに胸だってぺたんこだし、{br}　色気だってないし…{br}　髪の毛だって短いし…」	"And Ruly's chest is flat, and she's got no sex appeal... And her hair's short, too..."	12007.TXT	359	099700	76	0
 12007:154	dialogue	ワタル	「そんなの関係ないじゃないか！{br}　ルーリーはルーリーだよ…」	"None of that matters! Ruly is Ruly..."	12007.TXT	360	099785	59	0
 12007:155	dialogue	ワタル	「今の十歳のルーリーこそが{br}　本物のルーリーなんだよ…」	"The ten-year-old Ruly you are now is the real Ruly..."	12007.TXT	361	0997F9	55	0
 12007:156	dialogue	ルーリーシーツ	「みゅう…そ、それはそうだけど…」	"Myu... Th-That's true, but..."	12007.TXT	363	0998A1	34	0
@@ -2601,7 +2601,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 12007:162	dialogue	ルーリーシーツ	「ルーリー、もっと早く生まれて{br}　くればよかったみゅう…」	"Ruly wishes she'd been born a lot sooner, myu..."	12007.TXT	372	099BA6	57	0
 12007:163	dialogue	ルーリーシーツ	「だって、ワタルお兄ちゃん、{br}　さっきのルーリー見てすっごく{br}　嬉しそうだったもん…」	"'Cause Big Brother Wataru looked so, so happy to see Ruly like that..."	12007.TXT	374	099C50	84	0
 12007:164	dialogue	ワタル	「正直言うよ！　やっぱりとっても{br}　嬉しかったよ！」	"I'll be honest with you! Yes, I really was very happy!"	12007.TXT	375	099CDD	51	0
-12007:165	dialogue	ワタル	「最高にカワイイし、スタイル抜群の{br}　女の子がいきなり部屋を訪ねてきて{br}　くれたんだから…」	"After all, such a bright and lovely visitor turned up at my door out of the blue..."	12007.TXT	376	099D49	90	0
+12007:165	dialogue	ワタル	「最高にカワイイし、スタイル抜群の{br}　女の子がいきなり部屋を訪ねてきて{br}　くれたんだから…」	"After all, a super cute girl with an amazing figure turned up at my room out of the blue..."	12007.TXT	376	099D49	90	0
 12007:166	dialogue	ルーリーシーツ	「ほらっ、やっぱり…」	"See, Ruly knew it..."	12007.TXT	378	099E13	22	0
 12007:167	dialogue	ワタル	「でもね、今は、もっと嬉しいんだ！」	"But you know, right now I'm even happier!"	12007.TXT	379	099E62	36	0
 12007:168	dialogue	ルーリーシーツ	「えっ？」	"Huh?"	12007.TXT	382	099EF7	10	0
@@ -2624,8 +2624,8 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 12007:185	dialogue	ワタル	「ルーリー…」	"Ruly..."	12007.TXT	425	09A77A	14	0
 12007:186	narration		こうして、その夜の一騒動は終わった。他の{br}みんなにはアルマがうまく説明してくれた。	And so that night's little commotion came to an end. Alma explained things nicely to everyone else.	12007.TXT	428	09A7B7	81	0
 12007:187	narration		ただ、ルーリーのまっすぐな気持ちを知って{br}僕は正直少し面食らってしまった。	But honestly, it threw me a little to hear Ruly say so plainly how she felt.	12007.TXT	429	09A816	73	0
-12007:188	narration		どんなに小ちゃくても、やっぱり女の子なん{br}だってことを深く認識させられた、そんな{br}事件だった…	However tiny she may be, she has a girl's heart all the same. That was what this incident brought home to me...	12007.TXT	430	09A86D	92	0
-12007:189	narration		僕は、本当はいったい誰が好きなんだろう？{br}この事件をきっかけに、僕は、時折そんな{br}ことを考えるようになっていた。	Who is it that I really care for? After this incident, I began to think about that from time to time.	12007.TXT	431	09A8D7	110	0
+12007:188	narration		どんなに小ちゃくても、やっぱり女の子なん{br}だってことを深く認識させられた、そんな{br}事件だった…	However tiny she may be, she's still a girl after all. That was what this incident brought home to me...	12007.TXT	430	09A86D	92	0
+12007:189	narration		僕は、本当はいったい誰が好きなんだろう？{br}この事件をきっかけに、僕は、時折そんな{br}ことを考えるようになっていた。	Who is it that I'm really in love with? After this incident, I began to think about that from time to time.	12007.TXT	431	09A8D7	110	0
 12007:190	narration		マリナ、ルーリー、エリッサ、ラナイ、{br}ミランダ、パナシェ、アルマ、そして{br}ロシディ先生…	Marina, Ruly, Elissa, Ranai, Miranda, Panache, Alma, and Rosidy-sensei...	12007.TXT	432	09A953	86	0
 12007:191	narration		たくさんの仲間に囲まれた、今、この時こそ{br}が、もしかしたら、最高に幸せな時なのかも{br}しれない…	Maybe this is the happiest I've ever been, right here with all my friends...	12007.TXT	433	09A9B7	92	0
 12007:192	narration		僕は、みんなが大好きだ…{br}でもいつかこんな素敵な仲間とも{br}きっと離ればなれになる時がくる…	I love them all... But as close as we are, someday we'll have to go our separate ways...	12007.TXT	434	09AA21	88	0
@@ -2997,7 +2997,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 13009:18	dialogue	ロシディ	「またお会いしましたね、{br}　酋長さん…」	"We meet again, chief..."	13009.TXT	53	0AC360	39	0
 13009:19	dialogue	長老	「む…またお主か…」	"Hmph... You again..."	13009.TXT	54	0AC3DB	20	0
 13009:20	dialogue	マリナ	「先生、知ってるんですか？」	"Sensei, do you know him?"	13009.TXT	57	0AC449	28	0
-13009:21	dialogue	ロシディ	「ええ、未だに原始に近い生活を{br}　送っているマハロ族は貴重です{br}　もの…」	"Yes. It's rare to find a people like the Mahalo, still living so close to the old ways..."	13009.TXT	59	0AC4D1	72	0
+13009:21	dialogue	ロシディ	「ええ、未だに原始に近い生活を{br}　送っているマハロ族は貴重です{br}　もの…」	"Yes. The Mahalo still lead an almost primitive life... That makes them invaluable to researchers..."	13009.TXT	59	0AC4D1	72	0
 13009:22	dialogue	ロシディ	「よくいろいろなお話を{br}　聞かせてもらってるの…」	"He often tells me all sorts of stories..."	13009.TXT	61	0AC585	49	0
 13009:23	dialogue	マリナ	「そうだったんだ…」	"Oh, I didn't know that..."	13009.TXT	63	0AC605	20	0
 13009:24	dialogue	ロシディ	「もっとも、あんまり好かれては{br}　いないみたいだけどね…」	"Although he doesn't seem to like me very much..."	13009.TXT	65	0AC685	57	0
@@ -3524,13 +3524,13 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 1460:62	dialogue		「ささあ、ちこうちこう！」	"Come, come, closer, closer!"	1460.TXT	111	0D3638	26	0
 1460:63	dialogue	ワタル	「は、ははあああ…」	"Y-Yes, Your Majestyyy..."	1460.TXT	112	0D368B	20	0
 1460:64	dialogue		「ねえ、ワタルお兄ちゃん？」	"Hey, Big Brother Wataru?"	1460.TXT	114	0D36DF	28	0
-1460:65	dialogue	ワタル	「えっ？　ルーリーダメだよ！{br}　そんな親しげに声をかけたりしたら{br}　みんなに誤解されるよ！」	"Huh? Ruly, you can't! If you talk to me like we're family, everyone'll think I'm royalty too!"	1460.TXT	115	0D3734	90	0
+1460:65	dialogue	ワタル	「えっ？　ルーリーダメだよ！{br}　そんな親しげに声をかけたりしたら{br}　みんなに誤解されるよ！」	"Huh? Ruly, you can't! If you talk to me so familiarly, everyone'll get the wrong idea!"	1460.TXT	115	0D3734	90	0
 1460:66	dialogue	ルーリー	「ワタルお兄ちゃんってば！」	"Big Brother Wataru, hey!"	1460.TXT	117	0D37E3	28	0
 1460:67	dialogue	ワタル	「えっ？　あ、ああ…」	"Huh? Oh, r-right..."	1460.TXT	122	0D3889	22	0
 1460:68	dialogue	ルーリー	「もう！　何ぼっとしてるのお～？」	"Boo! What are you spacing out for~?"	1460.TXT	124	0D3902	34	0
 1460:69	dialogue	ワタル	「い、いや、別に…」	"N-No, it's nothing..."	1460.TXT	125	0D3960	20	0
 1460:70	dialogue	ルーリー	「ふ～ん、変なのお～」	"Hmm, you're weird~"	1460.TXT	127	0D39D7	22	0
-1460:71	dialogue	マリナ	「すごいね、ワタルちゃん、{br}　もしかしたら逆玉かもよ？」	"Wow, Wataru-chan! Should I start calling you 'Your Highness'?"	1460.TXT	129	0D3A3D	55	0
+1460:71	dialogue	マリナ	「すごいね、ワタルちゃん、{br}　もしかしたら逆玉かもよ？」	"Wow, Wataru-chan, maybe you'll marry into money, huh?"	1460.TXT	129	0D3A3D	55	0
 1460:72	dialogue	ワタル	「バカ、マリナ！{br}　からかわないでよ！」	"Marina, you dummy! Don't tease me!"	1460.TXT	130	0D3AAD	39	0
 1460:73	dialogue	シーラ	「どうかしら？{br}　やっていただける？」	"What do you say? Will you do it for me?"	1460.TXT	132	0D3B30	37	0
 1460:74	choice		もちろん、やる！	Of course I'll do it!	1460.TXT	136	0D3B9B	16	0
@@ -3951,7 +3951,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 15243:42	dialogue	ワタル	「先生は…」	"How's Sensei..."	15243.TXT	80	0E4C88	12	0
 15243:43	dialogue	ロシディパジャマ	「すうすう…」	"Zzz... zzz..."	15243.TXT	82	0E4D00	14	0
 15243:44	dialogue	ワタル	「よかった眠ってる…{br}　どうやら薬が効いたみたいだな」	"Good, she's asleep... The medicine must be working."	15243.TXT	83	0E4D47	53	0
-15243:45	dialogue	ワタル	「に、しても…{br}　メガネをはずした先生も色っぽい{br}　なあ～」	"Still... Sensei's really pretty with her glasses off, too~"	15243.TXT	84	0E4DBE	58	0
+15243:45	dialogue	ワタル	「に、しても…{br}　メガネをはずした先生も色っぽい{br}　なあ～」	"Still... Sensei's really sexy with her glasses off, too~"	15243.TXT	84	0E4DBE	58	0
 15243:46	dialogue	ロシディパジャマ	「う～ん…」	"Mmm..."	15243.TXT	86	0E4E64	12	0
 15243:47	dialogue	ワタル	「はっ、いかん！{br}　僕は何考えてるんだ…」	"Ack, no! What am I thinking..."	15243.TXT	87	0E4EB3	41	0
 15243:48	dialogue	ワタル	「急いで、おかゆを作っておこう…」	"I'll hurry up and make that porridge..."	15243.TXT	88	0E4F1E	34	0
@@ -5289,7 +5289,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 15521:24	dialogue	ロシディ水着	「もちろん、バージン…{br}　つまりノンアルコールよね？」	"A virgin one, of course... In other words, non-alcoholic?"	15521.TXT	54	11C46D	53	0
 15521:25	dialogue	ワタル水着	「はい！　そうです…」	"Yes! That's right..."	15521.TXT	55	11C4E0	22	0
 15521:26	dialogue	ロシディ水着	「ウフフッ、いい心がけね…」	"Hehe, that's the spirit..."	15521.TXT	57	11C54D	28	0
-15521:27	dialogue	ロシディ水着	「あっ、こら！{br}　ダメよ、そんなところまで{br}　手を伸ばしちゃ…」	"Ah, hey! No, no, you mustn't reach that far over..."	15521.TXT	59	11C5C9	62	0
+15521:27	dialogue	ロシディ水着	「あっ、こら！{br}　ダメよ、そんなところまで{br}　手を伸ばしちゃ…」	"Ah, hey! You mustn't let your hand wander there..."	15521.TXT	59	11C5C9	62	0
 15521:28	dialogue	ワタル水着	「す、すみません…{br}　で、でも、先生が動いたから…」	"S-Sorry... B-But you moved, Sensei..."	15521.TXT	60	11C64E	51	0
 15521:29	dialogue	ロシディおめかし	「う～ん、いいリフレッシュが{br}　できたわ…」	"Mmm, that was a nice way to refresh myself..."	15521.TXT	65	11C729	43	0
 15521:30	dialogue	ワタル	「そうですね…」	"It really was..."	15521.TXT	66	11C78D	16	0
@@ -5360,7 +5360,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 15533:6	dialogue	エリッサおめかし	「そ、そうですか？」	"I-Is it?"	15533.TXT	19	11FBF5	20	0
 15533:7	dialogue	女中Ｂ	「色も透き通るようにお白いし…{br}　お化粧ばえしますよ…」	"And so fair, almost translucent... Makeup will look lovely on you..."	15533.TXT	20	11FC3B	55	0
 15533:8	dialogue	エリッサおめかし	「は、はぁ…」	"O-Oh, my..."	15533.TXT	22	11FCD5	14	0
-15533:9	dialogue	ワタル	（これがエリッサ？{br}　す、すごく色っぽい…）	(This is Elissa? Sh-She looks so grown-up...)	15533.TXT	23	11FD25	43	0
+15533:9	dialogue	ワタル	（これがエリッサ？{br}　す、すごく色っぽい…）	(This is Elissa? Sh-She's so sexy...)	15533.TXT	23	11FD25	43	0
 15533:10	dialogue	エリッサおめかし	「あっ…ワタルさん…」	"Ah... Wataru-san..."	15533.TXT	25	11FDB4	22	0
 15533:11	dialogue	ワタル	「エ、エリッサ…」{br}（いかん、僕は何をドキドキしてる{br}　んだ…）	"E-Elissa..." (Uh-oh, why is my heart pounding like this...)	15533.TXT	26	11FE0C	62	0
 15533:12	dialogue	エリッサおめかし	「あはっ…{br}　なんだか楽しかったですぅ…」	"Ahah... That was kind of fuuun..."	15533.TXT	31	11FEF3	41	0
@@ -5506,7 +5506,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 15542:6	dialogue	エリッサおめかし	「私、着替えて来ますぅ…{br}　少し待っててもらえますか？」	"I'm going to go and chaaange... Could you wait here a little while?"	15542.TXT	14	126341	55	0
 15542:7	dialogue	ワタル	「えっ？　で、でも…」	"Huh? B-But..."	15542.TXT	15	1263B1	22	0
 15542:8	dialogue	エリッサおめかし	「どうしてもワタルさんに{br}　見てもらいたいんです！{br}　それじゃまた、あとで…」	"There's something I really want you to see, Wataru-san! I'll be back sooon..."	15542.TXT	17	126434	76	0
-15542:9	dialogue	ワタル	「エリッサ…見てもらいたいって？{br}　水着姿をそんなに僕に見せたい{br}　のかな？　う～む…」	"Something Elissa wants me to see...? Does she mean her swimsuit? Hmmm..."	15542.TXT	20	1264DA	86	0
+15542:9	dialogue	ワタル	「エリッサ…見てもらいたいって？{br}　水着姿をそんなに僕に見せたい{br}　のかな？　う～む…」	"Elissa... Is she that eager for me to see her in a swimsuit? Hmmm..."	15542.TXT	20	1264DA	86	0
 15542:10	dialogue	エリッサ水着	「ワタルさ～ん！　こっちですぅ」	"Wataru-saaan! Over heeere!"	15542.TXT	23	126591	32	0
 15542:11	dialogue	ワタル	「えっ…あっ、エリッサ…」	"Huh...? Oh, Elissa..."	15542.TXT	24	1265EA	26	0
 15542:12	dialogue	ワタル	「エリッサ～！　大丈夫なの～！」	"Elissaaa! Are you all riiight!?"	15542.TXT	30	1266B4	32	0
@@ -5574,7 +5574,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 15544:13	dialogue	ワタル	「う、うん…」{br}（何かめちゃくちゃ新鮮だぞ…）	"O-Okay..." (Wow, this is a whole new side of her...)	15544.TXT	30	128EF5	45	0
 15544:14	dialogue	パナシェ水着	「あ、あの…{br}　そんなに見つめないで下さい…{br}　恥ずかしいです…」	"U-Um... Please do not stare so... It is embarrassing..."	15544.TXT	32	128F95	64	0
 15544:15	dialogue	ワタル	「あっ、ご、ごめん…」	"Oh, S-Sorry..."	15544.TXT	33	129018	22	0
-15544:16	dialogue	パナシェ水着	「ワタルさん…{br}　出来れば、もう少し人がいない{br}　ところへ行きませんか？」	"Wataru-san... Could we go somewhere a little quieter, please?"	15544.TXT	35	129098	72	0
+15544:16	dialogue	パナシェ水着	「ワタルさん…{br}　出来れば、もう少し人がいない{br}　ところへ行きませんか？」	"Wataru-san... Could we go somewhere with fewer people, please?"	15544.TXT	35	129098	72	0
 15544:17	dialogue	ワタル	「えっ？　でもいいの？」	"Huh? Are you sure?"	15544.TXT	36	129122	24	0
 15544:18	dialogue	パナシェ水着	「えっ？」	"Pardon?"	15544.TXT	38	1291A3	10	0
 15544:19	dialogue	パナシェ水着	「ち、違います！{br}　そういうことじゃなくて！」	"N-No! That is not what I meant!"	15544.TXT	40	129220	45	0
@@ -5909,7 +5909,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 15611:7	dialogue	ワタル	「ぎ、ぎりぎり…」{br}（そうなんだよな～）	"B-Barely anything..." (They really do~)	15611.TXT	19	139455	39	0
 15611:8	dialogue	ルーリー	「そうだぁ！」	"Oh, riiight!"	15611.TXT	21	1394DE	14	0
 15611:9	dialogue	ワタル	「えっ？」	"Huh?"	15611.TXT	22	139525	10	0
-15611:10	dialogue	ルーリー	「ルーリー、ワタルお兄ちゃんが{br}　エッチな目でキョロキョロして{br}　ないか…監視しにきたんだぁ！」	"Ruly came to keep watch... so Big Brother Wataru doesn't go ogling anybody!"	15611.TXT	24	139591	94	0
+15611:10	dialogue	ルーリー	「ルーリー、ワタルお兄ちゃんが{br}　エッチな目でキョロキョロして{br}　ないか…監視しにきたんだぁ！」	"Ruly came to keep watch... so Big Brother Wataru doesn't look around with pervy eyes!"	15611.TXT	24	139591	94	0
 15611:11	dialogue	ワタル	「ええッ！？　そ、そんなこと、{br}　あるわけないだろっ？」	"Whaaat!? Y-You know I'd never do a thing like that, right?"	15611.TXT	25	139628	55	0
 15611:12	dialogue	マリナ	「大丈夫だよ、ルーリー…{br}　私がばっちりチェックしてるから」	"It's okay, Ruly... I'm keeping a real close eye on him."	15611.TXT	27	1396B0	59	0
 15611:13	dialogue	ルーリー	「それなら安心だみゅう！」	"Then Ruly can relax, myu!"	15611.TXT	29	13974D	26	0
@@ -6029,21 +6029,21 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 16021:1	dialogue	ワタル	「エリッサ？　{br}　そのかっこうは？」	"Elissa? What are you dressed like that for?"	16021.TXT	8	143911	35	0
 16021:2	dialogue	エリッサ水着	「は、はい…　みんなでたまには{br}　日光浴しようかって…」	"Y-Yes, well... We all thought we'd sunbathe for a chaaange..."	16021.TXT	10	14399D	55	0
 16021:3	dialogue	ワタル	「えっ？　じゃ、じゃあ、{br}　みんな水着なの？」	"Huh? Th-Then everybody's in swimsuits?"	16021.TXT	11	143A16	45	0
-16021:4	dialogue	ルーリー水着	「そうだみゅう！{br}　ワタルお兄ちゃん、嬉しい？{br}　ねえ、嬉しい？」	"That's right, myu! Isn't it fun, Big Brother Wataru? Isn't it, isn't it?"	16021.TXT	13	143AAA	64	0
+16021:4	dialogue	ルーリー水着	「そうだみゅう！{br}　ワタルお兄ちゃん、嬉しい？{br}　ねえ、嬉しい？」	"That's right, myu! Are you happy, Big Brother Wataru? Hey, are you happy?"	16021.TXT	13	143AAA	64	0
 16021:5	dialogue	ロシディ水着	「あらっ？　ちょうどいいわ！{br}　七海くんにお願いしようかしら…」	"Oh? Perfect timing! I wonder if I could ask you a favor, Nanami-kun..."	16021.TXT	16	143B4B	63	0
 16021:6	dialogue	ワタル	「う、うわああああ…」	"Wh-Whoaaaa..."	16021.TXT	21	143C21	22	0
-16021:7	dialogue	ロシディ水着	「どうしたの？　いいでしょう？{br}　オイルぐらいぬってくれても…」	"What's the matter? Surely you can put a little sunscreen on for me..."	16021.TXT	23	143C8E	63	0
+16021:7	dialogue	ロシディ水着	「どうしたの？　いいでしょう？{br}　オイルぐらいぬってくれても…」	"What's the matter? Surely you can rub a little suntan oil on for me..."	16021.TXT	23	143C8E	63	0
 16021:8	dialogue	マリナ水着	「なによ、ワタルちゃんたら、{br}　鼻の下伸ばしちゃって！」	"Geez, Wataru-chan, look at you, going all googly-eyed!"	16021.TXT	25	143D23	55	0
 16021:9	dialogue	ラナイ	「あははっ、{br}　ワタルなんだか嬉しそう？{br}　だらしない顔になってるよ…」	"Ahaha, Wataru look kind of happy? Face gone all goofy..."	16021.TXT	27	143DAC	70	0
 16021:10	dialogue	ミランダ水着	「フッ…Ｈなヤツだ…」	"Heh... Dirty-minded, aren't you..."	16021.TXT	29	143E4A	22	0
-16021:11	dialogue	ルーリー水着	「やーん、{br}　ルーリーもぬってほしいみゅう！」	"Awww, Ruly wants to put some sunscreen on, too, myu!"	16021.TXT	31	143EB4	45	0
+16021:11	dialogue	ルーリー水着	「やーん、{br}　ルーリーもぬってほしいみゅう！」	"Awww, Ruly wants you to rub oil on her too, myu!"	16021.TXT	31	143EB4	45	0
 16021:12	dialogue	マリナ水着	「ダメ、先生の次は私なの！{br}　ねっ？　ワタルちゃん？」	"Nope, I'm next after Sensei! Right, Wataru-chan?"	16021.TXT	33	143F35	53	0
 16021:13	dialogue	ワタル	「う、うん…別にいいけど…」	"S-Sure... I don't mind..."	16021.TXT	34	143FAC	28	0
-16021:14	dialogue	ワタル	（ハ、ハーレムかも…）	(I-I'm awfully popular today...)	16021.TXT	35	14400A	22	0
+16021:14	dialogue	ワタル	（ハ、ハーレムかも…）	(Th-This might be a harem...)	16021.TXT	35	14400A	22	0
 16021:15	dialogue	マリナ水着	「ワタルちゃん！　ムラにならない{br}　ようにぬってよね！」	"Wataru-chan! Make sure you don't leave any patches!"	16021.TXT	40	1440CD	55	0
 16021:16	dialogue	ワタル	「う、うん…」	"O-Okay..."	16021.TXT	41	144144	14	0
-16021:17	dialogue	ルーリー水着	「えへへっ、{br}　イタズラしちゃうみゅう！{br}　サワサワサワサワサワ」	"Ehehe, time for a prank, myu! Tickle, tickle, tickle, tickle!"	16021.TXT	43	1441A7	64	0
-16021:18	dialogue	マリナ水着	「ちょ、ちょっと！{br}　お尻さわってる！{br}　やらしい！　何よ！」	"H-Hey! That tickles! Stop goofing around! What's the big idea!?"	16021.TXT	45	14423B	60	0
+16021:17	dialogue	ルーリー水着	「えへへっ、{br}　イタズラしちゃうみゅう！{br}　サワサワサワサワサワ」	"Ehehe, time for a prank, myu! Rub, rub, rub, rub, rub!"	16021.TXT	43	1441A7	64	0
+16021:18	dialogue	マリナ水着	「ちょ、ちょっと！{br}　お尻さわってる！{br}　やらしい！　何よ！」	"H-Hey! You're touching my butt! You pervert! What's the big idea!?"	16021.TXT	45	14423B	60	0
 16021:19	dialogue	ワタル	「ち、違うって、誤解だよ！{br}　今のはルーリーだって！」	"N-No, you've got it wrong! That was Ruly just now!"	16021.TXT	46	1442B0	53	0
 16021:20	dialogue	マリナ水着	「もう、ワタルちゃんのバカあああ！{br}　知らない！」	"Geez, Wataru-chan, you dummyyyy! I'm not talking to you!"	16021.TXT	50	144369	49	0
 16021:21	dialogue	ワタル	「うわあああああああ！」	"Waaaaaaaaah!"	16021.TXT	53	1443F7	24	0
@@ -6061,7 +6061,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 16021:33	dialogue	ワタル	「助かったあ～」	"We're saved~"	16021.TXT	89	144A70	16	0
 16021:34	dialogue	エリッサ水着	「ふ～う…{br}　もうダメかと思いましたぁ」	"Phew... I thought we were done fooor."	16021.TXT	91	144AD9	39	0
 16021:35	dialogue	マリナ水着	「ごめんね、二人とも！」	"I'm so sorry, you two!"	16021.TXT	93	144B54	24	0
-16021:36	dialogue	マリナ水着	「私、ワタルちゃんがＨなこと{br}　したのかと思って、{br}　ビックリしちゃって！」	"I thought it was Wataru-chan playing a prank on me, and it made me jump!"	16021.TXT	95	144BC0	74	0
+16021:36	dialogue	マリナ水着	「私、ワタルちゃんがＨなこと{br}　したのかと思って、{br}　ビックリしちゃって！」	"I thought Wataru-chan was doing something perverted, and it made me jump!"	16021.TXT	95	144BC0	74	0
 16021:37	dialogue	ロシディ水着	「まあ、何事もなくてよかったわね」	"Well, I'm glad no harm was done."	16021.TXT	97	144C61	34	0
 16021:38	dialogue	ルーリー水着	「ごめんなさ～い、{br}　ルーリーも反省してるみゅう」	"Sorryyy, Ruly feels bad about it, too, myu."	16021.TXT	99	144CDA	49	0
 16021:39	dialogue	マリナ水着	「そうだよ、もとはと言えばルーリー{br}　が変なイタズラするから…」	"You should! It all started 'cause you played that silly prank, Ruly..."	16021.TXT	101	144D5F	63	0
@@ -6074,7 +6074,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 16021:46	dialogue	ワタル	「エリッサ…」	"Elissa..."	16021.TXT	112	14509C	14	0
 16021:47	dialogue	ラナイ	「そうだ！　ラナイが泳ぎ教えて{br}　あげるよ！　大丈夫、すぐに泳げる{br}　ようになるってば！」	"Ranai know! Ranai teach you to swim! No worry, you swim in no time!"	16021.TXT	114	1450FC	88	0
 16021:48	dialogue	エリッサ水着	「は、はい…{br}　その時はよろしくお願いしますね…」	"Y-Yes... I'll be counting on you when the time cooomes..."	16021.TXT	116	1451AB	49	0
-16021:49	dialogue	ワタル	「今日は、思いがけずにみんなの{br}　水着姿をみちゃったなあ～」	"I sure never expected a day of sunbathing with the whole crew~"	16021.TXT	121	145255	59	0
+16021:49	dialogue	ワタル	「今日は、思いがけずにみんなの{br}　水着姿をみちゃったなあ～」	"I sure never expected to get a look at everyone in their swimsuits today~"	16021.TXT	121	145255	59	0
 16021:50	dialogue	ワタル	「たまにはこんな日があっても{br}　いいか…」	"I guess a day like this is nice once in a while..."	16021.TXT	122	1452C9	41	0
 16021:51	dialogue	ワタル	「でも、カワイソウにエリッサ…{br}　結構、おちこんじゃってたな…」	"Poor Elissa, though... She was feeling pretty down..."	16021.TXT	123	14532D	63	0
 16030:0	dialogue	ワタル	「いない…ロシディ先生…」	"She's not here... Rosidy-sensei..."	16030.TXT	9	1458BC	26	0
@@ -6148,7 +6148,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 16051:9	dialogue	ワタル	「せ、先生…ちょ、ちょっと…」	"S-Sensei... H-Hey, um..."	16051.TXT	28	14953B	30	0
 16051:10	dialogue	ロシディパジャマ	「………………………………………」	"........................"	16051.TXT	30	1495BC	34	0
 16051:11	dialogue	ワタル	「ん？」	"Hm?"	16051.TXT	31	149617	8	0
-16051:12	dialogue	ロシディパジャマ	「ごめんなさい…今夜だけ…今だけ…{br}　七海くんの胸をかしてちょうだい…」	"I'm sorry... Just tonight... just for now... let me lean on you, Nanami-kun..."	16051.TXT	33	149682	71	0
+16051:12	dialogue	ロシディパジャマ	「ごめんなさい…今夜だけ…今だけ…{br}　七海くんの胸をかしてちょうだい…」	"I'm sorry... Just tonight... just for now... let me rest my head against your chest, Nanami-kun..."	16051.TXT	33	149682	71	0
 16051:13	dialogue	ワタル	「先生…」	"Sensei..."	16051.TXT	34	149704	10	0
 16051:14	dialogue	ロシディパジャマ	「私…吹っ切るから…{br}　明日からまたいつもの私に{br}　戻るから…」	"I'll... put it behind me... Tomorrow I'll be my usual self again..."	16051.TXT	36	149771	62	0
 16051:15	dialogue	ワタル	「は、はい…」	"O-Okay..."	16051.TXT	37	1497EA	14	0
@@ -6274,7 +6274,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 16141:11	dialogue	ミランダパジャマ	「おい、ワタル、どうした？{br}　大丈夫か？　なんだか目つきが{br}　おかしいぞ？」	"Hey, Wataru, what's wrong? You all right? You've got a funny look in your eyes."	16141.TXT	30	15267E	74	0
 16141:12	dialogue	ワタル	「…ん、ん？」	"...Mm, mmm?"	16141.TXT	31	152701	14	0
 16141:13	dialogue	ミランダパジャマ	「おい、ワタル！　しっかりしろ！」	"Hey, Wataru! Snap out of it!"	16141.TXT	33	15277C	34	0
-16141:14	dialogue	ワタル	「…ミランダ…{br}　色っぽいカッコしちゃって…」	"...Miranda... Look at you, dressed so alluringly..."	16141.TXT	40	152843	45	0
+16141:14	dialogue	ワタル	「…ミランダ…{br}　色っぽいカッコしちゃって…」	"...Miranda... You look so sexy in that outfit..."	16141.TXT	40	152843	45	0
 16141:15	dialogue	ミランダパジャマ	「な、なに言ってるんだ！{br}　お前、ホントに大丈夫なのか？」	"Wh-What are you talking about!? Are you sure you're all right?"	16141.TXT	42	1528D4	57	0
 16141:16	dialogue	ミランダパジャマ	「め、目が血走ってるぞ！」	"Y-Your eyes are all bloodshot!"	16141.TXT	44	152971	26	0
 16141:17	dialogue	ワタル	「…それは、ミランダのせいさ！{br}　キミが魅力的すぎるんだ！」	"...That's your fault, Miranda! You're just too enchanting!"	16141.TXT	45	1529C4	59	0
@@ -6288,21 +6288,21 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 16141:25	dialogue	エリッサパジャマ	「どうしたんですかぁ？{br}　すごい悲鳴が聞こましたけど？」	"What haaappened? We heard an awful scream!"	16141.TXT	64	152E43	55	0
 16141:26	dialogue	ラナイパジャマ	「ワタルがのびてる！{br}　どうしたの？」	"Wataru out cold! What happen?"	16141.TXT	66	152ED2	37	0
 16141:27	dialogue	ミランダパジャマ	「はあはあ…ち、近づくと、{br}　あ、危ないぞ！　こいつ急に{br}　あたしに襲いかかって来たんだ！」	"Huff, huff... S-Stay back, it's dangerous! He just suddenly came at me!"	16141.TXT	68	152F5B	90	0
-16141:28	dialogue	ルーリーパジャマ	「ふ～ん、なんだワタルお兄ちゃん{br}　そんなに飢えてるなら…」	"Hmmm, so Big Brother Wataru was playing monster..."	16141.TXT	70	153010	59	0
-16141:29	dialogue	ルーリーパジャマ	「ルーリーを襲ってくれれば{br}　いいのにみゅう！」	"He should've asked Ruly to play, too, myu!"	16141.TXT	72	1530AF	47	0
+16141:28	dialogue	ルーリーパジャマ	「ふ～ん、なんだワタルお兄ちゃん{br}　そんなに飢えてるなら…」	"Hmmm, well, if Big Brother Wataru's that starved..."	16141.TXT	70	153010	59	0
+16141:29	dialogue	ルーリーパジャマ	「ルーリーを襲ってくれれば{br}　いいのにみゅう！」	"He should've just jumped Ruly instead, myu!"	16141.TXT	72	1530AF	47	0
 16141:30	dialogue	マリナパジャマ	「バカなこと言わないの！{br}　それにしてもどうして、{br}　そんなことを…」	"Don't be silly! But still... what on earth happened between you two?"	16141.TXT	74	153138	68	0
 16141:31	dialogue	ミランダパジャマ	「あ、あたしを疑ってるのか？」	"Y-You suspect me?"	16141.TXT	76	1531E0	30	0
 16141:32	dialogue	ミランダパジャマ	「違うぞ！　あたしは、ただ手に入れ{br}　たサルベージ品の話をしていて…」	"You're wrong! I was just talking about the thing we salvaged..."	16141.TXT	78	153262	69	0
 16141:33	dialogue	ロシディパジャマ	「それだわ！」	"That's it!"	16141.TXT	80	153304	14	0
 16141:34	dialogue	ミランダパジャマ	「えっ？」	"Huh?"	16141.TXT	82	153375	10	0
 16141:35	dialogue	ロシディパジャマ	「どうやら、これはただの香木じゃ{br}　ないみたいね…」	"It seems this is no ordinary incense..."	16141.TXT	84	1533DA	51	0
-16141:36	dialogue	ロシディパジャマ	「きっと、男性にだけきく、{br}　び薬みたいなものなのよ…」	"I'm sure it's a kind of love potion that only works on men..."	16141.TXT	86	153468	55	0
-16141:37	dialogue	エリッサパジャマ	「び、びやくですかぁ？」	"A l-love potiooon?"	16141.TXT	88	153505	24	0
+16141:36	dialogue	ロシディパジャマ	「きっと、男性にだけきく、{br}　び薬みたいなものなのよ…」	"I'm sure it's a kind of aphrodisiac that only works on men..."	16141.TXT	86	153468	55	0
+16141:37	dialogue	エリッサパジャマ	「び、びやくですかぁ？」	"An a-aphrodisiaaac?"	16141.TXT	88	153505	24	0
 16141:38	dialogue	ラナイパジャマ	「ワタル、女の子に夢中になるの？」	"Wataru go crazy for girls?"	16141.TXT	90	153575	34	0
-16141:39	dialogue	ルーリーパジャマ	「きゃああん！{br}　なんだかドキドキするみゅう！」	"Eeeek! It's like a magic spell, myu!"	16141.TXT	92	1535FB	47	0
+16141:39	dialogue	ルーリーパジャマ	「きゃああん！{br}　なんだかドキドキするみゅう！」	"Eeeek! Somehow that makes Ruly's heart race, myu!"	16141.TXT	92	1535FB	47	0
 16141:40	dialogue	ミランダパジャマ	「な、なにいってんだ！{br}　冗談じゃないよ！」	"Wh-What are you saying!? This is no joke!"	16141.TXT	94	15368E	43	0
 16141:41	dialogue	マリナパジャマ	「そうだよ！　ワタルちゃんが{br}　カワイソウでしょう？」	"That's right! Poor Wataru-chan!"	16141.TXT	96	153711	53	0
-16141:42	dialogue	ロシディパジャマ	「まあ、まだちょっと、{br}　あなた達には刺激が強すぎるわね！{br}　私が責任を持ってあずかるわ！」	"Well, it's still a bit too strong for all of you! I'll take responsibility and keep it!"	16141.TXT	98	1537A1	90	0
+16141:42	dialogue	ロシディパジャマ	「まあ、まだちょっと、{br}　あなた達には刺激が強すぎるわね！{br}　私が責任を持ってあずかるわ！」	"Well, it's still a bit too stimulating for all of you! I'll take responsibility and keep it!"	16141.TXT	98	1537A1	90	0
 16141:43	dialogue	ロシディパジャマ	「さあ、みんなで、七海くんを{br}　部屋まで運んであげて！」	"Now, everyone, carry Nanami-kun back to his room!"	16141.TXT	100	153856	55	0
 16141:44	dialogue	マリナパジャマ	「は～い！」	"Okaaay!"	16141.TXT	109	153963	12	0
 16141:45	narration		…翌日…	...The next day...	16141.TXT	112	15399C	8	0
@@ -6359,7 +6359,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 16152:14	dialogue	ワタル	「あ、あの…いや、これは…」	"U-Um... No, this is..."	16152.TXT	36	155E2E	28	0
 16152:15	dialogue	ロシディバスタオル	「やあねえ、いるならいるって{br}　ちゃんと言いなさい！{br}　ダメでしょう？」	"Oh, dear. If you're there, you need to speak up and say so! Shame on you!"	16152.TXT	38	155EC0	70	0
 16152:16	dialogue	ワタル	「す、すいません…」	"I-I'm sorry..."	16152.TXT	39	155F41	20	0
-16152:17	dialogue	ロシディバスタオル	「困った子ね！　もう…{br}　ほら、シャワーを浴びるなら、{br}　早く全部脱いで入りなさい！」	"What a troublesome boy! Honestly... Now, if you want a shower, undress and hop in!"	16152.TXT	41	155FC2	84	0
+16152:17	dialogue	ロシディバスタオル	「困った子ね！　もう…{br}　ほら、シャワーを浴びるなら、{br}　早く全部脱いで入りなさい！」	"What a troublesome boy! Honestly... Now, if you want a shower, hurry up and take everything off!"	16152.TXT	41	155FC2	84	0
 16152:18	dialogue	ロシディバスタオル	「七海くんが浴びている間に{br}　私が着替えるから…」	"I'll get dressed while you're in the shower, Nanami-kun..."	16152.TXT	43	156083	49	0
 16152:19	dialogue	ワタル	「あ、いや…」	"Oh, no..."	16152.TXT	44	1560F7	14	0
 16152:20	dialogue	ロシディバスタオル	「どうしたの？」	"What's the matter?"	16152.TXT	46	15616F	16	0
@@ -6367,7 +6367,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 16152:22	dialogue		（ダダダダダッ！）	(Dash-dash-dash!)	16152.TXT	49	15621C	18	0
 16152:23	dialogue	ロシディバスタオル	「ちょっと、七海くん…？」	"Wait, Nanami-kun...?"	16152.TXT	51	156299	26	0
 16152:24	dialogue	ワタル	「ふう…」	"Whew..."	16152.TXT	55	15631F	10	0
-16152:25	dialogue	ワタル	「さすがに先生の前で全部脱ぐのは{br}　ちょっと…なあ…」	"Undressing right in front of Sensei is a bit... you know..."	16152.TXT	56	15636B	53	0
+16152:25	dialogue	ワタル	「さすがに先生の前で全部脱ぐのは{br}　ちょっと…なあ…」	"Taking everything off right in front of Sensei is a bit... you know..."	16152.TXT	56	15636B	53	0
 16152:26	dialogue	ワタル	（どうもこうもないっ！{br}　すぐに脱出だ！）	(What is there to think about!? Get out of here, fast!)	16152.TXT	61	15640E	41	0
 16152:27	dialogue		（ダダダダダッ！）	(Dash-dash-dash!)	16152.TXT	64	156480	18	0
 16152:28	dialogue	ワタル	「ふう…危なかった…」	"Phew... That was close..."	16152.TXT	67	1564EE	22	0
@@ -7787,7 +7787,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 40254:7	narration		Ｎｏ．０８２{br}「子海竜誕生」より	No. 082, from "Birth of the Baby Sea Dragon"	40254.TXT	137	1D2F6B	31	0
 40254:8	narration		Ｎｏ．０８３Ａ{br}「子海竜誕生」より	No. 083A, from "Birth of the Baby Sea Dragon"	40254.TXT	157	1D3079	33	0
 40254:9	narration		Ｎｏ．０８３Ｂ{br}「子海竜誕生」より	No. 083B, from "Birth of the Baby Sea Dragon"	40254.TXT	160	1D30CC	33	0
-40254:10	narration		Ｎｏ．０８４{br}「ルーリーの添い寝」より	No. 084, from "Ruly's Sleepover"	40254.TXT	180	1D31DE	37	0
+40254:10	narration		Ｎｏ．０８４{br}「ルーリーの添い寝」より	No. 084, from "Sleeping Beside Ruly"	40254.TXT	180	1D31DE	37	0
 40254:11	narration		Ｎｏ．０８５{br}「写真撮影」より	No. 085, from "Photo Shoot"	40254.TXT	200	1D32F3	29	0
 40254:12	narration		Ｎｏ．０８６{br}「写真撮影」より	No. 086, from "Photo Shoot"	40254.TXT	220	1D3400	29	0
 40254:13	narration		Ｎｏ．０８７{br}「写真撮影」より	No. 087, from "Photo Shoot"	40254.TXT	240	1D350C	29	0
@@ -10179,7 +10179,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 5890:9	dialogue	ワタル	（マリナ…）	(Marina...)	5890.TXT	24	287572	12	0
 5890:10	choice		そんなことないよ	It's not silly at all	5890.TXT	26	2875FB	16	0
 5890:11	choice		昔のことなんか忘れて今を生きようよ	Forget the past, live for today	5890.TXT	26	28760E	34	0
-5890:12	choice		忘れられない思い出作ってやるよ！	Let's make a memory to keep!	5890.TXT	26	287633	32	0
+5890:12	choice		忘れられない思い出作ってやるよ！	I'll give you an unforgettable memory!	5890.TXT	26	287633	32	0
 5890:13	dialogue	ワタル	「そんなことないよ…　僕には{br}　昨日のことのように思えるよ」	"It's not silly at all... To me it feels just like yesterday."	5890.TXT	30	2876BE	59	0
 5890:14	dialogue	マリナおめかし	「ワタルちゃん…　ワタルちゃんも{br}　そうなの？　ワタルちゃんも覚え{br}　ててくれたの？」	"Wataru-chan... You feel that way too? You remembered it too?"	5890.TXT	34	287788	84	0
 5890:15	dialogue	ワタル	「正確には思い出したって言った方が{br}　いいかもしれないけど…」	"Well, maybe it's more accurate to say it came back to me..."	5890.TXT	35	287818	61	0
@@ -10219,9 +10219,9 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 5890:49	dialogue	ワタル	「う～ん、今日のデートはなかなか{br}　上手くいった方かなあ～」	"Hmm, I guess today's date went pretty well..."	5890.TXT	111	288A32	59	0
 5890:50	dialogue	ワタル	「マリナ、今、忘れられない思い出{br}　作ろうよ…」	"Marina, let's make a memory we'll never forget, right now..."	5890.TXT	121	288B39	47	0
 5890:51	dialogue	マリナおめかし	「えっ？　それってどういう意味？」	"Huh? What do you mean by that?"	5890.TXT	124	288BDD	34	0
-5890:52	dialogue	ワタル	「だから、もう僕ら{br}　子供じゃないんだしさ…{br}　ねっ、いいだろう？」	"Well, we're not little kids anymore... So come on, okay?"	5890.TXT	125	288C38	66	0
+5890:52	dialogue	ワタル	「だから、もう僕ら{br}　子供じゃないんだしさ…{br}　ねっ、いいだろう？」	"I mean, we're not kids anymore... Come on, it's okay, right?"	5890.TXT	125	288C38	66	0
 5890:53	dialogue	マリナおめかし	「ちょ、ちょっと、何する気なの？{br}　きゅ、急に～！」	"H-Hey, what are you up to? Th-This is so sudden~!"	5890.TXT	129	288D09	51	0
-5890:54	dialogue	マリナおめかし	「ワタルちゃんのバカあ～！{br}　そんな事するワタルちゃんなんて{br}　嫌いだよ！」	"Wataru-chan, you dummyyy~! I don't like you when you act like that!"	5890.TXT	131	288DA6	74	0
+5890:54	dialogue	マリナおめかし	「ワタルちゃんのバカあ～！{br}　そんな事するワタルちゃんなんて{br}　嫌いだよ！」	"Wataru-chan, you dummyyy~! I hate you when you do things like that!"	5890.TXT	131	288DA6	74	0
 5890:55	dialogue	ワタル	「ご、ごめん…」	"S-Sorry..."	5890.TXT	132	288E29	16	0
 5890:56	dialogue	マリナおめかし	「今日は、楽しかったね{br}　おやすみ、ワタルちゃん…」	"Today was fun. Good night, Wataru-chan..."	5890.TXT	136	288EBA	51	0
 5890:57	dialogue	ワタル	「う～ん、今日のデートはなかなか{br}　上手くいった方かなあ～」	"Hmm, I guess today's date went pretty well..."	5890.TXT	139	288F45	59	0
@@ -10236,7 +10236,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 5900:8	dialogue	ワタル	「うん、似合ってるし！{br}　最高にカワイイよ…」	"Yeah, it looks nice on you! You're as cute as can be..."	5900.TXT	22	289458	45	0
 5900:9	dialogue	ルーリーおめかし	「やーん、ワタルお兄ちゃんに{br}　褒められちゃったあ～{br}　ルーリー嬉しい…」	"Eee, Big Brother Wataru said something nice about Ruly~ Ruly's so happy..."	5900.TXT	27	28952F	72	0
 5900:10	dialogue	ワタル	「僕も嬉しいよ…{br}　一生懸命おめかししてくれた{br}　ルーリーのその気持ちが…」	"I'm happy too, Ruly... that you worked so hard on getting dressed up..."	5900.TXT	28	2895B0	74	0
-5900:11	dialogue	ルーリーおめかし	「えへへっ、あたりまえだみゅう…{br}　夢にまでみたワタルお兄ちゃんと{br}　二人きりのデートなんだから！」	"Eheheh, of course, myu... It's the day out with just Big Brother Wataru that Ruly dreamed about!"	5900.TXT	30	289665	98	0
+5900:11	dialogue	ルーリーおめかし	「えへへっ、あたりまえだみゅう…{br}　夢にまでみたワタルお兄ちゃんと{br}　二人きりのデートなんだから！」	"Eheheh, of course, myu... It's the date alone with Big Brother Wataru that Ruly dreamed about!"	5900.TXT	30	289665	98	0
 5900:12	dialogue	ワタル	「ルーリー…」	"Ruly..."	5900.TXT	31	289700	14	0
 5900:13	dialogue	ワタル	「う～ん、まあまあかな？」	"Hmm, it's so-so, I guess?"	5900.TXT	37	28978A	26	0
 5900:14	dialogue	ルーリーおめかし	「ぶーん、それだけええ～{br}　もっと感激して欲しかったなあ～」	"Booo, is that aaall~? Ruly wanted you to be more amazed~"	5900.TXT	39	289811	59	0
@@ -10248,7 +10248,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 5960:3	dialogue	ルーリーおめかし	「ふにゃあん…ルーリーなんだか{br}　眠くなってきちゃった…{br}　そろそろ帰ろう？」	"Fwaaah... Ruly's getting kinda sleepy... Can we go home now?"	5960.TXT	15	28A25A	76	0
 5960:4	dialogue	ワタル	「そ、そうだね…」	"Y-Yeah, you're right..."	5960.TXT	16	28A2E6	18	0
 5960:5	dialogue	ルーリーおめかし	「今日は、楽しかったみゅう…{br}　おやすみ、ワタルお兄ちゃん…」	"Today was fun, myu... Good night, Big Brother Wataru..."	5960.TXT	21	28A390	61	0
-5960:6	dialogue	ワタル	「う～ん、今日のデートは{br}　イマイチだったかなあ～」	"Hmm, I guess our day out wasn't all that great..."	5960.TXT	24	28A427	51	0
+5960:6	dialogue	ワタル	「う～ん、今日のデートは{br}　イマイチだったかなあ～」	"Hmm, I guess today's date wasn't all that great..."	5960.TXT	24	28A427	51	0
 5970:0	dialogue	ワタル	「よかった、{br}　どうやら間にあったね…」	"Good, looks like we made it in time..."	5970.TXT	9	28A8C0	39	0
 5970:1	dialogue	ルーリーおめかし	「うわあああい、{br}　キレイな夕日だみゅう！」	"Yaaaay, what a pretty sunset, myu!"	5970.TXT	11	28A952	43	0
 5970:2	dialogue	ルーリーおめかし	「でも…ちょっと寂しいなあ～」	"But... it's a little sad~"	5970.TXT	13	28A9EA	30	0
@@ -10258,13 +10258,13 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 5970:6	dialogue	ワタル	「夜も遊べばいいじゃない…」	"You could just play at night, too..."	5970.TXT	20	28AC51	28	0
 5970:7	dialogue	ルーリーおめかし	「う～ん、ルーリーにはまだ少し{br}　早いみゅう！{br}　不良になっちゃうもん…」	"Hmm, Ruly's still a little young for that, myu! She'd turn into a bad girl..."	5970.TXT	22	28ACD8	72	0
 5970:8	dialogue	ルーリーおめかし	「今日は、とっても楽しかったみゅう{br}　…おやすみ、ワタルお兄ちゃん…」	"Today was really fun, myu... Good night, Big Brother Wataru..."	5970.TXT	27	28ADB8	69	0
-5970:9	dialogue	ワタル	「う～ん、今日のデートはなかなか{br}　上手くいった方かなあ～」	"Hmm, I guess our day out went pretty well..."	5970.TXT	30	28AE57	59	0
+5970:9	dialogue	ワタル	「う～ん、今日のデートはなかなか{br}　上手くいった方かなあ～」	"Hmm, I guess today's date went pretty well..."	5970.TXT	30	28AE57	59	0
 5980:0	dialogue	ワタル	「よかった！{br}　間にあったみたいだね…」	"Good! Looks like we made it in time..."	5980.TXT	8	28B0B9	39	0
 5980:1	dialogue	ワタル	「どうしても、ここからの夕日を{br}　ルーリーと一緒に見たかったん{br}　だよ…」	"I really wanted to see the sunset from here with you, Ruly..."	5980.TXT	9	28B119	72	0
 5980:2	dialogue	ルーリーおめかし	「わあああい、{br}　本当にキレイだみゅう…」	"Yaaaay, it's really pretty, myu..."	5980.TXT	11	28B1CC	41	0
 5980:3	dialogue	ルーリーおめかし	「…でも、もうすぐ{br}　夜になっちゃうね…」	"...But it's gonna be night soon..."	5980.TXT	13	28B262	41	0
 5980:4	dialogue	ルーリーおめかし	「これからは{br}　大人の時間だみゅう…」	"And then it's grown-up time, myu..."	5980.TXT	15	28B2F8	37	0
-5980:5	dialogue	ワタル	「ルーリーだってもう大人だよ！」	"You're pretty grown-up yourself, Ruly!"	5980.TXT	16	28B356	32	0
+5980:5	dialogue	ワタル	「ルーリーだってもう大人だよ！」	"You're already a grown-up too, Ruly!"	5980.TXT	16	28B356	32	0
 5980:6	dialogue	ルーリーおめかし	「えへへっ、そうだよね…{br}　うん！　ルーリー、まだ全然眠く{br}　ないし…」	"Eheheh, that's right... Yeah! Ruly's not one bit sleepy yet..."	5980.TXT	18	28B3E1	70	0
 5980:7	dialogue	ルーリーおめかし	「ガンバって起きてようっと！{br}　夜は長いもんね！{br}　ワタルお兄ちゃん…」	"Ruly's gonna try her best to stay up! The night's still long, right, Big Brother Wataru...?"	5980.TXT	20	28B492	70	0
 5980:8	dialogue	ワタル	「あははっ、そうだね…」	"Ahaha, that's right..."	5980.TXT	21	28B511	24	0
@@ -10273,14 +10273,14 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 5980:11	dialogue	ルーリーおめかし	「よかった！　平気だからね！」	"Oh, good! Ruly'll be just fine!"	5980.TXT	28	28B6AC	30	0
 5980:12	dialogue	ルーリーおめかし	「ルーリー頑張るから、{br}　他の女の子みたいに{br}　あつかってね？」	"Ruly's gonna try hard, so treat her the same as the other girls, okay?"	5980.TXT	30	28B735	62	0
 5980:13	dialogue	ルーリーおめかし	「大人あつかいしてくれて{br}　いいからね！」	"You can treat Ruly like a grown-up!"	5980.TXT	32	28B7DE	41	0
-5980:14	dialogue	ルーリーおめかし	「だって、ルーリー、{br}　ワタルお兄ちゃんなら…」	"'Cause Ruly really likes you, Big Brother Wataru..."	5980.TXT	34	28B87B	47	0
+5980:14	dialogue	ルーリーおめかし	「だって、ルーリー、{br}　ワタルお兄ちゃんなら…」	"'Cause for Ruly, if it's Big Brother Wataru..."	5980.TXT	34	28B87B	47	0
 5980:15	dialogue	ワタル	「ルーリー…」{br}（どうしよう？　何て答えたら…）	"Ruly..." (What do I do? How should I answer...?)	5980.TXT	35	28B8EC	47	0
 5980:16	choice		背伸びしなくていいんだよ	No need to rush to grow up	5980.TXT	37	28B9AE	24	0
-5980:17	choice		たっぷり大人扱いしてあげるよ	I'll treat you like a grown-up	5980.TXT	37	28B9C9	28	0
+5980:17	choice		たっぷり大人扱いしてあげるよ	Give you the full grown-up treatment	5980.TXT	37	28B9C9	28	0
 5980:18	choice		ル、ルーリイイイイイイイイ！	R-Rulyyyyyyyyy!	5980.TXT	37	28B9E8	28	0
 5980:19	dialogue	ワタル	「ルーリー…」	"Ruly..."	5980.TXT	41	28BA87	14	0
 5980:20	dialogue	ルーリーおめかし	「えっ？」	"Huh?"	5980.TXT	43	28BAFF	10	0
-5980:21	dialogue	ワタル	「そんなに背伸びしなくていいんだよ{br}　…僕は今のままのルーリーが大好き{br}　なんだから…」	"There's no need to rush to grow up... I like you just the way you are now, Ruly..."	5980.TXT	44	28BB42	86	0
+5980:21	dialogue	ワタル	「そんなに背伸びしなくていいんだよ{br}　…僕は今のままのルーリーが大好き{br}　なんだから…」	"You don't need to try so hard to act grown-up... I love you just the way you are now, Ruly..."	5980.TXT	44	28BB42	86	0
 5980:22	dialogue	ルーリーおめかし	「ワタルお兄ちゃん…」	"Big Brother Wataru..."	5980.TXT	51	28BC7E	22	0
 5980:23	dialogue	ワタル	「大丈夫？　怖くない？」	"Are you okay? Not scared?"	5980.TXT	52	28BCCD	24	0
 5980:24	dialogue	ルーリーおめかし	「うん」	"Nope."	5980.TXT	54	28BD48	8	0
@@ -10289,28 +10289,28 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 5980:27	dialogue	ルーリーおめかし	「ねえ、お兄ちゃん…{br}　あの夕日が沈んじゃうまで…{br}　ずっとこうしててね」	"Hey, Big Brother... Stay like this until the sun goes all the way down, okay?"	5980.TXT	59	28BEA3	72	0
 5980:28	dialogue	ワタル	「うん…いいよ…」	"Sure... I will..."	5980.TXT	60	28BF24	18	0
 5980:29	dialogue	ルーリーおめかし	「えへへっ、{br}　ルーリー幸せだみゅう…」	"Eheheh, Ruly's happy, myu..."	5980.TXT	62	28BF9A	39	0
-5980:30	dialogue	ルーリーおめかし	「こうしていると、ワタルお兄ちゃん{br}　のぬくもりと、愛を感じるから…」	"'Cause like this, Ruly can feel how warm Big Brother Wataru is, and how much he cares..."	5980.TXT	64	28C025	69	0
+5980:30	dialogue	ルーリーおめかし	「こうしていると、ワタルお兄ちゃん{br}　のぬくもりと、愛を感じるから…」	"'Cause like this, Ruly can feel Big Brother Wataru's warmth, and his love..."	5980.TXT	64	28C025	69	0
 5980:31	dialogue	ワタル	「ルーリー…」	"Ruly..."	5980.TXT	65	28C0A3	14	0
 5980:32	dialogue	ルーリーおめかし	「ワタルお兄ちゃん…」	"Big Brother Wataru..."	5980.TXT	67	28C114	22	0
 5980:33	dialogue	ルーリーおめかし	「今日は、ルーリーにとって、{br}　一生忘れられない日になったみゅう{br}　…」	"Ruly's never gonna forget today, not her whole life, myu..."	5980.TXT	71	28C1B5	70	0
 5980:34	dialogue	ルーリーおめかし	「ありがとうワタルお兄ちゃん…{br}　えへへっ、おやすみなさい…」	"Thank you, Big Brother Wataru... Eheheh, good night..."	5980.TXT	73	28C266	61	0
-5980:35	dialogue	ワタル	「今日のデートは最高だったなあ～」	"That was the best day out ever~"	5980.TXT	76	28C2FD	34	0
-5980:36	dialogue	ワタル	「まかせといて、たっぷり大人扱い{br}　してあげるから…」	"Leave it to me. I'll treat you like a very proper grown-up..."	5980.TXT	104	28C4BA	53	0
+5980:35	dialogue	ワタル	「今日のデートは最高だったなあ～」	"Today's date was the best ever~"	5980.TXT	76	28C2FD	34	0
+5980:36	dialogue	ワタル	「まかせといて、たっぷり大人扱い{br}　してあげるから…」	"Leave it to me. I'll give you the full grown-up treatment..."	5980.TXT	104	28C4BA	53	0
 5980:37	dialogue	ルーリーおめかし	「みゅう？」	"Myu?"	5980.TXT	108	28C568	12	0
-5980:38	dialogue	ワタル	「ねっ…ルーリー…」	"Now then... Miss Ruly..."	5980.TXT	109	28C5AD	20	0
+5980:38	dialogue	ワタル	「ねっ…ルーリー…」	"Come on... Ruly..."	5980.TXT	109	28C5AD	20	0
 5980:39	dialogue	ルーリーおめかし	「やあああん…ワタルお兄ちゃん、{br}　なんだか怖い！」	"Waaah... Big Brother Wataru, you're kinda scary!"	5980.TXT	111	28C62E	51	0
-5980:40	dialogue	ルーリーおめかし	「ルーリー、そんなワタルお兄ちゃん{br}　嫌いだみゅう！」	"Ruly doesn't like Big Brother Wataru like that, myu!"	5980.TXT	113	28C6CE	53	0
+5980:40	dialogue	ルーリーおめかし	「ルーリー、そんなワタルお兄ちゃん{br}　嫌いだみゅう！」	"Ruly hates Big Brother Wataru when he's like that, myu!"	5980.TXT	113	28C6CE	53	0
 5980:41	dialogue	ワタル	「ご、ごめん…冗談だよ冗談！」	"S-Sorry... It was a joke, just a joke!"	5980.TXT	114	28C73C	30	0
 5980:42	dialogue	ルーリーおめかし	「ぶ～うっ…本当に冗談かなあ～」	"Booo... Was it really a joke~?"	5980.TXT	116	28C7C7	32	0
 5980:43	dialogue	ルーリーおめかし	「今日は楽しかったね、おやすみ、{br}　ワタルお兄ちゃん…」	"Today was fun. Good night, Big Brother Wataru..."	5980.TXT	121	28C87F	55	0
-5980:44	dialogue	ワタル	「う～ん、今日のデートはなかなか{br}　上手くいった方かなあ～」	"Hmm, I guess our day out went pretty well..."	5980.TXT	124	28C910	59	0
-5980:45	dialogue	ワタル	「ルーリー、こっちにおいで…」	"Ruly, here comes the tickle monster..."	5980.TXT	150	28CACD	30	0
+5980:44	dialogue	ワタル	「う～ん、今日のデートはなかなか{br}　上手くいった方かなあ～」	"Hmm, I guess today's date went pretty well..."	5980.TXT	124	28C910	59	0
+5980:45	dialogue	ワタル	「ルーリー、こっちにおいで…」	"Ruly, come over here..."	5980.TXT	150	28CACD	30	0
 5980:46	dialogue	ルーリーおめかし	「きゃあああああああっ！{br}　いやだみゅううううう！」	"Eeeeeeeek! No waaay, myuuu!"	5980.TXT	155	28CB8C	51	0
 5980:47	dialogue	ルーリーおめかし	「ぶ～うっ、なにするんだみゅう！」	"Booo, what are you doing, myu!"	5980.TXT	157	28CC2A	34	0
 5980:48	dialogue	ルーリーおめかし	「そんなことするなら、ルーリー{br}　大人になんかなりたくないもん！」	"If you're gonna do that, Ruly doesn't wanna be a grown-up!"	5980.TXT	159	28CCB9	65	0
 5980:49	dialogue	ワタル	「ご、ごめん…」	"S-Sorry..."	5980.TXT	160	28CD33	16	0
 5980:50	dialogue	ルーリーおめかし	「今日は、まあまあ楽しかったみゅう…{br}　おやすみ、ワタルお兄ちゃん…」	"Today was pretty fun, myu... Good night, Big Brother Wataru..."	5980.TXT	165	28CDDB	69	0
-5980:51	dialogue	ワタル	「う～ん、今日のデートはまあまあ{br}　上手くいった方かなあ～」	"Hmm, I guess our day out went okay..."	5980.TXT	168	28CE7A	59	0
+5980:51	dialogue	ワタル	「う～ん、今日のデートはまあまあ{br}　上手くいった方かなあ～」	"Hmm, I guess today's date went okay..."	5980.TXT	168	28CE7A	59	0
 5990:0	dialogue	ワタル	「ちょっと早く来すぎたかな…{br}　ラナイはまだみたいだ」	"Maybe I got here a little too early... Looks like Ranai's not here yet."	5990.TXT	6	28D089	53	0
 5990:1	dialogue	ワタル	「…ん？　来たかな？　あっ…」	"...Hm? Is that her? Oh..."	5990.TXT	7	28D0F7	30	0
 5990:2	dialogue	ラナイおめかし	「えへへっ、おまたせえ～」	"Eheheh, sorry to keep you waaaiting~"	5990.TXT	11	28D19E	26	0
@@ -10474,7 +10474,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 6160:42	dialogue	エリッサおめかし	「今日は、楽しかったですね{br}　おやすみなさい、ワタルさん…」	"Today was fun. Good night, Wataru-san..."	6160.TXT	153	2969A6	59	0
 6160:43	dialogue	ワタル	「う～ん、今日のデートはなかなか{br}　上手くいった方かなあ～」	"Hmm, I guess today's date went pretty well..."	6160.TXT	156	296A3B	59	0
 6170:0	dialogue	ワタル	「ロシディ先生は…{br}　まだ来てないみたいだな…」	"Rosidy-sensei... Looks like she's not here yet..."	6170.TXT	6	29708B	47	0
-6170:1	dialogue	ワタル	「大人の女性を待つのって、{br}　なんだかドキドキするなあ～」	"Waiting for a grown-up lady really makes my heart race..."	6170.TXT	7	2970F3	57	0
+6170:1	dialogue	ワタル	「大人の女性を待つのって、{br}　なんだかドキドキするなあ～」	"Waiting for a mature woman really makes my heart race..."	6170.TXT	7	2970F3	57	0
 6170:2	dialogue	ロシディおめかし	「おまたせ…七海くん」	"Sorry to keep you waiting... Nanami-kun."	6170.TXT	11	2971B5	22	0
 6170:3	dialogue	ワタル	「あっ、ロシディ先生…うわああ…」	"Ah, Rosidy-sensei... Wowwww..."	6170.TXT	12	29720D	34	0
 6170:4	dialogue	ロシディおめかし	「どうしたの？」	"What's the matter?"	6170.TXT	14	29729A	16	0
@@ -10545,7 +10545,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 6240:41	dialogue	ワタル	「う～ん！{br}　今日のデートは最高だったなあ～」	"Mmm! Today's date was the best ever~"	6240.TXT	120	299FBA	45	0
 6240:42	dialogue	ワタル	「ロシディ…」	"Rosidy..."	6240.TXT	148	29A177	14	0
 6240:43	dialogue	ロシディおめかし	「ダメよ！　七海くん！」	"No! Nanami-kun!"	6240.TXT	153	29A224	24	0
-6240:44	dialogue	ロシディおめかし	「もう！　急に抱きつこうと{br}　するなんて落第ね！」	"Honestly! Trying to grab me out of nowhere? That's a failing grade!"	6240.TXT	155	29A2A9	49	0
+6240:44	dialogue	ロシディおめかし	「もう！　急に抱きつこうと{br}　するなんて落第ね！」	"Honestly! Trying to throw your arms around me just like that? You flunk!"	6240.TXT	155	29A2A9	49	0
 6240:45	dialogue	ロシディおめかし	「せっかくのロマンテックな雰囲気が{br}　台無しだわ…」	"And there goes our lovely romantic mood..."	6240.TXT	157	29A347	51	0
 6240:46	dialogue	ワタル	「す、すみません…」	"I-I'm sorry..."	6240.TXT	158	29A3B5	20	0
 6240:47	dialogue	ロシディおめかし	「今日は、まあ、楽しかったわ…{br}　それじゃね、七海くん…」	"Well, I suppose today was fun... Good night, Nanami-kun..."	6240.TXT	163	29A461	57	0
@@ -11333,7 +11333,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 7000:4	dialogue	ワタル	「シーラさんが？{br}　わかりました、すぐ伺います」{br}（なんだろう…？）	"Sheila-san is? All right, I'll come right away." (I wonder what it is...?)	7000.TXT	16	2E4A9D	66	0
 7000:5	dialogue	シーラ	「ワタルさん、{br}　随分頑張っているようね…」	"Wataru-san, I hear you have been working ever so hard..."	7000.TXT	21	2E4B68	43	0
 7000:6	dialogue	ワタル	「僕一人の力じゃないですよ…{br}　みんなが、みんなが助けてくれる{br}　から…」	"It's not just my doing... Everyone... Everyone's always helping me..."	7000.TXT	22	2E4BCC	72	0
-7000:7	dialogue	シーラ	「その謙虚な気持ち、感服しましたよ{br}　…おほほほっ、これじゃあルーリー{br}　が夢中になるワケね…」	"I do admire that modesty... Ohoho, no wonder Ruly thinks the world of you..."	7000.TXT	23	2E4C61	94	0
+7000:7	dialogue	シーラ	「その謙虚な気持ち、感服しましたよ{br}　…おほほほっ、これじゃあルーリー{br}　が夢中になるワケね…」	"I do admire that modesty... Ohoho, small wonder Ruly is so smitten..."	7000.TXT	23	2E4C61	94	0
 7000:8	dialogue	ワタル	「えっ？」	"Huh?"	7000.TXT	24	2E4CF8	10	0
 7000:9	dialogue	シーラ	「こほん…こちらのことです…」	"Ahem... Never you mind..."	7000.TXT	25	2E4D4F	30	0
 7000:10	dialogue	シーラ	「それはそうと、頑張っているご褒美{br}　に、あなた方にバカンスをあげよう{br}　と思うのだけど…」	"Be that as it may, I should like to give you all a holiday as a reward for your hard work..."	7000.TXT	26	2E4DBA	90	0
@@ -11415,7 +11415,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 7003:6	dialogue	ワタル	「あははっ、ねえ、ルーリー！{br}　どこかに遊びに行かない？」	"Ahaha! Hey, Ruly! Want to go have fun somewhere?"	7003.TXT	16	2E7B00	57	0
 7003:7	dialogue	ルーリー	「遊びにぃ？　いくいくいく！{br}　ルーリー絶対絶対行きたいみゅう！」	"Have fun? Yes, yes, yes! Ruly really, really wants to go, myu!"	7003.TXT	18	2E7B8C	65	0
 7003:8	dialogue	ワタル	「あははっ、わかったよ…」	"Ahaha, all right..."	7003.TXT	19	2E7C06	26	0
-7003:9	dialogue	ルーリー	「えへへっ、ワタルお兄ちゃんに{br}　デートに誘われちゃった～{br}　ルーリー幸せ～！」	"Eheheh, Big Brother Wataru's taking Ruly out to play~! Ruly's so happy~!"	7003.TXT	21	2E7C73	78	0
+7003:9	dialogue	ルーリー	「えへへっ、ワタルお兄ちゃんに{br}　デートに誘われちゃった～{br}　ルーリー幸せ～！」	"Eheheh, Big Brother Wataru asked Ruly out on a date~! Ruly's so happy~!"	7003.TXT	21	2E7C73	78	0
 7003:10	dialogue	ワタル	「あははっ、{br}　なんだか大げさだなあ～」	"Ahaha, aren't you overdoing it a little?"	7003.TXT	22	2E7CFA	39	0
 7003:11	dialogue	ルーリー	「…えへへっ、{br}　だって嬉しいんだもん…」	"...Eheheh, but Ruly's just so glad..."	7003.TXT	24	2E7D74	41	0
 7003:12	dialogue	ワタル	「じゃあ、{br}　１０分後に下のロビーでね！」	"Okay, down in the lobby in ten minutes!"	7003.TXT	25	2E7DD6	41	0
@@ -11423,14 +11423,14 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 7003:14	dialogue		（プツッ）	(Click)	7003.TXT	29	2E7E9A	10	0
 7003:15	dialogue		…………………………	...............	7003.TXT	31	2E7EE1	20	0
 7003:16	dialogue	ルーリー	「あっ、ワタルお兄ちゃんだあ～」	"Oh, it's Big Brother Wataru~!"	7003.TXT	42	2E7FD8	32	0
-7003:17	dialogue	ルーリー	「えへへっ、デート、とっても、{br}　と～っても楽しかったあ…{br}　ありがとみゅう…」	"Eheheh, our day out was super, super-duper fun... Thank you, myu..."	7003.TXT	44	2E804B	78	0
+7003:17	dialogue	ルーリー	「えへへっ、デート、とっても、{br}　と～っても楽しかったあ…{br}　ありがとみゅう…」	"Eheheh, our date was super, super-duper fun... Thank you, myu..."	7003.TXT	44	2E804B	78	0
 7003:18	dialogue	ワタル	「喜んでもらえてよかったよ{br}　それで、実はまたルーリーと{br}　遊びに行きたいんだけど…」	"I'm glad you liked it. So, actually, I'd like to go have fun with you again, Ruly..."	7003.TXT	45	2E80D2	84	0
 7003:19	dialogue	ルーリー	「…ええええ！　本当？{br}　うん！　嬉しい…あっ…」	"...Whaaat! Really? Yes! Ruly's so happy... Oh..."	7003.TXT	47	2E8179	49	0
 7003:20	dialogue	ワタル	「えっ？　どうかしたの？」	"Huh? Is something wrong?"	7003.TXT	48	2E81E3	26	0
 7003:21	dialogue	ルーリー	「…やっぱ、ダメだみゅう…{br}　ワタルお兄ちゃんを独占したら、{br}　みんなに恨まれちゃうもん！」	"...Ruly can't after all, myu... If Ruly hogs Big Brother Wataru, everybody'll be mad!"	7003.TXT	50	2E8250	90	0
 7003:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	7003.TXT	51	2E82E3	14	0
 7003:23	dialogue	ルーリー	「ごめんねぇ…今度は他の女の子を{br}　誘ってあげて！」	"Sorryyy... Ask one of the other girls this time!"	7003.TXT	53	2E8344	51	0
-7003:24	dialogue	ルーリー	「ルーリーは、一度誘ってもらえた{br}　だけで大満足だからあ…{br}　それじゃ…ばいばいみゅう！」	"Just one day out made Ruly sooo happy... So... bye-bye, myu!"	7003.TXT	55	2E83CA	88	0
+7003:24	dialogue	ルーリー	「ルーリーは、一度誘ってもらえた{br}　だけで大満足だからあ…{br}　それじゃ…ばいばいみゅう！」	"Just being asked out once made Ruly sooo happy... So... bye-bye, myu!"	7003.TXT	55	2E83CA	88	0
 7003:25	dialogue		（プツッ）	(Click)	7003.TXT	57	2E8461	10	0
 7003:26	dialogue	ワタル	「う～む、断られちゃったぞ…{br}　それじゃあ…」	"Hmm, she turned me down... In that case..."	7003.TXT	58	2E84A4	45	0
 7004:0	dialogue	ワタル	「ラナイを誘おう！{br}　そうと決まれば、さっそく電話だ…{br}　え～っと、ラナイの内線番号は…」	"I'll ask Ranai! Now that that's settled, time to call... Um, Ranai's extension is..."	7004.TXT	5	2E886B	88	0
@@ -11686,7 +11686,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 7101:38	dialogue	ミランダ	「フッ…{br}　結婚式にはよんでくれよな？」	"Heh... You'd better invite me to the wedding, yeah?"	7101.TXT	72	2F32AC	39	0
 7101:39	dialogue	ワタル	「ぶっ！　何言ってんだよ！{br}　みんな！」	"Pfft! What are you saying!? Come on, you guys!"	7101.TXT	73	2F3316	39	0
 7101:40	dialogue	マリナ	「そうだよ、まだそんな先のこと{br}　わからないもの…」	"Yeah, that's still way off! Who knows what'll happen..."	7101.TXT	75	2F3397	51	0
-7101:41	dialogue	ルーリー	「え～っ、そうなの～？{br}　それじゃ、ルーリーにもまだ逆転の{br}　チャンスはあるみゅう！」	"Whaaat, really~? Then Ruly can still be Big Brother Wataru's favorite, myu!"	7101.TXT	79	2F344E	84	0
+7101:41	dialogue	ルーリー	「え～っ、そうなの～？{br}　それじゃ、ルーリーにもまだ逆転の{br}　チャンスはあるみゅう！」	"Whaaat, really~? Then Ruly still has a chance for a comeback, myu!"	7101.TXT	79	2F344E	84	0
 7101:42	dialogue	ロシディ	「ウフフッ、相変わらずね…みんな」	"Hehe, you never change, do you... any of you."	7101.TXT	81	2F3504	34	0
 7101:43	dialogue	ワタル	「ロシディ先生！」	"Rosidy-sensei!"	7101.TXT	82	2F355F	18	0
 7101:44	dialogue	ロシディ	「とにかく間にあって良かったわ！{br}　いい知らせを持ってきたの！」	"Anyway, I'm glad I made it in time! I've brought good news!"	7101.TXT	84	2F35D3	63	0
@@ -11728,20 +11728,20 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 7111:12	dialogue	ルーリー	「そっか…」	"Oh..."	7111.TXT	23	2F66B1	12	0
 7111:13	dialogue	ワタル	「ねえ、ルーリー、ルーリーは{br}　何をそんなにあせってるの？」	"Hey, Ruly. What's got you in such a rush?"	7111.TXT	24	2F66F6	59	0
 7111:14	dialogue	ルーリー	「…お兄ちゃんは約束して{br}　くれたけど…」	"...You did promise, Big Brother, but..."	7111.TXT	26	2F6796	41	0
-7111:15	dialogue	ルーリー	「ルーリーが大人になるまで、{br}　ルーリーを待っててくれるって…」	"You said you'd still be there for Ruly when Ruly's all grown up..."	7111.TXT	28	2F6824	63	0
+7111:15	dialogue	ルーリー	「ルーリーが大人になるまで、{br}　ルーリーを待っててくれるって…」	"You said you'd wait for Ruly until Ruly's all grown up..."	7111.TXT	28	2F6824	63	0
 7111:16	dialogue	ワタル	「そうだよ、約束したじゃないか！」	"That's right. I promised, didn't I?"	7111.TXT	29	2F689C	34	0
 7111:17	dialogue	ルーリー	「でも、ルーリー不安なんだもん！」	"But Ruly's still worried!"	7111.TXT	31	2F6923	34	0
 7111:18	dialogue	ルーリー	「ワタルお兄ちゃんと離れちゃったら{br}　会えなくなっちゃったら…」	"If Ruly's far away from Big Brother Wataru, and we can't see each other anymore..."	7111.TXT	33	2F69AA	63	0
-7111:19	dialogue	ルーリー	「気持ちが変わっちゃうんじゃ{br}　ないかって！」	"What if you stop caring about Ruly as much?"	7111.TXT	35	2F6A4E	45	0
+7111:19	dialogue	ルーリー	「気持ちが変わっちゃうんじゃ{br}　ないかって！」	"What if your feelings change?!"	7111.TXT	35	2F6A4E	45	0
 7111:20	dialogue	ワタル	「ルーリー、{br}　そんなに僕が信用できないの？」	"Ruly, do you really trust me that little?"	7111.TXT	36	2F6AB4	45	0
 7111:21	dialogue	ルーリー	「違うよ、違うけど…ルーリー不安{br}　なんだもん！　不安ですぐ悲しく{br}　なっちゃうんだもん！」	"No! It's not that, but... Ruly's worried! So worried that Ruly gets sad right away!"	7111.TXT	38	2F6B46	90	0
 7111:22	dialogue	ワタル	「ルーリー…{br}　さっきはごめんねぶったりして…{br}　痛かったよね…」	"Ruly... I'm sorry I slapped you before... That must have hurt..."	7111.TXT	43	2F6C32	64	0
 7111:23	dialogue	ルーリー	「えっ…あっ、ワタルお兄ちゃん…」	"Huh...? Ah, Big Brother Wataru..."	7111.TXT	45	2F6CCE	34	0
 7111:24	dialogue	ワタル	「ルーリー…」	"Ruly..."	7111.TXT	46	2F6D2C	14	0
 7111:25	dialogue	ルーリー	「ワタルお兄ちゃん…」	"Big Brother Wataru..."	7111.TXT	48	2F6D95	22	0
-7111:26	dialogue	ワタル	「心配しないで、{br}　僕の気持ちは変わらないから…{br}　ちゃんと待ってるから…」	"Don't worry... I'll always be your big brother... I'll be here waiting, just like I promised..."	7111.TXT	49	2F6DE4	74	0
+7111:26	dialogue	ワタル	「心配しないで、{br}　僕の気持ちは変わらないから…{br}　ちゃんと待ってるから…」	"Don't worry, my feelings won't change... I'll be waiting for you, just like I promised..."	7111.TXT	49	2F6DE4	74	0
 7111:27	dialogue	ルーリー	「みゅうう！{br}　やっぱりワタルお兄ちゃんは、{br}　ワタルお兄ちゃんだった！」	"Myuuu! Big Brother Wataru is still the same old Big Brother Wataru!"	7111.TXT	51	2F6E8B	72	0
-7111:28	dialogue	ルーリー	「ルーリー、もう安心だもん…{br}　今なら、絶対気持ち変わらないって{br}　思えるから…」	"Ruly's not worried anymore... 'Cause now Ruly knows you'll always be Ruly's big brother..."	7111.TXT	53	2F6F2F	80	0
+7111:28	dialogue	ルーリー	「ルーリー、もう安心だもん…{br}　今なら、絶対気持ち変わらないって{br}　思えるから…」	"Ruly's not worried anymore... 'Cause now Ruly knows your feelings will never change..."	7111.TXT	53	2F6F2F	80	0
 7111:29	dialogue	ルーリー	「たとえ、どんなに離れてたって、{br}　お互いを信じて大切に思う気持ち{br}　さえあれば…」	"No matter how far apart we are, as long as we trust each other and care about each other..."	7111.TXT	55	2F6FDB	82	0
 7111:30	dialogue	ルーリー	「大丈夫なんだって、{br}　今、わかったみゅう！」	"Then it'll be all right! Ruly gets it now, myu!"	7111.TXT	57	2F7089	45	0
 7111:31	dialogue	ルーリー	「ルーリーもう平気だよ！{br}　安心したから…」	"Ruly's okay now! Ruly feels so much better..."	7111.TXT	59	2F7112	43	0
@@ -11851,7 +11851,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 7111:135	dialogue	ルーリー	「へえっ？　…なあに？」	"Huh? ...What is it?"	7111.TXT	240	2FA733	24	0
 7111:136	dialogue	マリナ	「うふふっ、ワタルちゃんったら…」	"Heehee, oh, Wataru-chan, you..."	7111.TXT	242	2FA79C	34	0
 7111:137	dialogue	ワタル	「い、いや、まあ、その…」	"N-No, I mean, well, it's..."	7111.TXT	243	2FA7F7	26	0
-7111:138	dialogue	マリナ	「でも、ルーリーなら、安心かな…{br}　誰よりもワタルちゃんを思っている{br}　し、将来は女王さまだもんね」	"But if it's Ruly, I guess I can relax... No one cares more about Wataru-chan, and she'll be Queen."	7111.TXT	245	2FA862	98	0
+7111:138	dialogue	マリナ	「でも、ルーリーなら、安心かな…{br}　誰よりもワタルちゃんを思っている{br}　し、将来は女王さまだもんね」	"But if it's Ruly, I guess I can relax... No one loves Wataru-chan more than she does, and she'll be Queen."	7111.TXT	245	2FA862	98	0
 7111:139	dialogue	ワタル	「そ、そんなぁ…」	"Oh, c-come on..."	7111.TXT	246	2FA8FD	18	0
 7111:140	dialogue	ルーリー	「やーん、{br}　ルーリー恥ずかしいみゅう…」	"Eeee, Ruly's embarrassed, myu..."	7111.TXT	248	2FA962	41	0
 7111:141	dialogue	マリナ	「それじゃ、二人とも元気で！」	"Well then, take care, you two!"	7111.TXT	250	2FA9DC	30	0
@@ -12284,7 +12284,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 7141:80	dialogue	ミランダ	「…あっ、ご、ごめん…{br}　な、なんでもないんだ…」	"...Ah, s-sorry... I-It's nothing..."	7141.TXT	162	30AB3F	49	0
 7141:81	dialogue	ミランダ	「…今の言葉、忘れて…」	"...Forget I said that..."	7141.TXT	164	30ABC6	24	0
 7141:82	dialogue	ワタル	「ミランダ…　どうして？」	"Miranda... Why?"	7141.TXT	167	30AC38	26	0
-7141:83	dialogue	ミランダ	「…だって、迷惑だろう？{br}　あたしなんかに思われても…」	"...'Cause it'd only bother you, right? Having someone like me care about you..."	7141.TXT	169	30ACBA	55	0
+7141:83	dialogue	ミランダ	「…だって、迷惑だろう？{br}　あたしなんかに思われても…」	"...'Cause it'd only bother you, right? Having someone like me fall for you..."	7141.TXT	169	30ACBA	55	0
 7141:84	dialogue	ミランダ	「…いいんだ！　わかってる！{br}　人を愛すより、愛される方がずっと{br}　難しいってことは…」	"...It's fine! I know! Being loved is a whole lot harder than loving someone..."	7141.TXT	171	30AD59	86	0
 7141:85	dialogue	ワタル	「待って！　今日のミランダ、{br}　何か変だよ？　何かあったの？」	"Wait! You're acting strange today, Miranda. Did something happen?"	7141.TXT	172	30ADE8	61	0
 7141:86	dialogue	ミランダ	「…マーシュのヤツが{br}　言ってただろう…」	"...You heard what Marsh said..."	7141.TXT	174	30AE8D	41	0
@@ -12677,7 +12677,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 7171:68	dialogue	ワタル	「いくよ、アルマ…」	"Here we go, Alma..."	7171.TXT	126	318A98	20	0
 7171:69	dialogue	アルマ	「はい…ワタル…」	"Yes... Wataru..."	7171.TXT	128	318B06	18	0
 7171:70	dialogue	ワタル	「うっぐっ…」	"Urgh... Ngh..."	7171.TXT	129	318B54	14	0
-7171:71	dialogue	アルマ	「ジーン博士…アルマは幸せ…{br}　今、こうしてワタルに抱いて{br}　もらってる…」	"Dr. Gene... Alma is happy... Look... Wataru has lifted Alma up in his arms..."	7171.TXT	131	318BBC	74	0
+7171:71	dialogue	アルマ	「ジーン博士…アルマは幸せ…{br}　今、こうしてワタルに抱いて{br}　もらってる…」	"Dr. Gene... Alma is happy... Wataru is holding Alma in his arms... just like this..."	7171.TXT	131	318BBC	74	0
 7171:72	dialogue	アルマ	「博士の言ってた女の子の幸せ、{br}　全身に感じる…」	"A girl's happiness, as the doctor called it. Alma feels it with her whole body..."	7171.TXT	133	318C60	49	0
 7171:73	dialogue	ワタル	「アルマ…」	"Alma..."	7171.TXT	134	318CCA	12	0
 7171:74	dialogue	ワタル	（うっぐ、いけない限界が…）	(Urgh, oh no, I'm at my limit...)	7171.TXT	135	318D13	28	0
@@ -13783,7 +13783,7 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 9012:1	dialogue	ワタル	「えっ、なにかな？」	"Oh? What is it?"	9012.TXT	9	361958	20	0
 9012:2	dialogue	ルーリー	「マリナとはどこまでいったの？」	"How far have you and Marina gone?"	9012.TXT	11	3619C1	32	0
 9012:3	dialogue	ワタル	「ぶっ！　な、何を言ってるの！」	"Pfft! Wh-What are you saying!?"	9012.TXT	12	361A24	32	0
-9012:4	dialogue	ルーリー	「だってぇ、一緒に暮らしてる{br}　男の子と女の子って、いくところま{br}　でいっちゃうんでしょう？」	"'Cause boys and girls who live together go on looong trips, don't they?"	9012.TXT	14	361A99	92	0
+9012:4	dialogue	ルーリー	「だってぇ、一緒に暮らしてる{br}　男の子と女の子って、いくところま{br}　でいっちゃうんでしょう？」	"'Cause boys and girls who live together go all the way, don't they?"	9012.TXT	14	361A99	92	0
 9012:5	dialogue	ルーリー	「どこに行くのかは、ルーリー{br}　よくわかんないんだけど…」	"Ruly's not really sure where it is they go, but..."	9012.TXT	16	361B4A	57	0
 9012:6	dialogue	ワタル	「そ、そう…{br}　とにかく、どこにも行ってないから{br}　安心していいよ…」	"I-I see... Anyway, we haven't gone anywhere, so you can relax..."	9012.TXT	17	361BBF	68	0
 9012:7	dialogue	ルーリー	「ホントに？　よかったみゅう！」	"Really? Yay, myu!"	9012.TXT	19	361C56	32	0
@@ -14303,8 +14303,8 @@ $~6930:22	dialogue	ワタル	「ルーリー…」	"Ruly..."	$~6930.TXT	38	000AB
 9070:14	dialogue	アルマ	「この島の人たちは、なんだかいつも{br}　楽しそうに見える……」	"The people of this island always look like they are having fun, somehow..."	9070.TXT	71	37A8F4	59	0
 9070:15	dialogue	アルマ	「ジーン博士も、{br}　この島に連れてきたかった」	"Alma wishes she could have brought Dr. Gene to this island, too."	9070.TXT	73	37A97F	45	0
 9070:16	dialogue	アルマ	「ワタル…　アルマに何か用？」	"Wataru... Do you need something from Alma?"	9070.TXT	79	37AA1E	30	0
-9070:17	dialogue	ワタル	「いや、ちょっとアルマの顔を{br}　見に来たんだよ」	"No, I just felt like seeing a friendly face, Alma."	9070.TXT	80	37AA75	47	0
-9070:18	dialogue	アルマ	「…顔を見に…{br}　アルマの顔を見ると楽しい？」	"...A friendly face... Is it fun to look at Alma's face?"	9070.TXT	82	37AAF4	45	0
+9070:17	dialogue	ワタル	「いや、ちょっとアルマの顔を{br}　見に来たんだよ」	"No, I just came to see your face, Alma."	9070.TXT	80	37AA75	47	0
+9070:18	dialogue	アルマ	「…顔を見に…{br}　アルマの顔を見ると楽しい？」	"...To see Alma's face... Is it fun to look at Alma's face?"	9070.TXT	82	37AAF4	45	0
 9070:19	dialogue	アルマ	「…人間の行動原理…{br}　まだよく思い出せない…」	"...The principles of human behavior... Alma still cannot recall them well..."	9070.TXT	84	37AB73	47	0
 9101:0	dialogue	エリッサ	「あれっ、ワタルさんのサルベージ{br}　道具…改造できるみたいですね…」	"Oh? Wataru-san, it looks like I can upgrade your salvage tooool..."	9101.TXT	9	37B0B4	67	0
 9101:1	dialogue	ワタル	「えっ、そうなの？」	"Huh, you can?"	9101.TXT	10	37B130	20	0

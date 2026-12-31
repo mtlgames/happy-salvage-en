@@ -43,10 +43,9 @@ Standing non-bugs, `ok`:
 - the nine labels under "Total by Type" on the status page are narrow: their cells are 24 px wide;
 - a gull or the player's figure passing over a name plate; the see-through name at the top of a voice page;
 - "Happy Salvage" in spaced capitals and letters is the memory card's own wide title text;
-- "No. 141B, from Parkland Holiday" where the original repeats 141A: a misprint put right; and 16021:49 ("a day of
-  sunbathing"), 990:8, 1416:8 ("what a figure") and 1101:12 ("missing him": the fiance is revealed later) are ruled
-  wordings;
-- the Sister Princess cards speak with a sister's fondness only: "outing" for デート is decision D11;
+- "No. 141B, from Parkland Holiday" where the original repeats 141A: a misprint put right; and 990:8, 1416:8 ("what a figure") and 1101:12 ("missing him": the fiance is revealed later) are ruled wordings;
+- per D14 (replacing D11 and D13), the Sister Princess cards and all script dialogue use faithful translations without softening;
+- sparkles around a character's excited portrait (e.g., Ruly's) are part of the original portrait sprite;
 - the Otakara Disc's two movies (o_hs_commercial, o_hs_making): the English already in the original ("In Island...",
   "Be Happy!", logos, KING RECORDS, REC) stays; video blocks and blur are in the original footage; a subtitle shows only
   while someone speaks, so the Japanese shot has none to compare with;

@@ -42,7 +42,7 @@ Dry-run a line with `python -X utf8 tools/batches.py fit '"Your text"' --box dia
   become English (see the glossary rulings).
 - Choices are what the player says or does: short, no final period, the same words when the same choice repeats.
 - Sound effects and grunts become English ones (ドカーン -> KABOOM!, ぎくっ -> Urk!, きゃあ -> Eek!).
-- Slapstick stays all-ages and as light as the JP; never make it more suggestive.
+- Match the tone, humor, romance and suggestiveness of the JP faithfully (D14): neither tone it down nor heighten it.
 - Source typos: translate what was meant.
 - Townsfolk and gods-and-legends text: plain folksy speech; riddles and inscriptions keep exact, repeatable wording.
 
